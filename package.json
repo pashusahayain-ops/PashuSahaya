@@ -1,0 +1,16 @@
+{
+  "name": "pashusahaya",
+  "version": "1.0.0",
+  "description": "PashuSahaya unified Frontend + Backend single-command runner",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "install:all": "npm --prefix Frontent install && npm --prefix backend install",
+    "build": "npm --prefix Frontent install && npm --prefix Frontent run build && npm --prefix backend install",
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "seed": "npm --prefix backend run seed"
+  }
+}
