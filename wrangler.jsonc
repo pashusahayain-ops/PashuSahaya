@@ -1,28 +1,10 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "pashusahaya",
-  "main": "src/index.js",
   "compatibility_date": "2025-05-01",
   "workers_dev": true,
-  "containers": [
-    {
-      "class_name": "PashuSahayaContainer",
-      "image": "./Dockerfile",
-      "max_instances": 1
-    }
-  ],
-  "durable_objects": {
-    "bindings": [
-      {
-        "class_name": "PashuSahayaContainer",
-        "name": "PASHUSAHAYA_CONTAINER"
-      }
-    ]
-  },
-  "migrations": [
-    {
-      "new_sqlite_classes": ["PashuSahayaContainer"],
-      "tag": "v1"
-    }
-  ]
+  "assets": {
+    "directory": "./Frontent/dist",
+    "not_found_handling": "single-page-application"
+  }
 }
