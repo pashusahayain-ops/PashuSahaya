@@ -12,27 +12,10 @@ RUN npm ci
 COPY Frontent/ ./
 RUN npm run build
 
-# --- Stage 2: Build Linux llama-server binary from llama.cpp ---
-FROM debian:bookworm-slim AS llama-builder
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential cmake git ca-certificates \
-    && rm -rf /var/lib/apt/lists/*
-WORKDIR /src/llama.cpp
-RUN git clone --depth 1 https://github.com/ggml-org/llama.cpp . \
-    && cmake -B build \
-    -DCMAKE_BUILD_TYPE=Release \
-    -DBUILD_SHARED_LIBS=OFF \
-    -DLLAMA_CURL=OFF \
-    -DLLAMA_BUILD_TESTS=OFF \
-    -DLLAMA_BUILD_EXAMPLES=OFF \
-    && cmake --build build --target llama-server -j"$(nproc)" \
-    && mkdir -p /out \
-    && cp build/bin/llama-server /out/llama-server
-
-# --- Stage 3: Unified Runtime Container ---
+# --- Stage 2: Unified Runtime Container (llama.cpp runs on Google Colab GPU) ---
 FROM node:22-bookworm-slim AS runtime
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
+RUN apt-get -o Acquire::Retries=5 update && apt-get -o Acquire::Retries=5 install -y --no-install-recommends \
     python3 python3-pip python3-venv \
     supervisor espeak-ng ffmpeg curl ca-certificates libgomp1 \
     && rm -rf /var/lib/apt/lists/*
@@ -68,8 +51,6 @@ COPY AI/python_ai/ ./AI/python_ai/
 COPY AI/tone_ai_voice/ ./AI/tone_ai_voice/
 RUN mkdir -p /app/AI/models
 COPY --from=frontend-builder /build/Frontent/dist ./Frontent/dist
-COPY --from=llama-builder /out/llama-server /usr/local/bin/llama-server
-RUN chmod +x /usr/local/bin/llama-server
 
 # Supervisor & Entrypoint
 COPY docker/supervisord.conf /etc/supervisor/conf.d/pashusahay.conf
