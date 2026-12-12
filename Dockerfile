@@ -64,9 +64,9 @@ RUN npm ci --omit=dev
 WORKDIR /app
 COPY backend/ ./backend/
 COPY database/ ./database/
-COPY AI/models/ ./AI/models/
 COPY AI/python_ai/ ./AI/python_ai/
 COPY AI/tone_ai_voice/ ./AI/tone_ai_voice/
+RUN mkdir -p /app/AI/models
 COPY --from=frontend-builder /build/Frontent/dist ./Frontent/dist
 COPY --from=llama-builder /out/llama-server /usr/local/bin/llama-server
 RUN chmod +x /usr/local/bin/llama-server
