@@ -48,6 +48,17 @@ function setLlamaServerUrl(newUrl) {
   return currentLlamaServerUrl;
 }
 
+function getGroqConfig() {
+  const apiKey = String(process.env.GROQ_API_KEY || "").trim();
+  return {
+    enabled: Boolean(apiKey),
+    apiKey,
+    baseUrl: (process.env.GROQ_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/+$/, ""),
+    model: process.env.GROQ_MODEL || "llama-3.3-70b-versatile",
+    visionModel: process.env.GROQ_VISION_MODEL || "meta-llama/llama-4-scout-17b-16e-instruct",
+  };
+}
+
 const LLAMA_SERVER_URL = currentLlamaServerUrl;
 const TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS || 45000);
 
@@ -847,6 +858,7 @@ module.exports = {
   getLlamaServerUrl,
   setLlamaServerUrl,
   isRemoteLlamaUrl,
+  getGroqConfig,
   MODEL_CONFIGS,
   SYSTEM_PROMPT_ARJUN,
   SYSTEM_PROMPT_ANAYA,

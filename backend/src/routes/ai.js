@@ -17,6 +17,7 @@ const {
   getLlamaServerUrl,
   setLlamaServerUrl,
   isRemoteLlamaUrl,
+  getGroqConfig,
   cleanModelOutput,
   analyzePhotoSymptoms
 } = require("../services/aiEngine");
@@ -1112,26 +1113,64 @@ router.post("/chat", async (req, res) => {
     reply = deterministicCandidate;
     source = "domain-expert-engine";
   } else {
-    try {
-      const r = await fetch(`${getBaseUrl()}/chat/completions`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-        signal: AbortSignal.timeout(TIMEOUT_MS),
-      });
+    const groq = getGroqConfig();
+    let triedLocal = false;
+    if (isRemoteLlamaUrl() || !groq.enabled) {
+      triedLocal = true;
+      try {
+        const r = await fetch(`${getBaseUrl()}/chat/completions`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+          signal: AbortSignal.timeout(TIMEOUT_MS),
+        });
 
-      if (r.ok) {
-        const data = await r.json();
-        const rawReply = data?.choices?.[0]?.message?.content?.trim();
-        reply = cleanModelOutput(rawReply);
-      } else {
+        if (r.ok) {
+          const data = await r.json();
+          const rawReply = data?.choices?.[0]?.message?.content?.trim();
+          reply = cleanModelOutput(rawReply);
+        } else {
+          modelFetchFailed = true;
+          console.warn(`[ai/chat] local/colab model HTTP ${r.status}`);
+        }
+      } catch (llamaErr) {
         modelFetchFailed = true;
-        console.warn(`[ai/chat] local model HTTP ${r.status}`);
+        console.warn('[ai/chat] local/colab model unavailable:', llamaErr.message);
       }
-    } catch (llamaErr) {
-      // Local model offline or timed out. Never mask this as a generated answer.
-      modelFetchFailed = true;
-      console.warn('[ai/chat] local model unavailable:', llamaErr.message);
+    }
+
+    if ((!reply && groq.enabled) && (!triedLocal || modelFetchFailed)) {
+      try {
+        const groqPayload = {
+          ...payload,
+          model: groq.model,
+        };
+        const gr = await fetch(`${groq.baseUrl}/chat/completions`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${groq.apiKey}`,
+          },
+          body: JSON.stringify(groqPayload),
+          signal: AbortSignal.timeout(TIMEOUT_MS),
+        });
+        if (gr.ok) {
+          const gdata = await gr.json();
+          const rawReply = gdata?.choices?.[0]?.message?.content?.trim();
+          reply = cleanModelOutput(rawReply);
+          if (reply) {
+            source = "groq-cloud-ai";
+            modelFetchFailed = false;
+          }
+        } else {
+          const errTxt = await gr.text().catch(() => "");
+          console.warn(`[ai/chat] Groq HTTP ${gr.status}: ${errTxt.slice(0, 200)}`);
+          modelFetchFailed = true;
+        }
+      } catch (groqErr) {
+        modelFetchFailed = true;
+        console.warn("[ai/chat] Groq request failed:", groqErr.message);
+      }
     }
   }
   } catch (outerErr) {
@@ -1496,12 +1535,14 @@ router.get("/history/:sessionId", (req, res) => {
  */
 router.get("/remote-url", async (_req, res) => {
   const status = await checkLlamaServerStatus();
+  const groq = getGroqConfig();
   res.json({
     url: getLlamaServerUrl(),
     remote: isRemoteLlamaUrl(),
-    online: status.online,
-    status: status.status,
-    activeModel: status.activeModel,
+    online: status.online || groq.enabled,
+    status: status.online ? status.status : (groq.enabled ? "groq-cloud" : status.status),
+    activeModel: status.online ? status.activeModel : (groq.enabled ? groq.model : status.activeModel),
+    groq: { enabled: groq.enabled, model: groq.model, visionModel: groq.visionModel },
   });
 });
 

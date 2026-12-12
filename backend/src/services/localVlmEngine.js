@@ -13,7 +13,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { spawn } = require("child_process");
-const { stopLlamaServer, registerPreemptHook, checkLlamaServerStatus, getLlamaServerUrl, isRemoteLlamaUrl } = require("./aiEngine");
+const { stopLlamaServer, registerPreemptHook, checkLlamaServerStatus, getLlamaServerUrl, isRemoteLlamaUrl, getGroqConfig } = require("./aiEngine");
 const { ROOT_DIR, MODEL_ALIAS, MODEL_PATH: SHARED_MODEL_PATH, MMPROJ_PATH: SHARED_MMPROJ_PATH } = require("./modelPaths");
 
 const BIN_DIR = path.join(ROOT_DIR, "AI", "bin");
@@ -76,7 +76,7 @@ function readableFile(file) {
 }
 
 function installed() {
-  if (isRemoteLlamaUrl()) return true;
+  if (isRemoteLlamaUrl() || getGroqConfig().enabled) return true;
   return readableFile(SERVER_EXE) && readableFile(MODEL_PATH) && readableFile(MMPROJ_PATH);
 }
 
@@ -329,8 +329,26 @@ async function runAnalysis({ buffer, mime = "image/jpeg", question = "", persona
       }
     }
 
+    const groq = getGroqConfig();
     if (isRemoteLlamaUrl()) {
-      return { available: false, reason: `Remote Colab GPU server (${getLlamaServerUrl()}) did not respond` };
+      if (!groq.enabled) {
+        return { available: false, reason: `Remote Colab GPU server (${getLlamaServerUrl()}) did not respond` };
+      }
+    }
+
+    if (groq.enabled) {
+      const gres = await fetch(`${groq.baseUrl}/chat/completions`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Authorization": `Bearer ${groq.apiKey}`,
+        },
+        body: JSON.stringify(buildPayload(groq.visionModel)),
+        signal: AbortSignal.timeout(Number(process.env.VLM_TIMEOUT_MS || 60000)),
+      });
+      if (gres.ok) return resultOf(await gres.json(), groq.visionModel);
+      const errBody = await gres.text().catch(() => "");
+      return { available: false, reason: `Groq vision failed (${gres.status})`, detail: errBody.slice(0, 300) };
     }
 
     startedOwn = await startServer();
