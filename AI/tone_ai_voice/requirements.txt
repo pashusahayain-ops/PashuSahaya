@@ -1,0 +1,7 @@
+# Multi-language voice service (fast_voice_service.py) and voice-bank builder.
+edge-tts>=7.0.0
+flask>=3.0.0
+flask-cors>=4.0.0
+imageio-ffmpeg>=0.5.0
+numpy>=1.26.0
+google-generativeai>=0.8.0

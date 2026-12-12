@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pashusahay-config
+  namespace: pashusahay
+data:
+  NODE_ENV: "production"
+  PORT: "8080"
+  DB_PATH: "/app/backend/data/pashusahay.db"
+  STORAGE_LOCAL_ROOT: "/app/backend/storage"
+  STORAGE_LOCAL_FALLBACK: "true"
+  GOOGLE_DRIVE_ENABLED: "false"
+  DRIVE_AUTO_BOOTSTRAP: "false"
+  LLAMA_PORT: "8081"
+  LLAMA_SERVER_URL: "http://127.0.0.1:8081/v1"
+  LLAMA_SERVER_BIN: "/usr/local/bin/llama-server"
+  VOICE_PORT: "5055"
+  CORS_ORIGIN: "*"
+  EMAIL_ENABLED: "false"

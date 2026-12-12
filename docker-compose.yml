@@ -1,0 +1,37 @@
+services:
+  pashusahay:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pashusahay-all-in-one:latest
+    container_name: pashusahay-all-in-one
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      NODE_ENV: production
+      PORT: "8080"
+      DB_PATH: /app/backend/data/pashusahay.db
+      STORAGE_LOCAL_ROOT: /app/backend/storage
+      STORAGE_LOCAL_FALLBACK: "true"
+      GOOGLE_DRIVE_ENABLED: "false"
+      LLAMA_PORT: "8081"
+      LLAMA_SERVER_URL: http://127.0.0.1:8081/v1
+      LLAMA_REMOTE_SECRET: ${LLAMA_REMOTE_SECRET:-pashusahay-colab-secret@3243}
+      LLAMA_SERVER_BIN: /usr/local/bin/llama-server
+      VOICE_PORT: "5055"
+      CORS_ORIGIN: "*"
+    volumes:
+      - pashusahay_data:/app/backend/data
+      - pashusahay_storage:/app/backend/storage
+      - ./AI/models:/app/AI/models
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  pashusahay_data:
+  pashusahay_storage:

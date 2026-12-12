@@ -1,0 +1,22 @@
+{
+  "253141144625281@lid": {
+    "pendingDisease": null,
+    "pendingAt": null,
+    "pendingKind": "photo",
+    "lastLoc": {
+      "lat": 22.5579478,
+      "lng": 88.3965228
+    },
+    "lastLocAt": 1789018896446
+  },
+  "137649574654103@lid": {
+    "pendingDisease": null,
+    "pendingAt": null,
+    "pendingKind": "photo",
+    "lastLoc": {
+      "lat": 22.5569807,
+      "lng": 88.3972083
+    },
+    "lastLocAt": 1789023149280
+  }
+}

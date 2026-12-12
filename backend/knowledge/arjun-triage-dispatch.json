@@ -1,0 +1,50 @@
+[
+  {
+    "id": "arj-triage-levels",
+    "audience": ["Arjun"],
+    "boost": 9,
+    "title": "Red amber green rescue triage",
+    "tags": ["triage", "urgency", "red", "amber", "green", "emergency", "priority", "rescue", "first aid"],
+    "text": "RED — call 1962 now and start first aid while waiting: uncontrolled bleeding, struggle to breathe or blue gums, collapse or shock, repeated or long seizure, suspected poisoning or snakebite, severe heatstroke, bloat or GDV, urinary blockage, dystocia, hit by vehicle, drowning, or sudden paralysis. AMBER — veterinary care the same day: persistent vomiting or diarrhoea, fever with swelling or pus, lameness, eye squinting, reduced appetite, or a wound needing cleaning. GREEN — monitor and advise: bright alert animal, minor superficial scrape, normal breathing and appetite. Re-check any green case that deteriorates and upgrade immediately."
+  },
+  {
+    "id": "arj-dispatch-1962",
+    "audience": ["Arjun"],
+    "boost": 9,
+    "title": "What to tell the 1962 rescue dispatcher",
+    "tags": ["1962", "dispatch", "ambulance", "call", "helpline", "location", "rescue", "report emergency"],
+    "text": "Give the dispatcher: exact location or landmark; species, breed, size and approximate weight; what happened and when; the red-flag signs and whether the animal is conscious and breathing; active bleeding or breathing difficulty; suspected poison or bite source; number of animals involved; your phone number and a person to guide the team at the gate. Stay on the line until told to hang up. Do not move a hit-by-vehicle or fractured animal unless it is in immediate danger, and never chase an aggressive animal yourself."
+  },
+  {
+    "id": "arj-scene-safety",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Rescue scene safety",
+    "tags": ["scene safety", "safety", "aggression", "rabies", "stray", "traffic", "fire", "ppe", "rescue"],
+    "text": "Protect yourself first: stop traffic, move away from fire, live wires or unstable structures, and keep children and bystanders back. An injured animal may bite from pain or fear. Sudden unprovoked aggression, drooling, staggering or paralysis suggests rabies — do not handle it, isolate the area and call 1962 and the veterinary authority. Use gloves, a barrier or a board rather than bare hands; never put your face near an animal's mouth."
+  },
+  {
+    "id": "arj-safe-handling",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Safe handling and capture",
+    "tags": ["handling", "capture", "muzzle", "crate", "blanket", "cat", "dog", "cattle", "horse", "rescue"],
+    "text": "Approach calmly from the side, speak softly and avoid direct eye contact. Use a properly fitted muzzle only on a conscious dog that can breathe freely — never muzzle a vomiting, choking or heatstressed animal. Cats can be wrapped in a thick towel or placed in a carrier; do not scruff adult cats. For livestock, use boards or a gate, not shouting or hitting; give a horse room to move and avoid standing directly behind it. Do not roll or drag a shocked or fractured animal; slide it onto a rigid board with help."
+  },
+  {
+    "id": "arj-transport",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Safe transport to the vet",
+    "tags": ["transport", "vehicle", "crate", "board", "heat", "water", "ambulance", "rescue"],
+    "text": "Use a secure crate or a padded rigid board; support the body and keep the head and neck in a natural position. Keep the vehicle ventilated and not overheated, and avoid loud music or sudden braking. Do not offer food or water to an unconscious animal, a choking animal, or one needing surgery. Call ahead so the clinic can prepare. Bring the packet of any suspected poison, the product label, and any previous reports."
+  },
+  {
+    "id": "arj-handoff",
+    "audience": ["Arjun"],
+    "boost": 7,
+    "title": "Handover and aftercare after dispatch",
+    "tags": ["handoff", "handover", "aftercare", "vet", "record", "observation", "rescue"],
+    "text": "At handover state the time of injury, first aid already given, any medicine given, suspected toxin or product label, and whether the animal urinated, vomited or had a seizure. Keep a short written note on your phone. After the visit, follow the vet's instructions on wound care, exercise restriction, feeding and follow-up; do not restart home remedies or human medicines. Watch for renewed bleeding, swelling, breathing difficulty, fever or collapse and call 1962 again if they appear."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "av-camelid",
+    "boost": 6,
+    "title": "Camel, llama and alpaca vaccination",
+    "tags": ["camel", "llama", "alpaca", "camelid", "vaccine", "rabies", "tetanus", "clostridial", "fmd", "camelpox", "exotic", "schedule"],
+    "text": "Camelids are not vaccinated like cattle or sheep. Programmes may include rabies, tetanus and clostridial vaccines, FMD where susceptible and authorised, and camelpox in endemic areas, but products, doses and routes differ. Use an exotic/livestock vet familiar with camelids; never copy a cattle or sheep dose without confirmation."
+  },
+  {
+    "id": "av-ferret",
+    "boost": 6,
+    "title": "Ferret vaccination",
+    "tags": ["ferret", "vaccine", "distemper", "rabies", "leptospirosis", "exotic", "schedule"],
+    "text": "Ferrets can be vaccinated against canine distemper and rabies with products approved or used off-label under an exotic vet; leptospirosis is risk-based. They are highly susceptible to human influenza, so annual human flu vaccine for owners is also sensible. Do not use dog combination vaccines casually — species and product matter."
+  },
+  {
+    "id": "av-reptile",
+    "boost": 5,
+    "title": "Reptile and amphibian health: no routine vaccines",
+    "tags": ["reptile", "turtle", "tortoise", "lizard", "snake", "frog", "amphibian", "vaccine", "exotic", "hygiene", "quarantine"],
+    "text": "Reptiles and amphibians do not have routine vaccine schedules like dogs or poultry. Health depends on correct temperature, UVB, humidity, diet, clean water and quarantine of new arrivals. An exotics vet may treat parasites or bacterial disease, but human or dog vaccines must never be given to them."
+  },
+  {
+    "id": "av-shelter-intake",
+    "boost": 6,
+    "title": "Shelter and rescue intake vaccination",
+    "tags": ["shelter", "rescue", "stray", "intake", "vaccine", "dog", "cat", "rabies", "parvo", "distemper", "panleukopenia", "quarantine", "1962"],
+    "text": "At shelter or rescue intake, dogs usually receive rabies and DHPP/parvo-distemper promptly, and cats receive rabies and FVRCP/panleukopenia, following local law and product labels. Sick or severely stressed animals may need stabilisation first. Combine vaccination with isolation, parasite control, records and boosters; call 1962 for dangerous or notifiable situations."
+  }
+]

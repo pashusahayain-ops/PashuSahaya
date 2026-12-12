@@ -1,0 +1,1347 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>PashuSahay — Digital Animal Welfare &amp; Emergency Response Platform</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;500;700&amp;family=Nunito+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"inverse-primary":"#9fd0bd","inverse-on-surface":"#eef7f2","secondary-fixed-dim":"#9fd0bd","primary-container":"#9ed3bf","tertiary-fixed-dim":"#e6a3a9","on-surface-variant":"#3e4f49","on-secondary-fixed":"#04201a","on-secondary-fixed-variant":"#234f42","outline-variant":"#b7ccc3","primary":"#0f4a3c","surface-dim":"#d7e3dd","surface-tint":"#0f4a3c","primary-fixed":"#bfe6d4","surface-container-high":"#e2ede7","inverse-surface":"#26332f","primary-fixed-dim":"#9ed3bf","on-tertiary":"#ffffff","secondary-container":"#c2e6d5","on-primary-fixed":"#062017","secondary-fixed":"#c2e6d5","outline":"#64786f","on-primary-fixed-variant":"#1a5c48","on-primary-container":"#08291f","on-surface":"#16211d","surface-bright":"#f4faf6","background":"#f4faf6","surface-container-lowest":"#ffffff","on-error":"#ffffff","on-tertiary-fixed-variant":"#7d2936","on-background":"#16211d","surface-container-highest":"#dcebe3","on-tertiary-fixed":"#40000f","surface":"#f4faf6","on-error-container":"#93000a","on-tertiary-container":"#130002","error-container":"#ffdad6","on-primary":"#ffffff","surface-variant":"#dcebe3","error":"#ba1a1a","tertiary-container":"#ba5864","surface-container":"#e6f3ec","surface-container-low":"#edf7f1","on-secondary-container":"#2f5f52","on-secondary":"#ffffff","tertiary":"#9b404c","secondary":"#2f6b57","tertiary-fixed":"#ffdadb","secondary-dim":"#215c49","tertiary-dim":"#156b52","primary-dim":"#0b352a","error-dim":"#821a01"}, borderRadius: {DEFAULT:"0.375rem",sm:"0.25rem",md:"0.375rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"}, spacing: {"space-md": "1rem", "space-lg": "1.5rem", "margin-mobile": "1rem", "gutter-mobile": "1rem", margin: "1.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", gutter: "1rem", "space-xl": "2rem"}, fontFamily: {"label-md":["Outfit","system-ui","sans-serif"],"title-lg":["Outfit","system-ui","sans-serif"],"display-mobile":["Outfit","system-ui","sans-serif"],"body-md":["Outfit","system-ui","sans-serif"],"headline-lg":["Outfit","system-ui","sans-serif"],"title-md":["Outfit","system-ui","sans-serif"],"headline-sm":["Outfit","system-ui","sans-serif"],"body-lg":["Outfit","system-ui","sans-serif"],"headline-lg-mobile":["Outfit","system-ui","sans-serif"],"label-sm":["Outfit","system-ui","sans-serif"],"body-sm":["Outfit","system-ui","sans-serif"],"headline-md":["Outfit","system-ui","sans-serif"]}, fontSize: {"label-md": ["13px", {lineHeight: "18px", letterSpacing: "0.02em", fontWeight: "600"}], display: ["48px", {lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "700"}], "title-lg": ["18px", {lineHeight: "26px", fontWeight: "600"}], "display-mobile": ["36px", {lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700"}], "body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}], "headline-lg": ["32px", {lineHeight: "40px", fontWeight: "700"}], "title-md": ["16px", {lineHeight: "24px", fontWeight: "600"}], "headline-sm": ["20px", {lineHeight: "28px", fontWeight: "600"}], "body-lg": ["16px", {lineHeight: "26px", fontWeight: "400"}], "headline-lg-mobile": ["26px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "label-sm": ["12px", {lineHeight: "16px", fontWeight: "500"}], "body-sm": ["12px", {lineHeight: "18px", fontWeight: "400"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}]}}}};</script><style id="heavy-fullscreen">
+/* ============================================================
+   PASHUSAHAYA - HEAVY VISUAL LAYER + FULL SCREEN CONTENT
+   ============================================================ */
+:root{
+  --gold:#d9a441;
+  --gold-soft:#ffe6b0;
+  --forest:#0b352a;
+  --forest-deep:#021e1d;
+  --forest-mid:#0f4a3c;
+  --page-pad:clamp(20px, 2.6vw, 48px);
+}
+html{scroll-behavior:smooth;}
+
+/* ---------- 1. FULL SCREEN CONTENT (container cap removed) ---------- */
+html .max-w-7xl, html .max-w-4xl{max-width:none !important; width:100% !important;}
+html .px-4.lg\:px-margin{padding-left:var(--page-pad) !important; padding-right:var(--page-pad) !important;}
+
+/* ---------- 2. PAGE BACKDROP + HEAVIER DEFAULT TYPE ---------- */
+html body.bg-surface{
+  background:
+    radial-gradient(1200px 620px at 12% -8%, rgba(14,111,104,.12), transparent 62%),
+    radial-gradient(1000px 520px at 96% 6%, rgba(217,164,65,.14), transparent 58%),
+    linear-gradient(180deg,#e7f3ee 0%,#e2f0e9 40%,#f2f9f6 100%) !important;
+  font-weight:600;
+}
+
+/* ---------- 3. HEADER / ANNOUNCEMENT STRIP / NAV ---------- */
+html header.bg-surface-container-lowest{
+  background:linear-gradient(180deg,#ffffff 0%,#f2f9f6 100%) !important;
+  border-bottom:1px solid #cfe6dc;
+  box-shadow:0 16px 36px -20px rgba(2,55,52,.5);
+}
+html header > div.bg-primary{
+  position:relative;
+  background:linear-gradient(90deg,#04201a 0%,#0a2b20 26%,#0f4a3c 50%,#0a2b20 74%,#04201a 100%) !important;
+  border-bottom:none !important;
+  color:#eaf5ef !important;
+  padding-top:9px !important;
+  padding-bottom:9px !important;
+}
+html header > div.bg-primary::after{
+  content:"";
+  position:absolute;
+  left:0; right:0; bottom:0;
+  height:3px;
+  background:linear-gradient(90deg,#ff9933 0 33.34%, #ffffff 33.34% 66.67%, #138808 66.67% 100%);
+}
+html header > div.bg-primary a:hover,
+html header > div.bg-primary button:hover{color:#ffca7a !important;}
+html header > div.bg-primary .opacity-40{opacity:.55 !important;}
+html header .bg-surface-container-lowest.py-3{
+  border-bottom:3px solid var(--forest);
+  box-shadow:0 12px 28px -16px rgba(2,55,52,.55);
+}
+html header nav a:hover{background:rgba(14,111,104,.10) !important;}
+
+/* ---------- 4. BUTTONS (chunky, pressed 3D) ---------- */
+html a.bg-primary, html button.bg-primary, html .bg-primary.text-on-primary.rounded{
+  background:linear-gradient(135deg,#2fa286 0%,#155e4c 55%,#0b352a 100%) !important;
+  border:1px solid #082a21 !important;
+  border-radius:6px !important;
+  box-shadow:0 5px 0 #082a21, 0 14px 24px -10px rgba(6,70,66,.55) !important;
+  letter-spacing:.05em;
+  transition:transform .15s ease, box-shadow .15s ease, filter .15s ease;
+}
+html a.bg-primary:hover, html button.bg-primary:hover, html .bg-primary.text-on-primary.rounded:hover{
+  transform:translateY(-2px);
+  filter:brightness(1.08);
+  box-shadow:0 7px 0 #082a21, 0 20px 30px -10px rgba(6,70,66,.6) !important;
+}
+html a.bg-primary:active, html button.bg-primary:active{
+  transform:translateY(3px);
+  box-shadow:0 2px 0 #082a21 !important;
+}
+html a.bg-secondary, html button.bg-secondary{
+  background:linear-gradient(135deg,#f6cd70 0%,#e0a93a 55%,#c98d1f 100%) !important;
+  color:#3a2705 !important;
+  border:1px solid #a9760f !important;
+  border-radius:6px !important;
+  box-shadow:0 5px 0 #a9760f, 0 14px 24px -12px rgba(120,80,10,.6) !important;
+}
+html a.bg-secondary:hover, html button.bg-secondary:hover{
+  filter:brightness(1.06);
+  transform:translateY(-2px);
+  box-shadow:0 7px 0 #a9760f, 0 18px 26px -12px rgba(120,80,10,.6) !important;
+}
+html button.bg-surface-container-lowest.text-primary{
+  background:#ffffff !important;
+  border:2px solid var(--forest-mid) !important;
+  border-radius:6px !important;
+  box-shadow:0 4px 0 var(--forest) !important;
+}
+
+/* ---------- 5. CARDS & PANELS ---------- */
+html .bg-surface-container-lowest.rounded:not(.backdrop-blur-sm){
+  background:linear-gradient(160deg,#ffffff 0%,#fbfdf9 55%,#f1f9f4 100%) !important;
+  border:1px solid #cfe6dc !important;
+  border-left:6px solid var(--forest-mid) !important;
+  border-radius:8px !important;
+  box-shadow:0 24px 42px -28px rgba(2,55,52,.6), 0 2px 6px rgba(2,55,52,.08) !important;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+html .bg-surface-container-lowest.rounded:not(.backdrop-blur-sm):hover{
+  transform:translateY(-5px);
+  box-shadow:0 32px 52px -26px rgba(2,55,52,.65) !important;
+}
+html .relative.overflow-hidden{
+  border-radius:8px !important;
+  box-shadow:0 34px 64px -34px rgba(2,55,52,.7) !important;
+}
+
+/* ---------- 6. TYPOGRAPHY (heavy) ---------- */
+html h1.font-display{
+  background:linear-gradient(115deg,#0b352a 0%,#228a6e 48%,#45bfa0 85%) !important;
+  -webkit-background-clip:text !important;
+  background-clip:text !important;
+  color:transparent !important;
+  -webkit-text-fill-color:transparent !important;
+}
+html h2.font-headline-lg{
+  color:#0b352a !important;
+  border-left:9px solid var(--gold);
+  padding-left:18px;
+  letter-spacing:-.01em;
+}
+html .tracking-widest.uppercase{letter-spacing:.18em !important;}
+
+/* ---------- 7. SECTION BANDS (uniform heavy spacing + richer surfaces) ---------- */
+html section{padding-top:56px !important; padding-bottom:56px !important;}
+html section.bg-primary{
+  background:linear-gradient(120deg,#021e1d 0%,#0b352a 32%,#0f4a3c 68%,#0b352a 100%) !important;
+  border-top:5px solid var(--gold);
+  border-bottom:5px solid var(--gold);
+}
+html section.bg-surface{background:linear-gradient(180deg,#e7f3ee,#dfeee7) !important;}
+html section.bg-surface-container-low{background:linear-gradient(180deg,#e2f0e9,#d9efe6) !important;}
+html section.bg-surface-container-lowest{background:linear-gradient(180deg,#ffffff,#f2f9f6) !important;}
+
+/* ---------- 8. CASE LEDGER TABLE ---------- */
+html table thead tr{
+  background:linear-gradient(180deg,#0b352a,#155e4c) !important;
+  color:#ffffff !important;
+  box-shadow:inset 0 -3px 0 var(--gold);
+}
+html table thead th{
+  padding-top:15px !important;
+  padding-bottom:15px !important;
+  text-transform:uppercase;
+  letter-spacing:.07em;
+  font-size:12px;
+}
+html table tbody tr{border-bottom:1px solid #cfe6dc !important;}
+html table tbody tr:nth-child(even){background:rgba(14,111,104,.055) !important;}
+html table tbody tr:hover{background:rgba(217,164,65,.18) !important;}
+
+/* ---------- 9. FORM CONTROLS ---------- */
+html input, html select, html textarea{
+  background:#ffffff !important;
+  border:2px solid #cfe6dc !important;
+  border-radius:6px !important;
+  box-shadow:inset 0 2px 5px rgba(2,55,52,.07) !important;
+  color:#0f2220 !important;
+  font-weight:600;
+}
+html input:focus, html select:focus, html textarea:focus{
+  outline:none !important;
+  border-color:var(--forest-mid) !important;
+  box-shadow:0 0 0 4px rgba(14,111,104,.20) !important;
+}
+html label{font-weight:700 !important; color:#0b352a !important; letter-spacing:.02em;}
+
+/* ---------- 10. FOOTER ---------- */
+html footer.bg-primary{
+  background:linear-gradient(180deg,#0b352a 0%,#06201a 45%,#03120e 100%) !important;
+  border-top:6px solid var(--gold);
+}
+html footer .bg-primary-container{
+  background:linear-gradient(135deg,#228a6e,#0b352a) !important;
+  border:1px solid rgba(255,217,138,.45) !important;
+  border-radius:8px !important;
+  box-shadow:0 20px 40px -24px rgba(0,0,0,.75) !important;
+}
+html footer h4{color:var(--gold-soft) !important; text-transform:uppercase; letter-spacing:.08em;}
+html footer .text-on-primary-fixed-variant{color:#d8ece4 !important;}
+html footer .text-on-primary-container{color:#cfe6dc !important;}
+html footer .bg-surface-container-lowest{background:#ffffff !important; color:#0b352a !important;}
+html footer a:hover{color:#ffffff !important; text-decoration:underline;}
+
+/* ---------- 11. MISC POLISH ---------- */
+html .shadow-sm.rounded-lg{border-radius:8px !important;}
+html ::selection{background:rgba(14,111,104,.25);}
+
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><style id="green-theme">:root{--gold:#c8961f;--gold-soft:#ffe6b0;--forest:#0b352a;--forest-deep:#052018;--forest-mid:#0f4a3c;}html,body{font-family:'Outfit','Plus Jakarta Sans',system-ui,sans-serif;}html *{font-family:'Outfit',system-ui,sans-serif;}html .material-symbols-outlined{font-family:'Material Symbols Outlined' !important;}html header{position:sticky;top:0;z-index:60;}html{scroll-behavior:auto;}html section{scroll-margin-top:180px;}html section.spa-hide{display:none !important;}html header>div.bg-primary{padding-top:5px !important;padding-bottom:5px !important;}html header>div:nth-child(3){padding-top:4px !important;padding-bottom:4px !important;}html header nav a{padding-top:6px !important;padding-bottom:6px !important;}html header div.bg-tertiary-fixed{padding-top:6px !important;padding-bottom:6px !important;}html header>div.w-full.bg-surface-container-low{padding-top:5px !important;padding-bottom:5px !important;}html #home-hero{padding-top:14px !important;padding-bottom:16px !important;}html #home-hero h1.font-display{font-size:clamp(30px,3.2vw,50px) !important;line-height:1.08 !important;background:linear-gradient(115deg,#06231b 0%,#0f4a3c 48%,#2f9e7e 85%) !important;-webkit-background-clip:text !important;background-clip:text !important;}html #home-hero img{flex:none !important;align-self:center !important;height:auto !important;width:auto !important;max-width:min(100%,560px);max-height:46vh !important;min-height:0 !important;margin-inline:auto;}html #home-hero a.px-6,html #home-hero a.px-5{padding-top:10px !important;padding-bottom:10px !important;}html header>div.bg-primary{padding-top:3px !important;padding-bottom:3px !important;}html header>div.bg-primary div{font-size:11px !important;}html header>div.w-full.bg-surface-container-low{padding-top:3px !important;padding-bottom:3px !important;}html header>div.w-full.bg-surface-container-low div{font-size:11px !important;}html header>div:nth-child(3){padding-top:2px !important;padding-bottom:2px !important;}html header>div:nth-child(3) img{height:3rem !important;}html header>div:nth-child(3) .font-headline-md{font-size:22px !important;line-height:1.15 !important;}html header nav a{padding-top:4px !important;padding-bottom:4px !important;font-size:13px !important;}html header div.bg-tertiary-fixed{padding-top:4px !important;padding-bottom:4px !important;font-size:12px !important;}html header>div:nth-child(3) img{height:2.5rem !important;}html header>div:nth-child(3) .font-headline-md{font-size:19px !important;}html header>div:nth-child(3) .font-title-sm{font-size:11px !important;}html header>div:nth-child(3) .font-body-sm{font-size:12px !important;line-height:1.2 !important;}html header>div:nth-child(3) .font-label-sm{font-size:11px !important;}html header>div:nth-child(3) .font-label-md{font-size:13px !important;}html header>div:nth-child(3) a{padding-top:6px !important;padding-bottom:6px !important;font-size:13px !important;}html header>div:nth-child(3) .w-8.h-8{width:1.75rem !important;height:1.75rem !important;}html header>div:nth-child(3){padding-top:1px !important;padding-bottom:1px !important;}html header>div:nth-child(3) img{height:2.25rem !important;}html header>div:nth-child(3) .font-headline-md{font-size:18px !important;line-height:1.1 !important;}html header>div:nth-child(3) .font-title-sm{font-size:10px !important;line-height:1.2 !important;}html header>div:nth-child(3) .font-body-sm{line-height:1.15 !important;}html #home-hero{min-height:calc(100vh - 150px) !important;display:flex;align-items:center !important;}html #home-hero>div.max-w-7xl{width:100% !important;}html #home-hero img{max-width:min(100%,640px);max-height:58vh !important;}html #home-hero h1.font-display{font-size:clamp(32px,3vw,46px) !important;}html #home-hero img{max-width:min(100%,720px);max-height:68vh !important;}html #home-hero{align-items:flex-start !important;padding-top:30px !important;}html #home-hero h1.font-display{font-size:clamp(34px,3.2vw,52px) !important;}html #home-hero .space-y-2 span{font-size:17px !important;}html #home-hero .space-y-2 p{font-size:16px !important;line-height:1.7 !important;}html #home-hero a.px-6,html #home-hero a.px-5{padding-top:12px !important;padding-bottom:12px !important;}html #home-hero .space-y-2 span{font-size:15px !important;}html #home-hero .space-y-2 p{font-size:15px !important;line-height:1.65 !important;}html #home-hero div.p-3{font-size:13px !important;}html #home-hero h1.font-display{color:#0b352a !important;-webkit-text-fill-color:#0b352a !important;background:none !important;}html a.bg-primary,html button.bg-primary{box-shadow:0 1px 2px rgba(8,42,33,.30) !important;}html a.bg-primary:hover,html button.bg-primary:hover,html .bg-primary.text-on-primary.rounded:hover{transform:none !important;filter:none !important;box-shadow:0 2px 8px rgba(8,42,33,.32) !important;}html a.bg-primary:active,html button.bg-primary:active{transform:none !important;box-shadow:0 1px 2px rgba(8,42,33,.30) !important;}html a.bg-secondary,html button.bg-secondary{box-shadow:0 1px 2px rgba(120,80,10,.32) !important;}html a.bg-secondary:hover,html button.bg-secondary:hover{transform:none !important;filter:none !important;box-shadow:0 2px 8px rgba(120,80,10,.34) !important;}html #gis-network{padding-top:32px !important;}html #gis-network>div>div:first-child{position:sticky;top:145px;z-index:30;border:1px solid #cfe6dc !important;}html #home-hero.spa-hide{display:none !important;}#ai-pill{transition:opacity .22s ease,transform .22s ease;}.ai-plain{text-shadow:0 1px 2px #fff,0 0 6px #fff,0 0 12px #fff;}#ai-pill #ai-text{font-size:14px !important;line-height:1.5 !important;font-weight:700 !important;}#ai-pill{max-width:min(580px,calc(100vw - 2.5rem));}#ai-pill.chat-open #ai-text{display:none;}#ai-pill #ai-text{white-space:nowrap;}.ai-w{display:inline-block;opacity:0;animation:aiWordIn .38s ease forwards;}@keyframes aiWordIn{from{opacity:0;transform:translateX(46px);}to{opacity:1;transform:translateX(0);}}#ai-text{transition:transform .3s ease,opacity .3s ease;}#ai-chat-f,#ai-chat-m{transform-origin:bottom right;transition:opacity .2s ease,transform .2s ease;}#ai-chat-f.ai-hidden,#ai-chat-m.ai-hidden{opacity:0;transform:translateY(10px) scale(.98);pointer-events:none;}.ai-bubble-u{background:#0f4a3c;color:#fff;border-radius:6px 6px 2px 6px;padding:8px 12px;max-width:85%;margin-left:auto;font-size:13.5px;line-height:1.5;}.ai-bubble-b{background:#fff;border:1px solid #cfe6dc;border-radius:6px 6px 6px 2px;padding:8px 12px;max-width:85%;font-size:13.5px;line-height:1.5;color:#16211d;}.ai-sw{border-radius:9999px;padding:2px 10px;font-size:11px;font-weight:700;color:#fff;opacity:.7;}.ai-sw.on{background:#fff;color:#0f4a3c;opacity:1;}</style></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="w-full z-50 bg-surface-container-lowest"><div class="bg-primary text-on-primary py-1 px-4 lg:px-margin"><div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 font-label-sm text-label-sm"><div class="flex items-center gap-space-sm"><span class="font-medium opacity-90">भारत सरकार | Government of India</span><span class="opacity-40">•</span><span class="font-semibold text-secondary-fixed">PUBLIC REPOSITORY &amp; DISPATCH NETWORK</span><span class="opacity-40">•</span><span class="opacity-80">DAHD &amp; SPCA Integrated Interface</span></div><div class="flex items-center gap-space-md opacity-90"><a class="hover:underline" href="#main-content">Skip to Main Content</a><span class="opacity-40">|</span><div class="flex items-center gap-1"><button class="hover:underline">हिन्दी</button><span>/</span><button class="font-bold underline">English</button></div><span class="opacity-40">|</span><a class="hover:underline" data-path="helpdesk" href="#">Helpdesk</a><span class="opacity-40">|</span><span class="flex items-center gap-1 font-bold text-secondary-fixed"><span class="material-symbols-outlined text-[16px]">sensors</span>SYSTEM ONLINE: 99.98%</span></div></div></div><!-- Top Sovereign Registry Strip -->
+
+<div class="bg-surface-container-lowest py-2 px-4 lg:px-margin shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-4"><div class="flex items-center gap-4"><img alt="PashuSahay brand logo" class="h-16 w-auto object-contain" src="images/Icon/Main.png"><div class="flex flex-col"><div class="flex items-baseline gap-2"><span class="font-headline-md text-headline-md font-bold tracking-tight text-primary">PashuSahay</span><span class="font-title-md text-title-md text-on-surface-variant font-medium">/ पशुसहाय</span></div><span class="font-title-sm text-label-md font-semibold text-secondary uppercase tracking-wider">Digital Animal Welfare &amp; Emergency Response Platform</span><span class="font-body-sm text-body-sm text-outline">A Public-Service Digital Infrastructure for Citizen Reporting &amp; Veterinary Care</span></div></div><div class="flex items-center gap-4 self-end md:self-auto"><div class="hidden sm:flex flex-col text-right"><span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-wider flex items-center justify-end gap-1"><span class="inline-block w-2 h-2 rounded-full bg-secondary animate-pulse"></span> 24×7 EMERGENCY ASSISTANCE</span><span class="font-label-md text-label-md font-semibold text-primary">Toll-Free: 1962 / 1800-425-0012</span></div><a class="inline-flex items-center gap-2 bg-secondary text-on-secondary px-5 py-2.5 rounded hover:bg-on-secondary-container transition-colors font-title-md text-title-md font-semibold shadow-sm" data-path="report-an-animal" href="#"><span class="material-symbols-outlined text-[20px]">e911_emergency</span>Report Emergency</a></div></div></div><nav class="bg-surface-container-lowest shadow-[0_2px_4px_rgba(0,0,0,0.03)]" data-active-classes="border-b-2 border-primary text-primary font-bold bg-surface-container-low"><div class="max-w-7xl mx-auto px-4 lg:px-margin flex items-center justify-between overflow-x-auto"><div class="flex items-center py-1 w-full justify-between"><a aria-current="page" class="px-3 py-2 transition-colors whitespace-nowrap border-b-2 border-primary text-primary font-bold bg-surface-container-low" data-path="home" href="#">Home</a><a class="px-3 py-2 text-on-surface-variant hover:text-primary font-title-md text-body-md transition-colors whitespace-nowrap" data-path="citizen-services" href="#">Citizen Services</a><a class="px-3 py-2 text-on-surface-variant hover:text-primary font-title-md text-body-md transition-colors whitespace-nowrap" data-path="animal-rescue" href="#">Animal Rescue</a><a class="px-3 py-2 text-on-surface-variant hover:text-primary font-title-md text-body-md transition-colors whitespace-nowrap" data-path="veterinary-services" href="#">Veterinary Services</a><a class="px-3 py-2 text-on-surface-variant hover:text-primary font-title-md text-body-md transition-colors whitespace-nowrap" data-path="animal-health" href="#">Animal Health</a><a class="px-3 py-2 text-on-surface-variant hover:text-primary font-title-md text-body-md transition-colors whitespace-nowrap" data-path="gis-map-and-shelters" href="#">GIS Map &amp; Shelters</a><a class="px-3 py-2 text-on-surface-variant hover:text-primary font-title-md text-body-md transition-colors whitespace-nowrap" data-path="case-records" href="#">Case Records</a><a class="px-3 py-2 text-on-surface-variant hover:text-primary font-title-md text-body-md transition-colors whitespace-nowrap" data-path="notices" href="#">Notices</a></div></div></nav><div class="bg-tertiary-fixed text-on-tertiary-fixed py-2 px-4 lg:px-margin"><div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 font-body-sm text-body-sm"><div class="flex items-center gap-2"><span class="bg-tertiary-container text-tertiary-fixed font-label-sm text-label-sm font-bold uppercase px-2 py-0.5 rounded-sm tracking-wide">Important Public Notice</span><span class="font-medium">For injured, abandoned, or distressed animals across municipal &amp; rural jurisdictions, submit a location-enabled emergency report.</span></div><a class="font-label-md text-label-md font-bold text-tertiary hover:underline whitespace-nowrap" data-path="report-an-animal" href="#">SUBMIT INCIDENT REPORT →</a></div></div></header><main class="w-full bg-surface min-h-[614px]" id="main-content"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO / MAIN SERVICE AREA -->
+<section id="home-hero" class="w-full py-6 lg:py-8 px-4 lg:px-margin bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+<!-- Left Column (60%) -->
+<div class="lg:col-span-7 flex flex-col justify-center space-y-4">
+<div class="inline-flex items-center gap-2 self-start bg-surface-container px-3 py-1 rounded">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm font-bold tracking-widest text-primary uppercase">PUBLIC SERVICE DIGITAL INFRASTRUCTURE</span>
+</div>
+<h1 class="font-display text-display text-primary tracking-tight leading-tight lg:leading-[1.05]">
+          Connecting animals in distress with verified rescue squads, veterinary doctors, and district authorities.
+        </h1>
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm font-bold tracking-widest text-primary uppercase">PashuSahay &bull; पशुसहाय</span>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+PashuSahay is India's unified public-service digital infrastructure for animal welfare &amp; emergency response &mdash; connecting citizens, animal welfare organizations, licensed veterinarians and district animal husbandry departments to report, triage and track every case in real time.
+</p>
+</div>
+<div class="pt-2 flex flex-wrap items-center gap-3">
+<a class="inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3.5 rounded font-label-md text-label-md font-bold tracking-wide hover:bg-primary-container transition-colors shadow-sm" data-path="report-an-animal" href="#">
+<span class="material-symbols-outlined text-[20px]">emergency</span>
+            REPORT AN ANIMAL IN NEED
+          </a>
+<a class="inline-flex items-center gap-2 bg-surface-container-low text-primary px-5 py-3.5 rounded font-label-md text-label-md font-bold hover:bg-surface-container transition-colors" data-path="gis-map-and-shelters" href="#gis-network">
+            FIND VETERINARY &amp; DISPENSARY SUPPORT →
+          </a>
+</div>
+<div class="p-3 bg-surface-container-low rounded flex items-start gap-3 text-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">policy</span>
+<span>Accessible to all citizens, registered shelters, gaushalas, and accredited veterinary officers across municipal and panchayat jurisdictions under the Prevention of Cruelty to Animals Act, 1960.</span>
+</div>
+</div>
+<!-- Right Column (40%) -->
+<div class="lg:col-span-5 flex items-center justify-center h-full">
+<img alt="PashuSahay brand logo" class="h-auto w-full object-contain" src="images/Icon/Main.png">
+</div>
+</div>
+</section>
+<!-- SECTION 3: LIVE OPERATIONAL RESPONSE INFORMATION (Restrained Metrics Banner) -->
+<section id="telemetry" class="w-full py-8 px-4 lg:px-margin bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto flex flex-col space-y-6">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3">
+<div>
+<span class="font-label-sm text-label-sm font-bold tracking-widest text-primary-fixed uppercase">Real-Time Field Telemetry</span>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-primary">Field Response &amp; Incident Telemetry</h2>
+</div>
+<div class="flex items-center gap-2 bg-primary-container px-3 py-1.5 rounded text-label-sm font-label-sm text-on-primary-container">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+<span>[DEMO DATA — SYNCHRONIZED WITH STATE HUBS]</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="p-4 bg-primary-container rounded flex flex-col justify-between">
+<span class="font-label-md text-label-md text-on-primary-container">Active Rescue Incidents</span>
+<div class="flex items-baseline gap-2 mt-2">
+<span class="font-display text-display text-on-primary font-bold">42</span>
+<span class="font-body-sm text-body-sm text-secondary-fixed">Live cases</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-primary-fixed-variant mt-1">Under active field dispatch</span>
+</div>
+<div class="p-4 bg-primary-container rounded flex flex-col justify-between">
+<span class="font-label-md text-label-md text-on-primary-container">Registered Response Teams</span>
+<div class="flex items-baseline gap-2 mt-2">
+<span class="font-display text-display text-on-primary font-bold">188</span>
+<span class="font-body-sm text-body-sm text-primary-fixed">Active squads</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-primary-fixed-variant mt-1">Mobile rescue squads &amp; ambulances</span>
+</div>
+<div class="p-4 bg-primary-container rounded flex flex-col justify-between">
+<span class="font-label-md text-label-md text-on-primary-container">Empanelled Veterinary Centers</span>
+<div class="flex items-baseline gap-2 mt-2">
+<span class="font-display text-display text-on-primary font-bold">312</span>
+<span class="font-body-sm text-body-sm text-primary-fixed">Clinical hubs</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-primary-fixed-variant mt-1">District clinics &amp; govt dispensaries</span>
+</div>
+<div class="p-4 bg-primary-container rounded flex flex-col justify-between">
+<span class="font-label-md text-label-md text-on-primary-container">Median Dispatch Time</span>
+<div class="flex items-baseline gap-2 mt-2">
+<span class="font-display text-display text-on-primary font-bold">14.8</span>
+<span class="font-body-sm text-body-sm text-secondary-fixed">Minutes</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-primary-fixed-variant mt-1">Combined rural &amp; urban intake latency</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 text-body-sm font-body-sm text-primary-fixed-dim">
+<span>Audited by Animal Welfare Board &amp; State Veterinary Directorates • Synchronized at 10-second intervals</span>
+<a class="font-label-md text-label-md font-bold text-secondary-fixed hover:underline flex items-center gap-1" data-path="case-records" href="#case-ledger">
+          View Operational Network Registry →
+        </a>
+</div>
+</div>
+</section>
+<!-- SECTION 2: PUBLIC CITIZEN SERVICES DIRECTORY (4-Column Grid) -->
+<section class="w-full py-12 px-4 lg:px-margin bg-surface" id="citizen-services">
+<div class="max-w-7xl mx-auto flex flex-col space-y-8">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Service 1 -->
+<div class="bg-surface-container-lowest p-5 rounded flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[24px]">medical_services</span>
+</div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-2">Report an Injured Animal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Submit immediate geo-tagged incident report with photo upload for street or domestic animals in distress.</p>
+</div>
+<a class="mt-4 pt-3 inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors border-t border-outline-variant" data-path="report-an-animal" href="#">
+            Access Service <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-container-lowest p-5 rounded flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[24px]">agriculture</span>
+</div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-2">Report Abandoned Livestock</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Notify local gaushalas, gram panchayat units, and municipal officers for stranded or abandoned cattle/equines.</p>
+</div>
+<a class="mt-4 pt-3 inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors border-t border-outline-variant" data-path="report-an-animal" href="#">
+            Access Service <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-container-lowest p-5 rounded flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[24px]">local_hospital</span>
+</div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-2">Request Veterinary Assistance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Connect with the nearest government veterinary hospital, mobile clinic, or tele-triage BVSc doctor.</p>
+</div>
+<a class="mt-4 pt-3 inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors border-t border-outline-variant" data-path="veterinary-services" href="#veterinary-network">
+            Access Service <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface-container-lowest p-5 rounded flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[24px]">holiday_village</span>
+</div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-2">Find Nearby Animal Shelter</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Search verified shelters, accredited gaushalas, and canine rehabilitation centers by district jurisdiction.</p>
+</div>
+<a class="mt-4 pt-3 inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors border-t border-outline-variant" data-path="gis-map-and-shelters" href="#gis-network">
+            Access Service <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 5 -->
+<div class="bg-surface-container-lowest p-5 rounded flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[24px]">manage_search</span>
+</div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-2">Track a Rescue Case</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Check real-time clinical triage, admission status, and medical case sheet via your 10-digit Case ID.</p>
+</div>
+<a class="mt-4 pt-3 inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors border-t border-outline-variant" data-path="case-records" href="#case-ledger">
+            Access Service <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 6 -->
+<div class="bg-surface-container-lowest p-5 rounded flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[24px]">vaccines</span>
+</div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-2">Animal Birth Control &amp; Rabies</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Information and slot booking for municipal ABC sterilization drives and state anti-rabies vaccination clinics.</p>
+</div>
+<a class="mt-4 pt-3 inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors border-t border-outline-variant" data-path="animal-health" href="#health-guidelines">
+            Access Service <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 7 -->
+<div class="bg-surface-container-lowest p-5 rounded flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[24px]">handshake</span>
+</div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-2">Volunteer &amp; Foster Network</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Official citizen registration for emergency transport volunteers, foster homes, and community feeder ID cards.</p>
+</div>
+<a class="mt-4 pt-3 inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors border-t border-outline-variant" data-path="gis-map-and-shelters" href="#">
+            Access Service <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 8 -->
+<div class="bg-surface-container-lowest p-5 rounded flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[24px]">call</span>
+</div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-2">Emergency Helpline Directory</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">State-wise 24×7 animal helpline numbers, SPCA nodal officers, and rapid response units across India.</p>
+</div>
+<a class="mt-4 pt-3 inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors border-t border-outline-variant" data-path="report-an-animal" href="#">
+            Access Service <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2B: CITIZEN ANIMAL REPORT (Single-Page Module) -->
+<section class="w-full py-12 px-4 lg:px-margin bg-surface-container-low" id="report-an-animal">
+<div class="max-w-7xl mx-auto flex flex-col space-y-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Left: Report form -->
+<form class="lg:col-span-7 bg-surface-container-lowest p-6 rounded shadow-sm flex flex-col space-y-5" id="citizen-report-form" novalidate>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-name">Full Name <span class="text-error">*</span></label>
+<input id="cr-name" name="name" type="text" required placeholder="e.g. Aniketh Sharma" class="px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none" />
+</div>
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-mobile">Mobile Number <span class="text-error">*</span></label>
+<input id="cr-mobile" name="mobile" type="tel" required placeholder="10-digit mobile" maxlength="10" class="px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none" />
+</div>
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-animal">Animal Category <span class="text-error">*</span></label>
+<select id="cr-animal" name="animal" class="px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none">
+<option value="">Select animal</option>
+<option>Street Dog / Puppy</option>
+<option>Cat / Kitten</option>
+<option>Cattle (Cow / Bull / Calf)</option>
+<option>Goat / Sheep</option>
+<option>Horse / Donkey / Mule</option>
+<option>Bird (Pigeon / Kite / Parrot)</option>
+<option>Wild Animal</option>
+<option>Other</option>
+</select>
+</div>
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-condition">Condition Observed <span class="text-error">*</span></label>
+<select id="cr-condition" name="condition" class="px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none">
+<option value="">Select condition</option>
+<option>Injured / Bleeding</option>
+<option>Sick / Unable to stand</option>
+<option>Stranded in traffic / Railway</option>
+<option>Abused or Muzzled</option>
+<option>Abandoned Livestock</option>
+<option>Dead carcass</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-urgency">Emergency Urgency Level <span class="text-error">*</span></label>
+<select id="cr-urgency" name="urgency" class="px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none">
+<option value="">Select triage level</option>
+<option>Critical - may not survive without immediate care</option>
+<option>Urgent - needs same-day rescue</option>
+<option>Routine - verify and schedule a visit</option>
+</select>
+</div>
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-pin">PIN Code <span class="text-error">*</span></label>
+<input id="cr-pin" name="pin" type="text" inputmode="numeric" maxlength="6" required placeholder="6-digit PIN" class="px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none" />
+</div>
+</div>
+
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-location">Location (Landmark / Address) <span class="text-error">*</span></label>
+<div class="flex gap-2">
+<input id="cr-location" name="location" type="text" required placeholder="Street, landmark, district" class="flex-1 px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none" />
+<button type="button" id="cr-locate" class="px-4 py-2.5 rounded border border-primary text-primary font-label-md text-label-md font-bold whitespace-nowrap hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px] align--2">my_location</span> Use GPS
+</button>
+</div>
+</div>
+
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-landmark">Specific Landmark / Nearest Gate or Pole</label>
+<input id="cr-landmark" name="landmark" type="text" placeholder="e.g., Opposite Anand Milk Dairy Gate or Near Shyambazar Metro Gate 3" class="px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none" />
+</div>
+
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-details">Describe the Incident</label>
+<textarea id="cr-details" name="details" rows="4" placeholder="Animal age approx., injury type, traffic risk, who is present at the spot..." class="px-3 py-2.5 font-body-md text-body-md rounded border focus:outline-none resize-y"></textarea>
+</div>
+
+<div class="flex flex-col space-y-1.5">
+<label class="font-label-md text-label-md" for="cr-photo">Photo / Video Evidence</label>
+<input id="cr-photo" name="photo" type="file" accept="image/*,video/*" multiple class="px-3 py-2 font-body-sm text-body-sm rounded border file:mr-3 file:px-3 file:py-1.5 file:rounded file:border-0 file:bg-surface-container file:text-on-surface file:font-label-md file:text-label-md" />
+<span class="font-body-sm text-body-sm text-outline">Optional - but geo-tagged photos reduce verification time by up to 60%.</span>
+</div>
+
+<label class="flex items-start gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<input type="checkbox" id="cr-consent" class="mt-1 w-4 h-4 accent-primary" checked />
+<span>I confirm the information is accurate and I can be contacted on the mobile number above.</span>
+</label>
+
+<div class="pt-1 flex flex-wrap items-center gap-4">
+<button type="submit" class="inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded font-label-md text-label-md font-bold tracking-wide hover:bg-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">send</span>
+SUBMIT ANIMAL REPORT
+</button>
+<span class="font-body-sm text-body-sm text-outline">Average dispatch time: 14 min</span>
+</div>
+
+<div id="cr-success" class="hidden p-4 rounded border border-primary bg-primary-container text-on-primary font-body-md text-body-md"></div>
+</form>
+
+<!-- Right: Process + helpline -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<div class="bg-surface-container-lowest p-6 rounded shadow-sm">
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-4">How your report moves</h3>
+<ol class="flex flex-col space-y-4">
+<li class="flex items-start gap-3">
+<span class="w-7 h-7 shrink-0 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold grid place-items-center">1</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"><b class="text-on-surface">Report raised</b> - Case ID generated instantly and sent to your mobile by SMS.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-7 h-7 shrink-0 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold grid place-items-center">2</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"><b class="text-on-surface">District verification</b> - Control room confirms the location within 15 minutes.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-7 h-7 shrink-0 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold grid place-items-center">3</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"><b class="text-on-surface">Team assigned</b> - Nearest rescue squad, NGO volunteer, or BVSc doctor dispatched.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-7 h-7 shrink-0 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold grid place-items-center">4</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"><b class="text-on-surface">Track it</b> - Live status available under the Rescue Case Ledger on this page.</span>
+</li>
+</ol>
+<a class="mt-5 pt-4 border-t border-outline-variant inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors" data-path="case-records" href="#case-ledger">
+Track an existing Case ID <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+
+<div class="bg-surface-container-lowest p-6 rounded shadow-sm">
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface mb-3">Not able to use the form?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Call the national animal emergency helpline - available 24x7 in Hindi, English, and regional languages.</p>
+<div class="flex flex-col gap-2 font-label-md text-label-md font-bold">
+<span class="flex items-center gap-2 text-primary"><span class="material-symbols-outlined text-[18px]">call</span> Toll-Free: 1962</span>
+<span class="flex items-center gap-2 text-primary"><span class="material-symbols-outlined text-[18px]">support_agent</span> Alternate: 1800-425-0012</span>
+<span class="flex items-center gap-2 text-primary"><span class="material-symbols-outlined text-[18px]">emergency</span> Police / Animal Welfare: 112</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 4: GIS MAP & DISTRICT FINDER -->
+<section class="w-full py-12 px-4 lg:px-margin bg-surface-container-low" id="gis-network">
+<div class="max-w-7xl mx-auto flex flex-col space-y-6">
+
+<!-- Search & Filters -->
+<div class="bg-surface-container-lowest p-4 rounded shadow-sm grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+<div class="md:col-span-4 relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-3 py-2.5 bg-surface rounded text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest" placeholder="Search by District or City (e.g. Kolkata, Anand, New Delhi)" type="text">
+</div>
+<div class="md:col-span-3 relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-outline text-[20px]">pin_drop</span>
+<input class="w-full pl-10 pr-3 py-2.5 bg-surface rounded text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest" placeholder="Postal PIN Code" type="text">
+</div>
+<div class="md:col-span-3">
+<select class="w-full px-3 py-2.5 bg-surface rounded text-body-md font-body-md text-on-surface focus:outline-none">
+<option>All Public Facilities</option>
+<option>State Veterinary Polyclinic</option>
+<option>Registered Gaushala / Sanctuary</option>
+<option>Mobile Veterinary Dispensary (MVD)</option>
+<option>SPCA Canine Rescue Station</option>
+</select>
+</div>
+<div class="md:col-span-2">
+<button class="w-full bg-primary text-on-primary py-2.5 px-3 rounded font-label-md text-label-md font-bold flex items-center justify-center gap-1 hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">my_location</span>
+            Detect GPS
+          </button>
+</div>
+</div>
+<!-- Map & Facility Panel -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+<!-- Interactive GIS Map Box -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded overflow-hidden shadow-sm flex flex-col">
+<div class="w-full h-[420px] bg-cover bg-center relative" data-location="Kolkata, India" style="background:linear-gradient(135deg,#0b352a 0%,#0f4a3c 45%,#2f9e7e 100%)">
+<!-- Simulated GIS Control HUD -->
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm p-3 rounded shadow-sm max-w-xs space-y-1">
+<span class="font-label-sm text-label-sm font-bold text-primary block">GIS MAP LAYER: ACTIVE VET ASSETS</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Showing certified facilities within 25 km radius of municipal center.</p>
+<div class="flex items-center gap-3 pt-2 text-label-sm font-label-sm text-on-surface">
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-primary inline-block"></span> Hospital</span>
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-secondary inline-block"></span> Shelter</span>
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-tertiary-container inline-block"></span> Ambulance</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Selected Facility Inspector -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded p-6 shadow-sm flex flex-col justify-between space-y-4">
+<div class="space-y-4">
+<div class="flex items-center justify-between pb-2">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-2 py-0.5 rounded">SELECTED RECORD</span>
+<span class="font-label-sm text-label-sm text-outline font-mono">UID: WB-VET-0091</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Salt Lake State Veterinary Polyclinic</h3>
+<p class="font-body-sm text-body-sm text-secondary font-semibold mt-1">Ward 31, Bidhannagar, North 24 Parganas</p>
+</div>
+<div class="space-y-2 pt-2 text-body-sm font-body-sm text-on-surface">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">schedule</span>
+<span><strong>Operating Hours:</strong> 24×7 Trauma &amp; In-patient Facility</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">badge</span>
+<span><strong>Duty Medical Staff:</strong> 4 On-call Surgeons, 6 Veterinary Technicians</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">biotech</span>
+<span><strong>Capabilities:</strong> Oxygen Support, Digital X-Ray, Large Animal Hydraulic Hoist</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">contact_phone</span>
+<span><strong>Emergency Direct:</strong> +91 33 2337 4102 / Ext 14</span>
+</div>
+</div>
+</div>
+<div class="space-y-2 pt-4">
+<button class="w-full bg-primary text-on-primary py-2.5 rounded font-label-md text-label-md font-bold hover:bg-primary-container transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+              Get Route Navigation
+            </button>
+<button class="w-full bg-surface-container text-on-surface py-2.5 rounded font-label-md text-label-md font-bold hover:bg-surface-container-high transition-colors">
+              Dispatch Referral Case Here
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: ANIMAL HEALTH & LIVESTOCK WELFARE (Public Advisory & Knowledge Base) -->
+<section class="w-full py-12 px-4 lg:px-margin bg-surface-container-lowest" id="health-guidelines">
+<div class="max-w-7xl mx-auto flex flex-col space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Advisory 1 -->
+<div class="bg-surface-container-low p-6 rounded flex flex-col justify-between space-y-4">
+<div class="space-y-3">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-primary font-bold font-mono">01</div>
+<h3 class="font-title-lg text-title-lg font-bold text-primary">Street Animal First Aid Protocol</h3>
+<ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+<li>• Safe containment: approach in low stance; do not crowd traumatized canines.</li>
+<li>• Gentle wound flush: clean surface trauma with sterile saline or Betadine solution.</li>
+<li>• Strict prohibition: avoid human NSAIDs (Ibuprofen/Paracetamol is fatal to pets).</li>
+<li>• Keep animal insulated and warm; wait for certified field squad arrival.</li>
+</ul>
+</div>
+<a class="font-label-sm text-label-sm font-bold text-primary hover:underline flex items-center gap-1" data-path="notices" href="#">
+            Download SOP Manual (PDF 1.2 MB) →
+          </a>
+</div>
+<!-- Advisory 2 -->
+<div class="bg-surface-container-low p-6 rounded flex flex-col justify-between space-y-4">
+<div class="space-y-3">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-primary font-bold font-mono">02</div>
+<h3 class="font-title-lg text-title-lg font-bold text-primary">Livestock Health &amp; Seasonal Diseases</h3>
+<ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+<li>• Lumpy Skin Disease (LSD): daily skin lesion surveillance and vector spraying.</li>
+<li>• FMD (Foot &amp; Mouth Disease): adhere strictly to the biannual ring vaccination calendar.</li>
+<li>• Milch Cattle Hydration: supply electrolytes during acute heatwave conditions.</li>
+<li>• Immediate isolation of bovine livestock displaying nasal discharge or high fever.</li>
+</ul>
+</div>
+<a class="font-label-sm text-label-sm font-bold text-primary hover:underline flex items-center gap-1" data-path="veterinary-services" href="#">
+            Vaccination Schedule Chart →
+          </a>
+</div>
+<!-- Advisory 3 -->
+<div class="bg-surface-container-low p-6 rounded flex flex-col justify-between space-y-4">
+<div class="space-y-3">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-primary font-bold font-mono">03</div>
+<h3 class="font-title-lg text-title-lg font-bold text-primary">Canine Anti-Rabies &amp; ABC Protocols</h3>
+<ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+<li>• Community dog vaccination: annual booster with ear-notch identification.</li>
+<li>• Pre- and post-bite management: scrub wound under running tap with carbolic soap for 15 min.</li>
+<li>• Animal Birth Control Rules 2023: mandatory catch-neuter-vaccinate-release to original territory.</li>
+<li>• Designated community feeding locations to prevent territorial disputes.</li>
+</ul>
+</div>
+<a class="font-label-sm text-label-sm font-bold text-primary hover:underline flex items-center gap-1" data-path="notices" href="#">
+            ABC Rules 2023 Gazette →
+          </a>
+</div>
+<!-- Advisory 4 -->
+<div class="bg-surface-container-low p-6 rounded flex flex-col justify-between space-y-4">
+<div class="space-y-3">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-primary font-bold font-mono">04</div>
+<h3 class="font-title-lg text-title-lg font-bold text-primary">Emergency Avian &amp; Equine Care</h3>
+<ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+<li>• Glass-coated manja injuries: cut kite string without pulling; wrap wings in towel.</li>
+<li>• Working equines: restrict heavy load carriage between 11:00 AM – 3:30 PM in summer.</li>
+<li>• Hoof hygiene: clean daily to mitigate bacterial hoof rot during monsoon seasons.</li>
+<li>• Avian dehydration: offer oral electrolyte drops using a sterile needleless syringe.</li>
+</ul>
+</div>
+<a class="font-label-sm text-label-sm font-bold text-primary hover:underline flex items-center gap-1" data-path="veterinary-services" href="#">
+            Equine Care Standards Guide →
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: RECENT RESCUE & WELFARE CASES (Official Case Ledger / Table) -->
+<section class="w-full py-12 px-4 lg:px-margin bg-surface" id="case-ledger">
+<div class="max-w-7xl mx-auto flex flex-col space-y-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="flex items-center gap-2">
+<input class="px-3 py-2 bg-surface-container-lowest rounded text-body-sm font-body-sm text-on-surface focus:outline-none" placeholder="Filter by Case ID (e.g. PS-WB-...)" type="text">
+<button class="bg-primary text-on-primary px-4 py-2 rounded font-label-sm text-label-sm font-bold">Search</button>
+</div>
+</div>
+<!-- Formal Government Table -->
+<div class="w-full overflow-x-auto rounded bg-surface-container-lowest shadow-sm">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="bg-surface-container-low text-on-surface font-label-md text-label-md">
+<th class="py-3 px-4">Case ID</th>
+<th class="py-3 px-4">Date &amp; Time</th>
+<th class="py-3 px-4">District / Location</th>
+<th class="py-3 px-4">Species / Category</th>
+<th class="py-3 px-4">Reported Incident</th>
+<th class="py-3 px-4">Assigned Team</th>
+<th class="py-3 px-4">Clinical Status</th>
+</tr>
+</thead>
+<tbody class="text-on-surface">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4 font-mono font-bold text-primary">PS-WB-9421</td>
+<td class="py-3 px-4 text-on-surface-variant">24 Oct 2024, 09:15</td>
+<td class="py-3 px-4 font-medium">Kolkata, Shambazar</td>
+<td class="py-3 px-4">Canine (Indie Stray)</td>
+<td class="py-3 px-4 text-on-surface-variant">Deep laceration on paw, vehicular trauma</td>
+<td class="py-3 px-4">North Kolkata Squad #04</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed font-bold">
+                  [ Under Treatment ]
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-low/30">
+<td class="py-3 px-4 font-mono font-bold text-primary">PS-GJ-4401</td>
+<td class="py-3 px-4 text-on-surface-variant">24 Oct 2024, 08:30</td>
+<td class="py-3 px-4 font-medium">Anand, Rural Gujarat</td>
+<td class="py-3 px-4">Desi Gir Calf</td>
+<td class="py-3 px-4 text-on-surface-variant">Dehydrated, separated from dam on highway</td>
+<td class="py-3 px-4">Kaira District Mobile Vet Unit</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed font-bold">
+                  [ Admitted to Goshala ]
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4 font-mono font-bold text-primary">PS-DL-9182</td>
+<td class="py-3 px-4 text-on-surface-variant">23 Oct 2024, 18:40</td>
+<td class="py-3 px-4 font-medium">Hauz Khas, New Delhi</td>
+<td class="py-3 px-4">Canine (Community Dog)</td>
+<td class="py-3 px-4 text-on-surface-variant">Suspected limb fracture, immobile</td>
+<td class="py-3 px-4">South Delhi SPCA Unit</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-label-sm font-label-sm bg-surface-container text-on-surface font-bold">
+                  [ Closed / Rehabilitated ]
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-low/30">
+<td class="py-3 px-4 font-mono font-bold text-primary">PS-UP-1029</td>
+<td class="py-3 px-4 text-on-surface-variant">23 Oct 2024, 14:10</td>
+<td class="py-3 px-4 font-medium">Varanasi Rural, UP</td>
+<td class="py-3 px-4">Working Bullock</td>
+<td class="py-3 px-4 text-on-surface-variant">Hoof rot and severe exhaustion</td>
+<td class="py-3 px-4">District Veterinary Dispensary</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-label-sm font-label-sm bg-tertiary-fixed text-on-tertiary-fixed font-bold">
+                  [ In Recovery ]
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4 font-mono font-bold text-primary">PS-KA-3319</td>
+<td class="py-3 px-4 text-on-surface-variant">23 Oct 2024, 11:05</td>
+<td class="py-3 px-4 font-medium">Indiranagar, Bengaluru</td>
+<td class="py-3 px-4">Feline (Kitten)</td>
+<td class="py-3 px-4 text-on-surface-variant">Trapped in stormwater drain</td>
+<td class="py-3 px-4">BBMP Animal Rescue Squad</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed font-bold">
+                  [ Rescued &amp; Fostered ]
+                </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Action Footer for Ledger -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 bg-surface-container-low rounded text-body-sm font-body-sm text-on-surface-variant">
+<span>Displaying 5 of 42 active cases currently deployed across 14 state control rooms.</span>
+<div class="flex items-center gap-4">
+<a class="font-label-md text-label-md font-bold text-primary hover:underline flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">picture_as_pdf</span>
+            Download Monthly Case Gazette (PDF)
+          </a>
+<span class="opacity-40">|</span>
+<a class="font-label-md text-label-md font-bold text-primary hover:underline" href="#">
+            Search Public Archive →
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: VETERINARY NETWORK & CLINICAL TRIAGE -->
+<section class="w-full py-12 px-4 lg:px-margin bg-surface-container-lowest" id="veterinary-network">
+<div class="max-w-7xl mx-auto flex flex-col space-y-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Left: Authentic field photo -->
+<div class="lg:col-span-6 relative rounded overflow-hidden shadow-sm bg-surface-container">
+<img alt="National livestock disease surveillance and emergency dispatch control room" class="w-full h-[460px] object-cover object-center" src="images/landing/Veterinary.png">
+<div class="p-3 bg-surface-container-lowest text-body-sm font-body-sm text-on-surface-variant">
+<strong>Command &amp; Control Grid:</strong> State disease surveillance dashboard streaming live outbreak telemetry, vaccination coverage, and emergency dispatch status to district response units.
+          </div>
+</div>
+<!-- Right: Framework Checklist -->
+<div class="lg:col-span-6 flex flex-col space-y-5">
+<div class="p-4 bg-surface-container-low rounded space-y-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">verified_user</span>
+<h3 class="font-title-lg text-title-lg font-bold text-primary">Verified BVSc &amp; AH Practitioners</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">All clinical interventions, anesthesia approvals, and antibiotic regimens require direct authentication by state-licensed veterinary officers, preventing unqualified quackery.</p>
+</div>
+<div class="p-4 bg-surface-container-low rounded space-y-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">receipt_long</span>
+<h3 class="font-title-lg text-title-lg font-bold text-primary">Digital Treatment Sheets &amp; Prescriptions</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Complete digitized audit trail for administered anti-serums, rabies vaccines, and controlled pain medications logged to the permanent animal case registry.</p>
+</div>
+<div class="p-4 bg-surface-container-low rounded space-y-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">airport_shuttle</span>
+<h3 class="font-title-lg text-title-lg font-bold text-primary">Mobile Veterinary Dispensaries (MVD)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fleet of government-aligned mobile surgical ambulances equipped with ultrasonic diagnostics, wound debridement kits, and hydraulic recumbent animal stretchers.</p>
+</div>
+<div class="p-4 bg-surface-container-low rounded space-y-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">shield_with_house</span>
+<h3 class="font-title-lg text-title-lg font-bold text-primary">District Quarantine &amp; Post-Op Monitoring</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Structured post-operative confinement protocols to prevent hospital-acquired zoonoses and track daily healing markers before animal territorial repatriation.</p>
+</div>
+<div class="pt-2">
+<button class="bg-primary text-on-primary px-6 py-3 rounded font-label-md text-label-md font-bold tracking-wide hover:bg-primary-container transition-colors shadow-sm">
+              VETERINARY DIRECTORY &amp; CONSULTATION PROTOCOL →
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: SANCTUARY & GAUSHALA SPOTLIGHT (Field Context) -->
+<section id="sanctuary-spotlight" class="w-full py-10 px-4 lg:px-margin bg-surface-container-low">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-5 flex flex-col space-y-3">
+<span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-widest">Sanctuary Capacity Management</span>
+<h2 class="font-headline-md text-headline-md font-bold text-primary">Ethical Rehabilitation &amp; Bovine Sanctuary Linkage</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          PashuSahay maintains continuous telemetry with over 1,400 registered gaushalas across Gujarat, Rajasthan, and Haryana. Recovering indigenous cattle, calves, and retired draft animals receive lifelong dignified pasture care and feed subsidies.
+        </p>
+<div class="pt-2 flex items-center gap-4 text-body-sm font-body-sm text-on-surface">
+<div>
+<span class="block font-bold text-headline-sm text-primary">1,420+</span>
+<span>Registered Gaushalas</span>
+</div>
+<div class="h-8 w-px bg-outline-variant"></div>
+<div>
+<span class="block font-bold text-headline-sm text-primary">48,000+</span>
+<span>Cattle Maintained</span>
+</div>
+<div class="h-8 w-px bg-outline-variant"></div>
+<div>
+<span class="block font-bold text-headline-sm text-primary">100%</span>
+<span>VCI Tagged</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 overflow-hidden rounded shadow-sm bg-surface-container-lowest">
+
+<div class="p-3 text-label-sm font-label-sm text-on-surface-variant flex items-center justify-between">
+<span>Official Gir Sanctuary Unit, Kathiawar Region • Real-time forage &amp; medical telemetry linked to PashuSahay</span>
+<span class="font-mono text-primary font-bold">STATE REG #GJ-AH-2021-99</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 10: OFFICIAL NOTICES, GAZETTES & CIRCULARS -->
+<section class="w-full py-12 px-4 lg:px-margin bg-surface" id="notices">
+<div class="max-w-7xl mx-auto flex flex-col space-y-6">
+<div class="bg-surface-container-lowest rounded shadow-sm">
+<!-- Notice 1 -->
+<div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-[28px] shrink-0 mt-1">description</span>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold text-secondary">Circular #08/2024</span>
+<span class="text-body-sm text-body-sm text-outline">Date: 22 Oct 2024</span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-on-surface">Revised Standard Operating Procedures for Municipal Animal Birth Control (ABC) Implementation</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Includes mandatory post-op stay durations, CCTV monitoring in surgical suites, and humane cage transportation criteria.</p>
+</div>
+</div>
+<a class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 bg-surface-container text-primary rounded font-label-sm text-label-sm font-bold hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">download</span>
+            PDF (240 KB)
+          </a>
+</div>
+<!-- Notice 2 -->
+<div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-[28px] shrink-0 mt-1">description</span>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold text-secondary">Advisory #14/2024</span>
+<span class="text-body-sm text-body-sm text-outline">Date: 18 Oct 2024</span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-on-surface">State-wide Surveillance and Ring Vaccination Protocol for Bovine Lumpy Skin Disease</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Guidelines for cattle movement restrictions, goat pox vaccine dosage, and mandatory biosecurity in dairy clusters.</p>
+</div>
+</div>
+<a class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 bg-surface-container text-primary rounded font-label-sm text-label-sm font-bold hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">download</span>
+            PDF (410 KB)
+          </a>
+</div>
+<!-- Notice 3 -->
+<div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-[28px] shrink-0 mt-1">description</span>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold text-secondary">Circular #07/2024</span>
+<span class="text-body-sm text-body-sm text-outline">Date: 12 Oct 2024</span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-on-surface">Mandatory Microchipping and Registration Guidelines for Rescued Working Equines</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rules for horse and mule digital IDs, annual fitness certificates, and humane working hour regulations.</p>
+</div>
+</div>
+<a class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 bg-surface-container text-primary rounded font-label-sm text-label-sm font-bold hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">download</span>
+            PDF (180 KB)
+          </a>
+</div>
+<!-- Notice 4 -->
+<div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-[28px] shrink-0 mt-1">description</span>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold text-secondary">Public Notice</span>
+<span class="text-body-sm text-body-sm text-outline">Date: 05 Oct 2024</span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-on-surface">Schedule of Free Rabies Vaccination Camps across North and Central Kolkata Wards</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Timetable of mobile veterinary vans for free canine and feline anti-rabies immunization from 1 Nov to 15 Nov.</p>
+</div>
+</div>
+<a class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 bg-surface-container text-primary rounded font-label-sm text-label-sm font-bold hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">download</span>
+            PDF (150 KB)
+          </a>
+</div>
+</div>
+</div>
+</section>
+
+</div></main><!-- AI ASSIST -->
+<div id="ai-chat-f" class="ai-hidden fixed bottom-24 right-8 z-[70] w-80 sm:w-96 bg-surface-container-lowest border border-outline-variant rounded-lg shadow-xl overflow-hidden">
+<div class="bg-primary text-on-primary px-4 py-3 flex items-center gap-3 border-b-2 border-secondary">
+<span class="relative shrink-0">
+<img id="ai-chat-avatar-f" alt="PashuSahay AI" class="w-10 h-10 rounded-full object-cover ring-2 ring-white/40 bg-surface-container" src="images/Icon/female_ai_help_desk.jpg">
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-secondary-fixed border-2 border-primary animate-pulse"></span>
+</span>
+<div class="flex-1 min-w-0">
+<div id="ai-chat-name-f" class="font-title-md text-title-md font-bold truncate leading-tight">Anaya</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm opacity-95"><span id="ai-chat-role-f" class="truncate">PashuSahay Female AI</span><span class="opacity-60">•</span><span class="font-semibold">Online</span></div>
+</div>
+<div class="flex items-center gap-0.5 bg-white/15 rounded-full p-0.5">
+<button class="ai-sw on" data-ai="0">Female</button>
+<button class="ai-sw" data-ai="1">Male</button>
+</div>
+<button id="ai-close-f" aria-label="Close chat" class="w-8 h-8 rounded-full hover:bg-white/15 flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">close</span></button>
+</div>
+<div id="ai-msgs-f" class="h-64 overflow-y-auto p-3 space-y-2 bg-surface"></div>
+<div class="px-2.5 pt-2 flex flex-wrap gap-1.5">
+<a data-path="report-an-animal" href="#" class="px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold">Report Emergency</a>
+<a data-path="case-records" href="#" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold">Track Case ID</a>
+<a href="tel:1962" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold">Call 1962</a>
+</div>
+<div class="p-2.5 flex gap-2">
+<input id="ai-input-f" type="text" placeholder="Type your message…" class="flex-1 min-w-0 px-3 py-2 rounded border border-outline-variant font-body-sm text-body-sm focus:outline-none">
+<button id="ai-send-f" aria-label="Send" class="w-10 h-10 shrink-0 rounded bg-primary text-on-primary flex items-center justify-center hover:bg-primary-container transition-colors"><span class="material-symbols-outlined text-[20px]">send</span></button>
+</div>
+</div>
+<div id="ai-chat-m" class="ai-hidden fixed bottom-24 right-8 z-[70] w-80 sm:w-96 bg-surface-container-lowest border border-outline-variant rounded-lg shadow-xl overflow-hidden">
+<div class="bg-primary text-on-primary px-4 py-3 flex items-center gap-3 border-b-2 border-secondary">
+<span class="relative shrink-0">
+<img id="ai-chat-avatar-m" alt="PashuSahay AI" class="w-10 h-10 rounded-full object-cover ring-2 ring-white/40 bg-surface-container" src="images/Icon/male_ai_help_desk.png">
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-secondary-fixed border-2 border-primary animate-pulse"></span>
+</span>
+<div class="flex-1 min-w-0">
+<div id="ai-chat-name-m" class="font-title-md text-title-md font-bold truncate leading-tight">Arjun</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm opacity-95"><span id="ai-chat-role-m" class="truncate">PashuSahay Male AI</span><span class="opacity-60">•</span><span class="font-semibold">Online</span></div>
+</div>
+<div class="flex items-center gap-0.5 bg-white/15 rounded-full p-0.5">
+<button class="ai-sw" data-ai="0">Female</button>
+<button class="ai-sw on" data-ai="1">Male</button>
+</div>
+<button id="ai-close-m" aria-label="Close chat" class="w-8 h-8 rounded-full hover:bg-white/15 flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">close</span></button>
+</div>
+<div id="ai-msgs-m" class="h-64 overflow-y-auto p-3 space-y-2 bg-surface"></div>
+<div class="px-2.5 pt-2 flex flex-wrap gap-1.5">
+<a data-path="report-an-animal" href="#" class="px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold">Report Emergency</a>
+<a data-path="case-records" href="#" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold">Track Case ID</a>
+<a href="tel:1962" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold">Call 1962</a>
+</div>
+<div class="p-2.5 flex gap-2">
+<input id="ai-input-m" type="text" placeholder="Type your message…" class="flex-1 min-w-0 px-3 py-2 rounded border border-outline-variant font-body-sm text-body-sm focus:outline-none">
+<button id="ai-send-m" aria-label="Send" class="w-10 h-10 shrink-0 rounded bg-primary text-on-primary flex items-center justify-center hover:bg-primary-container transition-colors"><span class="material-symbols-outlined text-[20px]">send</span></button>
+</div>
+</div>
+<div id="ai-pill" class="fixed bottom-5 right-8 z-[70] flex items-center gap-2.5 max-w-xs sm:max-w-sm">
+<span class="min-w-0 ai-plain text-right">
+<span id="ai-text" class="block font-body-sm text-body-sm text-on-surface">Hi! I am Anaya. Need help?</span>
+</span>
+<button id="ai-icon" aria-label="Open AI chat" class="shrink-0 cursor-pointer">
+<img id="ai-avatar" alt="AI assistant" class="w-16 h-16 rounded-full object-cover border-2 border-primary bg-surface-container" src="images/Icon/female_ai_help_desk.jpg">
+</button>
+</div>
+<footer class="w-full bg-primary text-on-primary pt-12 pb-8"><div class="max-w-7xl mx-auto px-4 lg:px-margin"><div class="pb-8 mb-8 bg-primary-container p-6 rounded-lg flex flex-col md:flex-row md:items-center justify-between gap-4"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm font-bold text-on-primary">PashuSahay — Digital Animal Welfare Network</span><span class="font-body-md text-body-md text-on-primary-container">National Animal Welfare, Livestock Health &amp; Emergency Response Digital Infrastructure</span></div><div class="flex items-center gap-3"><a class="bg-secondary text-on-secondary px-4 py-2 rounded font-label-md text-label-md font-semibold hover:bg-on-secondary-container transition-colors" data-path="report-an-animal" href="#">Emergency SOS</a><a class="bg-surface-container-lowest text-primary px-4 py-2 rounded font-label-md text-label-md font-semibold hover:bg-surface-container-low transition-colors" data-path="helpdesk" href="#">National Helpdesk</a></div></div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12"><div class="flex flex-col"><h4 class="font-title-md text-title-md font-bold text-secondary-fixed mb-4">Citizen Services</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-primary-fixed-variant"><li class="hover:text-on-primary"><a data-path="report-an-animal" href="#">Report Injured Animal</a></li><li class="hover:text-on-primary"><a data-path="case-records" href="#">Track Case ID</a></li><li class="hover:text-on-primary"><a data-path="gis-map-and-shelters" href="#">Nearby Shelters</a></li><li class="hover:text-on-primary"><a data-path="ambulance-request" href="#">Ambulance Request</a></li><li class="hover:text-on-primary"><a data-path="cattle-registry" href="#">Cattle Registry</a></li></ul></div><div class="flex flex-col"><h4 class="font-title-md text-title-md font-bold text-secondary-fixed mb-4">Veterinary Network</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-primary-fixed-variant"><li class="hover:text-on-primary"><a data-path="practitioner-directory" href="#">BVSc Practitioner Directory</a></li><li class="hover:text-on-primary"><a data-path="veterinary-services" href="#">Tele-Triage Services</a></li><li class="hover:text-on-primary"><a data-path="disease-reporting" href="#">Disease Reporting (NADRS)</a></li><li class="hover:text-on-primary"><a data-path="mobile-ambulances" href="#">Mobile Ambulances</a></li><li class="hover:text-on-primary"><a data-path="vaccination-schedules" href="#">Vaccination Schedules</a></li></ul></div><div class="flex flex-col"><h4 class="font-title-md text-title-md font-bold text-secondary-fixed mb-4">Government &amp; Municipal</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-primary-fixed-variant"><li class="hover:text-on-primary"><a data-path="spca-coordination" href="#">SPCA Coordination</a></li><li class="hover:text-on-primary"><a data-path="census" href="#">ULB Stray Animal Census</a></li><li class="hover:text-on-primary"><a data-path="husbandry-offices" href="#">District Animal Husbandry Offices</a></li><li class="hover:text-on-primary"><a data-path="nodal-officers" href="#">State Nodal Officers</a></li><li class="hover:text-on-primary"><a data-path="panchayat-livestock" href="#">Gram Panchayat Units</a></li></ul></div><div class="flex flex-col"><h4 class="font-title-md text-title-md font-bold text-secondary-fixed mb-4">Information &amp; Rules</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-primary-fixed-variant"><li class="hover:text-on-primary"><a data-path="welfare-act-guidelines" href="#">Animal Welfare Act Guidelines</a></li><li class="hover:text-on-primary"><a data-path="rabies-protocol" href="#">National Rabies Protocol</a></li><li class="hover:text-on-primary"><a data-path="first-aid-handbooks" href="#">First Aid Handbooks</a></li><li class="hover:text-on-primary"><a data-path="notices" href="#">Official Gazette Notices</a></li><li class="hover:text-on-primary"><a data-path="open-data" href="#">Open Data &amp; APIs</a></li></ul></div><div class="flex flex-col"><h4 class="font-title-md text-title-md font-bold text-secondary-fixed mb-4">Institutional Governance</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-primary-fixed-variant"><li class="hover:text-on-primary"><a data-path="home" href="#">About PashuSahay</a></li><li class="hover:text-on-primary"><a data-path="accessibility" href="#">Accessibility Statement</a></li><li class="hover:text-on-primary"><a data-path="rti" href="#">Right to Information (RTI)</a></li><li class="hover:text-on-primary"><a data-path="privacy-policy" href="#">Privacy Policy</a></li><li class="hover:text-on-primary"><a data-path="terms" href="#">Terms of Service &amp; Disclaimer</a></li></ul></div></div><div class="pt-8 mt-4 bg-primary flex flex-col md:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-primary-fixed-dim"><p>Website content managed by Department of Animal Welfare &amp; Veterinary Infrastructure • Designed for Citizen Accessibility (GIGW Compliant)</p><p>Portal Version 3.4.1 • Last Updated: 24 October 2024</p></div></div></footer><script id="page-router">
+(function () {
+  /* ---- Single-page router: data-path links jump inside this page only ---- */
+  var MAP = {
+    'home': '',
+    'citizen-services': 'citizen-services',
+    'report-an-animal': 'report-an-animal',
+    'animal-rescue': 'report-an-animal',
+    'case-records': 'case-ledger',
+    'gis-map-and-shelters': 'gis-network',
+    'veterinary-services': 'veterinary-network',
+    'animal-health': 'health-guidelines',
+    'notices': 'notices',
+
+
+    'welfare-act-guidelines': 'health-guidelines',
+    'rabies-protocol': 'health-guidelines',
+    'vaccination-schedules': 'health-guidelines',
+    'first-aid-handbooks': 'health-guidelines',
+    'disease-reporting': 'health-guidelines',
+    'ambulance-request': 'veterinary-network',
+    'mobile-ambulances': 'veterinary-network',
+    'practitioner-directory': 'veterinary-network',
+    'husbandry-offices': 'veterinary-network',
+    'census': 'gis-network',
+    'cattle-registry': 'citizen-services'
+  };
+
+  var nav = document.querySelector('nav[data-active-classes]');
+  var ACTIVE = nav ? nav.getAttribute('data-active-classes').split(/\s+/) : [];
+  var INACTIVE = ['text-on-surface-variant', 'hover:text-primary', 'font-title-md', 'text-body-md'];
+
+  function scrollPageTo(y) {
+    var max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    y = Math.max(0, Math.min(y, max));
+    if ('scrollBehavior' in document.documentElement.style) {
+      window.scrollTo({ top: y, behavior: 'instant' });
+    } else {
+      window.scrollTo(0, y);
+    }
+  }
+
+  function jumpTo(el) {
+    var hdr = document.querySelector('header');
+    var off = (hdr ? hdr.offsetHeight : 0) + 12;
+    var top = el.getBoundingClientRect().top + window.pageYOffset - off;
+    scrollPageTo(top);
+  }
+
+  function findTarget(path) {
+    if (path in MAP) {
+      var id = MAP[path];
+      return id ? document.getElementById(id) : null;
+    }
+    return document.getElementById(path);
+  }
+
+  /* ---- Tab-style SPA: each button shows its own section(s), no scrolling ---- */
+  var SHOW = {
+    'home-hero': ['home-hero', 'telemetry'],
+    'citizen-services': ['citizen-services'],
+    'report-an-animal': ['report-an-animal'],
+    'gis-network': ['gis-network', 'sanctuary-spotlight'],
+    'veterinary-network': ['veterinary-network'],
+    'health-guidelines': ['health-guidelines'],
+    'case-ledger': ['case-ledger'],
+    'sanctuary-spotlight': ['sanctuary-spotlight'],
+    'notices': ['notices']
+  };
+  var ALL_SECTIONS = null;
+  function allSections() {
+    if (!ALL_SECTIONS) ALL_SECTIONS = document.querySelectorAll('section[id]');
+    return ALL_SECTIONS;
+  }
+  function showForPath(path) {
+    var key = (path in MAP) ? MAP[path] : path;
+    if (!key) key = 'home-hero';
+    if (SHOW[key]) {
+      var ids = SHOW[key];
+      var list = allSections();
+      Array.prototype.forEach.call(list, function (sec) {
+        sec.classList.toggle('spa-hide', ids.indexOf(sec.id) < 0);
+      });
+      scrollPageTo(0);
+      return;
+    }
+    var solo = document.getElementById(key);
+    if (solo && solo.tagName === 'SECTION') {
+      var list2 = allSections();
+      Array.prototype.forEach.call(list2, function (sec) {
+        sec.classList.toggle('spa-hide', sec !== solo);
+      });
+      scrollPageTo(0);
+      return;
+    }
+    showForPath('home');
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[data-path]') : null;
+    if (!a) return;
+    e.preventDefault();
+    var path = a.getAttribute('data-path');
+
+    /* nav active state */
+    if (nav && nav.contains(a)) {
+      Array.prototype.forEach.call(nav.querySelectorAll('a[data-path]'), function (x) {
+        ACTIVE.forEach(function (c) { x.classList.remove(c); });
+        INACTIVE.forEach(function (c) { x.classList.remove(c); });
+        if (x === a) { ACTIVE.forEach(function (c) { x.classList.add(c); }); }
+        else { INACTIVE.forEach(function (c) { x.classList.add(c); }); }
+      });
+    }
+
+    /* show this button's own section(s) - no page scroll */
+    showForPath(path);
+  });
+
+  /* initial view: home only */
+  showForPath('home');
+
+  /* ---- AI: separate Female / Male chatboxes ---- */
+  var AI_PERSONAS = [
+    { img: 'images/Icon/female_ai_help_desk.jpg', name: 'Anaya', role: 'PashuSahay Female AI', msg: 'Hi! I am Anaya. Need help?' },
+    { img: 'images/Icon/male_ai_help_desk.png', name: 'Arjun', role: 'PashuSahay Male AI', msg: 'Hi! I am Arjun. Need help?' }
+  ];
+  var AI_SPAM = [
+    { img: 'images/Icon/female_ai_help_desk.jpg', p: 0, msg: 'Hi! I am Anaya. Need help?' },
+    { img: 'images/Icon/male_ai_help_desk.png', p: 1, msg: 'Hi! I am Arjun. Need help?' },
+    { img: 'images/Icon/female_ai_help_desk.jpg', p: 0, msg: 'হাই! আমি অনয়া। সাহায্য লাগবে?' },
+    { img: 'images/Icon/male_ai_help_desk.png', p: 1, msg: 'হাই! আমি অর্জুন। সাহায্য লাগবে?' },
+    { img: 'images/Icon/female_ai_help_desk.jpg', p: 0, msg: 'हाय! मैं अनया हूँ। मदद चाहिए?' },
+    { img: 'images/Icon/male_ai_help_desk.png', p: 1, msg: 'हाय! मैं अर्जुन हूँ। मदद चाहिए?' }
+  ];
+  var aiSpamIdx = 0;
+  function aiSpamShow(s) {
+    var box = document.getElementById('ai-text');
+    box.innerHTML = '';
+    var words = s.msg.split(' ');
+    for (var k = 0; k < words.length; k++) {
+      var sp = document.createElement('span');
+      sp.className = 'ai-w';
+      sp.style.animationDelay = ((words.length - 1 - k) * 0.09) + 's';
+      sp.textContent = words[k];
+      box.appendChild(sp);
+      box.appendChild(document.createTextNode(' '));
+    }
+  }
+  function aiBoxId(i) { return i === 0 ? 'ai-chat-f' : 'ai-chat-m'; }
+  function aiAddMsg(i, text, mine) {
+    var box = document.getElementById(i === 0 ? 'ai-msgs-f' : 'ai-msgs-m');
+    var d = document.createElement('div');
+    d.className = mine ? 'ai-bubble-u' : 'ai-bubble-b';
+    d.textContent = text;
+    box.appendChild(d);
+    box.scrollTop = box.scrollHeight;
+  }
+  function aiReply(q, i) {
+    var who = AI_PERSONAS[i].name;
+    q = (q || '').toLowerCase();
+    if (/report|emerg|injur|rescue|sos|distress|stray|dog/.test(q)) return 'To report an animal in need, tap Report Emergency below or open the Animal Rescue tab. For instant help call Toll-Free 1962 (24x7).';
+    if (/track|case|status/.test(q)) return 'Open the Case Records tab and enter your Case ID (e.g. PS-2026-XXXXX) to see live status.';
+    if (/call|phone|number|helpline|contact/.test(q)) return 'National helpline (24x7): Toll-Free 1962 / 1800-425-0012. Police / Animal Welfare: 112.';
+    if (/vet|doctor|hospital|clinic|dispensar/.test(q)) return 'Find nearby dispensaries in the Veterinary Services and GIS Map & Shelters tabs.';
+    if (/shelter|gaushala|adopt|foster|volunteer/.test(q)) return 'See registered shelters under GIS Map & Shelters. For volunteering, open Citizen Services - Volunteer & Foster Network.';
+    if (/vaccin|rabies|abc/.test(q)) return 'Vaccination and ABC schedules are in the Animal Health tab, with drives listed under Notices.';
+    if (/hi\b|hello|hey|namaste/.test(q)) return 'Hello! I am ' + who + '. Ask me about reporting an emergency, tracking a case, helplines, vets or shelters.';
+    return 'I am ' + who + '. I can help with emergency reporting, case tracking, helpline numbers, vets and shelters. What do you need?';
+  }
+  function aiAnyOpen() {
+    return !document.getElementById('ai-chat-f').classList.contains('ai-hidden') ||
+      !document.getElementById('ai-chat-m').classList.contains('ai-hidden');
+  }
+  function aiOpen(i) {
+    document.getElementById('ai-chat-f').classList.toggle('ai-hidden', i !== 0);
+    document.getElementById('ai-chat-m').classList.toggle('ai-hidden', i !== 1);
+    document.getElementById('ai-pill').classList.add('chat-open');
+    var sw = document.querySelectorAll('.ai-sw');
+    Array.prototype.forEach.call(sw, function (b) {
+      b.classList.toggle('on', b.getAttribute('data-ai') === String(i));
+    });
+  }
+  function aiCloseAll() {
+    document.getElementById('ai-chat-f').classList.add('ai-hidden');
+    document.getElementById('ai-chat-m').classList.add('ai-hidden');
+    document.getElementById('ai-pill').classList.remove('chat-open');
+  }
+  function aiSendBox(i) {
+    var input = document.getElementById(i === 0 ? 'ai-input-f' : 'ai-input-m');
+    var text = input.value.trim();
+    if (!text) return;
+    aiAddMsg(i, text, true);
+    input.value = '';
+    var box = document.getElementById(i === 0 ? 'ai-msgs-f' : 'ai-msgs-m');
+    var typing = document.createElement('div');
+    typing.className = 'ai-bubble-b';
+    typing.textContent = 'Typing...';
+    box.appendChild(typing);
+    box.scrollTop = box.scrollHeight;
+    setTimeout(function () {
+      typing.textContent = aiReply(text, i);
+      box.scrollTop = box.scrollHeight;
+    }, 600);
+  }
+  var aiPill = document.getElementById('ai-pill');
+  if (aiPill) {
+    aiSpamShow(AI_SPAM[0]);
+    aiAddMsg(0, AI_PERSONAS[0].msg, false);
+    aiAddMsg(1, AI_PERSONAS[1].msg, false);
+    var aiShown = true;
+    setInterval(function () {
+      if (aiAnyOpen()) return;
+      aiShown = !aiShown;
+      if (aiShown) {
+        aiSpamIdx = (aiSpamIdx + 1) % AI_SPAM.length;
+        var step = AI_SPAM[aiSpamIdx];
+        document.getElementById('ai-avatar').src = step.img;
+        aiSpamShow(step);
+      }
+      aiPill.style.opacity = aiShown ? '1' : '0';
+      aiPill.style.pointerEvents = aiShown ? 'auto' : 'none';
+    }, 3000);
+    document.getElementById('ai-icon').addEventListener('click', function () {
+      aiOpen(AI_SPAM[aiSpamIdx].p);
+    });
+    var aiCloseIds = ['ai-close-f', 'ai-close-m'];
+    for (var ci = 0; ci < aiCloseIds.length; ci++) {
+      document.getElementById(aiCloseIds[ci]).addEventListener('click', aiCloseAll);
+    }
+    var swBtns = document.querySelectorAll('.ai-sw');
+    Array.prototype.forEach.call(swBtns, function (b) {
+      b.addEventListener('click', function () {
+        aiOpen(parseInt(b.getAttribute('data-ai'), 10));
+      });
+    });
+    var sendPairs = [['ai-send-f', 0], ['ai-send-m', 1]];
+    for (var si = 0; si < sendPairs.length; si++) {
+      (function (pair) {
+        document.getElementById(pair[0]).addEventListener('click', function () { aiSendBox(pair[1]); });
+      })(sendPairs[si]);
+    }
+    var inputPairs = [['ai-input-f', 0], ['ai-input-m', 1]];
+    for (var ii = 0; ii < inputPairs.length; ii++) {
+      (function (pair) {
+        document.getElementById(pair[0]).addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') aiSendBox(pair[1]);
+        });
+      })(inputPairs[ii]);
+    }
+  }
+
+/* ---- Citizen Animal Report form ---- */
+  var form = document.getElementById('citizen-report-form');
+  var box = document.getElementById('cr-success');
+  if (form && box) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var required = ['cr-name', 'cr-mobile', 'cr-animal', 'cr-condition', 'cr-urgency', 'cr-pin', 'cr-location'];
+      var bad = null;
+      required.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (!el.value.trim() && !bad) bad = el;
+      });
+      var mobile = document.getElementById('cr-mobile');
+      if (!bad && !/^[6-9]\d{9}$/.test(mobile.value.trim())) bad = mobile;
+      var pin = document.getElementById('cr-pin');
+      if (!bad && !/^\d{6}$/.test(pin.value.trim())) bad = pin;
+      if (bad) {
+        box.className = 'p-4 rounded border-2 border-error bg-error-container text-on-error-container font-body-md text-body-md';
+        box.textContent = bad === mobile
+          ? 'Please enter a valid 10-digit Indian mobile number.'
+          : (bad === pin
+            ? 'Please enter a valid 6-digit PIN code.'
+            : 'Please fill all mandatory (*) fields before submitting.');
+        box.classList.remove('hidden');
+        bad.focus();
+        return;
+      }
+      var id = 'PS-2026-' + String(Math.floor(10000 + Math.random() * 89999));
+      box.className = 'p-4 rounded border border-primary bg-primary-container text-on-primary font-body-md text-body-md';
+      box.innerHTML = '<b>Report submitted. Case ID: ' + id + '</b><br>SMS confirmation sent to ' +
+        mobile.value.trim() + '. District control room will verify within 15 minutes - track it in the Case Ledger below.';
+      box.classList.remove('hidden');
+      form.reset();
+      jumpTo(box);
+    });
+  }
+
+  var locate = document.getElementById('cr-locate');
+  if (locate) {
+    locate.addEventListener('click', function () {
+      var input = document.getElementById('cr-location');
+      if (!navigator.geolocation) { input.value = input.value || 'Location unavailable - enter landmark manually'; return; }
+      locate.textContent = 'Locating...';
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        input.value = pos.coords.latitude.toFixed(5) + ', ' + pos.coords.longitude.toFixed(5);
+        locate.innerHTML = '<span class="material-symbols-outlined text-[18px] align--2">where_to_vote</span> GPS Captured';
+      }, function () {
+        input.value = input.value || '';
+        locate.innerHTML = '<span class="material-symbols-outlined text-[18px] align--2">my_location</span> Use GPS';
+      }, { timeout: 8000 });
+    });
+  }
+})();
+</script>
+
+</body></html>

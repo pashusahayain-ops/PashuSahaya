@@ -1,0 +1,82 @@
+[
+  {
+    "id": "hv-one-health-note",
+    "title": "One Health boundary for human vaccine questions",
+    "tags": ["human", "vaccine", "one health", "zoonosis", "doctor", "scope", "animal bite"],
+    "text": "This knowledge is included for One Health and zoonotic-exposure context. PashuSahay is an animal-health service: general human vaccination decisions, doses and schedules must be made by a human doctor. For a bite or scratch, wash with soap and running water for 15 minutes and seek human medical care immediately; animal rabies observation and vaccination are handled separately by a vet."
+  },
+  {
+    "id": "hv-rabies-pep",
+    "boost": 5,
+    "title": "Human rabies post-exposure prophylaxis",
+    "tags": ["human", "rabies", "vaccine", "pep", "rig", "bite", "dog", "cat", "1962", "wound"],
+    "text": "After a possible rabies exposure, immediately wash the wound with soap and running water for at least 15 minutes and apply povidone-iodine. A doctor gives rabies immunoglobulin (RIG) around the wound when indicated plus a cell-culture anti-rabies vaccine series (commonly days 0, 3, 7 and 14, or 0, 3, 7, 14 and 28 depending on national guidance). There is no effective treatment once symptoms start. The biting animal is observed/assessed under veterinary authority."
+  },
+  {
+    "id": "hv-tetanus-wound",
+    "title": "Human tetanus after animal bites and farm wounds",
+    "tags": ["human", "tetanus", "vaccine", "toxoid", "immunoglobulin", "wound", "farm", "bite"],
+    "text": "Deep, dirty or puncture wounds from animal bites, hooves, soil or farm equipment may need a tetanus toxoid booster and, if immunisation history is inadequate or the wound is high-risk, tetanus immunoglobulin. A doctor decides based on the wound and prior doses; antibiotics do not replace tetanus prophylaxis."
+  },
+  {
+    "id": "hv-routine-overview",
+    "boost": 8,
+    "title": "Human routine immunisation overview",
+    "tags": ["human", "vaccine", "routine", "childhood", "adult", "bcg", "hepatitis b", "polio", "dtp", "mmr", "hib", "pneumococcal", "typhoid", "hpv", "influenza", "covid"],
+    "text": "National human schedules differ, but common programmes include BCG and hepatitis B at birth, polio (OPV/IPV), DTP/DTaP, Hib, pneumococcal conjugate, MMR, JE where endemic, typhoid, HPV for adolescents, annual influenza for risk groups, and COVID-19 boosters by age/risk. Adults need boosters and catch-up doses based on age, occupation, pregnancy and local guidance — ask a physician or immunisation clinic."
+  },
+  {
+    "id": "hv-influenza-zoonotic",
+    "title": "Human influenza vaccine and zoonotic exposure",
+    "tags": ["human", "influenza", "flu", "vaccine", "avian influenza", "bird flu", "poultry worker", "h5n1"],
+    "text": "Seasonal human influenza vaccine does not specifically protect against avian influenza strains but reduces co-infection and reassortment risk in people working with pigs or poultry. For avian influenza exposure, use PPE, ventilation and hygiene, follow occupational health advice, and seek medical care for fever or respiratory symptoms after exposure. Infected flocks are culled under official control."
+  },
+  {
+    "id": "hv-je",
+    "title": "Japanese encephalitis: human and animal vaccines",
+    "tags": ["human", "japanese encephalitis", "je", "vaccine", "horse", "pig", "mosquito", "zoonosis"],
+    "text": "Japanese encephalitis is a mosquito-borne Flavivirus with pigs as amplifying hosts and humans as incidental cases. Human JE vaccine is used in endemic areas; horses can also be vaccinated, while pigs are generally not vaccinated for human protection. Personal mosquito control and veterinary reporting of equine cases are part of control."
+  },
+  {
+    "id": "hv-qfever",
+    "title": "Q fever vaccine and livestock birth products",
+    "tags": ["human", "q fever", "coxiella", "vaccine", "cattle", "sheep", "goat", "abortion", "zoonosis"],
+    "text": "Coxiella burnetii (Q fever) spreads from cattle, sheep and goats via birth products, urine, faeces and dust. A human Q fever vaccine exists in a few countries for at-risk workers; there is no routine human vaccine elsewhere. Wear PPE for calving/kidding, isolate aborting animals and dispose of placenta safely."
+  },
+  {
+    "id": "hv-brucellosis-human",
+    "title": "Human brucellosis: no licensed vaccine",
+    "tags": ["human", "brucellosis", "brucella", "vaccine", "milk", "cheese", "abortion", "zoonosis"],
+    "text": "There is no licensed human Brucella vaccine. People are infected through unpasteurised dairy, contact with aborted material or occupational aerosols. Use gloves, pasteurise milk and avoid raw cheese; suspected human infection needs prompt physician-led antibiotic therapy. Animal vaccination is a separate, species-specific programme."
+  },
+  {
+    "id": "hv-leptospirosis-human",
+    "title": "Human leptospirosis prevention",
+    "tags": ["human", "leptospirosis", "lepto", "vaccine", "rat", "rodent", "water", "doxycycline", "zoonosis"],
+    "text": "Human leptospirosis is usually water- or rodent-associated; a widely used human vaccine is not available. Avoid swimming in contaminated floodwater, control rodents and use gloves. Chemoprophylaxis such as doxycycline is decided by a doctor for defined high-risk exposure; dogs and livestock have their own vaccines."
+  },
+  {
+    "id": "hv-anthrax-human",
+    "title": "Human anthrax vaccine and animal anthrax",
+    "tags": ["human", "anthrax", "bacillus anthracis", "vaccine", "cattle", "carcass", "zoonosis"],
+    "text": "Human anthrax vaccine is reserved for specific occupational or military indications under public-health authority, not for general exposure after handling a carcass. Suspected human anthrax is a medical emergency. In animals, do not open a carcass; isolate the site, keep scavengers away and notify the veterinary authority for vaccination and disposal."
+  },
+  {
+    "id": "hv-platforms",
+    "title": "Human vaccine platforms and safety",
+    "tags": ["human", "vaccine", "platform", "mrna", "viral vector", "inactivated", "live attenuated", "adjuvant", "safety"],
+    "text": "Human vaccines use live attenuated, inactivated, toxoid, subunit/recombinant, viral-vectored and mRNA platforms with adjuvants when needed. Serious allergic reactions are rare but require immediate medical care; mild fever and soreness are common. Contraindications such as severe allergy, pregnancy with live vaccines or immunosuppression are assessed by a clinician."
+  },
+  {
+    "id": "hv-herd",
+    "title": "Herd immunity and vaccine coverage",
+    "tags": ["human", "vaccine", "herd immunity", "coverage", "ring immunity", "outbreak"],
+    "text": "High vaccine coverage reduces transmission and protects people who cannot be vaccinated, whether the pathogen affects humans, animals or both. For zoonotic diseases, coverage in the animal reservoir (for example dog rabies vaccination) is often the most effective way to protect people. Gaps in coverage allow outbreaks to persist."
+  },
+  {
+    "id": "hv-scheduling",
+    "title": "Human vaccine scheduling and records",
+    "tags": ["human", "vaccine", "schedule", "booster", "interval", "record", "catch up", "card"],
+    "text": "Human vaccines have minimum ages, minimum intervals and booster doses; a dose given too early may need repeating. Keep an immunisation card, check catch-up schedules after missed doses, and inform the clinician about pregnancy, immunosuppressive drugs or prior reactions. Do not extrapolate animal intervals to people."
+  }
+]

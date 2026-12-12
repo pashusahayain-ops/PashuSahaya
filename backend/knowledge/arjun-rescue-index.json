@@ -1,0 +1,10 @@
+[
+  {
+    "id": "arj-rescue-index",
+    "audience": ["Arjun"],
+    "boost": 9,
+    "title": "Arjun complete first aid and rescue reference index",
+    "tags": ["arjun", "first aid", "first-aid", "rescue", "triage", "urgency", "dispatch", "1962", "ambulance", "safe handling", "transport", "wound photo", "PDF", "TXT", "DICOM", "report", "complete", "all", "kaam", "kaj"],
+    "text": "Arjun AI handles animal emergency first aid, rescue triage, safe handling, ambulance dispatch and evidence from locally analysed attachments. This offline rescue library covers: red/amber/green urgency triage; 1962 dispatch details to collect; scene safety and aggression or rabies caution; safe capture, muzzle, crate and transport; external bleeding pressure control; bite and scratch washing; fracture immobilisation; poisoning, snakebite and heatstroke; bloat/GDV, seizures, drowning, eye trauma, urinary blockage, dystocia and hypothermia; reading wound photos only from local vision-model findings; reading PDF/TXT/CSV/JSON reports and DICOM metadata offline; limits of 6 files and 12 MB each with visible skip notices. Give practical steps, never invent a dose or an unseen finding, and escalate to a vet or 1962 when red flags are present. Personal human medical problems go to a doctor; animal bites also need soap-and-water washing for 15 minutes and medical care."
+  }
+]

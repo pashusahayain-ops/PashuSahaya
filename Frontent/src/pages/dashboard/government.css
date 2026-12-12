@@ -1,0 +1,368 @@
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+/* =========================================================================
+   PASHUSAHAY SIGNATURE UNIQUE CYBER-EMERALD SCROLLBAR
+   ========================================================================= */
+
+/* Firefox standard */
+html, body, * {
+  scrollbar-width: thin;
+  scrollbar-color: #059669 rgba(15, 74, 60, 0.05);
+  scroll-behavior: smooth;
+}
+
+/* WebKit (Chrome, Edge, Safari, Brave, Opera) */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 74, 60, 0.04);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #10b981 0%, #059669 50%, #047857 100%);
+  border-radius: 9999px;
+  border: 1.5px solid transparent;
+  background-clip: padding-box;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.45);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #34d399 0%, #10b981 50%, #059669 100%);
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.75), inset 0 1px 2px rgba(255, 255, 255, 0.6);
+  border-width: 1px;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(180deg, #6ee7b7 0%, #10b981 100%);
+  box-shadow: 0 0 18px rgba(16, 185, 129, 0.95);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Horizontal scrollbars (e.g. GIS ticker, chip bars, tables) */
+::-webkit-scrollbar:horizontal {
+  height: 6px;
+}
+::-webkit-scrollbar-thumb:horizontal {
+  background: linear-gradient(90deg, #10b981 0%, #059669 50%, #047857 100%);
+}
+::-webkit-scrollbar-thumb:horizontal:hover {
+  background: linear-gradient(90deg, #34d399 0%, #10b981 50%, #059669 100%);
+}
+
+/* Dark mode and dark containers (aside, maps, tickers, radar HUD) */
+.dark ::-webkit-scrollbar-track,
+aside ::-webkit-scrollbar-track,
+[class*="bg-stone-950"] ::-webkit-scrollbar-track,
+[class*="bg-[#0c3327]"] ::-webkit-scrollbar-track,
+[class*="bg-stone-900"] ::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.35) !important;
+}
+
+.dark ::-webkit-scrollbar-thumb,
+aside ::-webkit-scrollbar-thumb,
+[class*="bg-stone-950"] ::-webkit-scrollbar-thumb,
+[class*="bg-[#0c3327]"] ::-webkit-scrollbar-thumb,
+[class*="bg-stone-900"] ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #34d399 0%, #059669 100%) !important;
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.35) !important;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover,
+aside ::-webkit-scrollbar-thumb:hover,
+[class*="bg-stone-950"] ::-webkit-scrollbar-thumb:hover,
+[class*="bg-[#0c3327]"] ::-webkit-scrollbar-thumb:hover,
+[class*="bg-stone-900"] ::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #6ee7b7 0%, #10b981 100%) !important;
+  box-shadow: 0 0 16px rgba(52, 211, 153, 0.9) !important;
+}
+
+/* Universal Custom Scrollbar Utility */
+.custom-scrollbar,
+.gov-scrollbar,
+.vet-scroll,
+.unique-scrollbar {
+  scrollbar-width: thin !important;
+  scrollbar-color: #059669 rgba(15, 74, 60, 0.05) !important;
+}
+.custom-scrollbar::-webkit-scrollbar,
+.gov-scrollbar::-webkit-scrollbar,
+.vet-scroll::-webkit-scrollbar,
+.unique-scrollbar::-webkit-scrollbar {
+  display: block !important;
+  width: 7px !important;
+  height: 6px !important;
+}
+.custom-scrollbar::-webkit-scrollbar-track,
+.gov-scrollbar::-webkit-scrollbar-track,
+.vet-scroll::-webkit-scrollbar-track,
+.unique-scrollbar::-webkit-scrollbar-track {
+  background: rgba(15, 74, 60, 0.04) !important;
+  border-radius: 9999px !important;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb,
+.gov-scrollbar::-webkit-scrollbar-thumb,
+.vet-scroll::-webkit-scrollbar-thumb,
+.unique-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #10b981 0%, #059669 100%) !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.45) !important;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover,
+.gov-scrollbar::-webkit-scrollbar-thumb:hover,
+.vet-scroll::-webkit-scrollbar-thumb:hover,
+.unique-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #34d399 0%, #10b981 100%) !important;
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.8) !important;
+}
+
+
+
+/* Explicit Material Symbols Styling */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined' !important;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: 'liga';
+}
+
+/* Scoped palettes for the two merged government views.
+   Tailwind colour/font/spacing utilities read these variables, so the same
+   class name (bg-primary, text-on-surface, ...) resolves to the desktop
+   palette inside .gov-desktop and the mobile palette inside .gov-mobile. */
+.gov-desktop {
+  --e-background: 249 249 255;
+  --e-error: 197 48 48;
+  --e-error-container: 255 245 245;
+  --e-inverse-on-surface: 236 240 255;
+  --e-inverse-primary: 160 209 187;
+  --e-inverse-surface: 42 48 61;
+  --e-on-background: 22 28 39;
+  --e-on-error: 255 255 255;
+  --e-on-error-container: 116 42 42;
+  --e-on-primary: 255 255 255;
+  --e-on-primary-container: 11 45 34;
+  --e-on-primary-fixed: 0 33 22;
+  --e-on-primary-fixed-variant: 32 79 62;
+  --e-on-secondary: 255 255 255;
+  --e-on-secondary-container: 0 71 127;
+  --e-on-secondary-fixed: 0 28 56;
+  --e-on-secondary-fixed-variant: 0 72 129;
+  --e-on-surface: 22 28 39;
+  --e-on-surface-variant: 65 73 68;
+  --e-on-tertiary: 255 255 255;
+  --e-on-tertiary-container: 116 66 16;
+  --e-on-tertiary-fixed: 42 23 0;
+  --e-on-tertiary-fixed-variant: 101 62 0;
+  --e-outline: 220 227 222;
+  --e-outline-variant: 192 200 195;
+  --e-primary: 17 66 50;
+  --e-primary-container: 232 240 236;
+  --e-primary-fixed: 187 237 214;
+  --e-primary-fixed-dim: 160 209 187;
+  --e-secondary: 43 108 176;
+  --e-secondary-container: 125 182 255;
+  --e-secondary-fixed: 211 228 255;
+  --e-secondary-fixed-dim: 162 201 255;
+  --e-surface: 250 249 245;
+  --e-surface-bright: 255 255 255;
+  --e-surface-container: 250 249 245;
+  --e-surface-container-high: 227 232 249;
+  --e-surface-container-highest: 221 226 243;
+  --e-surface-container-low: 245 244 240;
+  --e-surface-container-lowest: 255 255 255;
+  --e-surface-dim: 236 234 228;
+  --e-surface-tint: 57 103 85;
+  --e-surface-variant: 221 226 243;
+  --e-tertiary: 183 121 31;
+  --e-tertiary-container: 255 250 240;
+  --e-tertiary-fixed: 255 221 184;
+  --e-tertiary-fixed-dim: 255 185 95;
+  --e-space-space-xl: 2rem;
+  --e-space-gutter: 1rem;
+  --e-space-margin: 1rem;
+  --e-font-display: Inter, sans-serif;
+  --e-font-body-medium: Inter, sans-serif;
+  --e-font-label: Inter, sans-serif;
+  --e-font-body: Inter, sans-serif;
+  --e-font-title: Inter, sans-serif;
+  --e-font-label-sm: Inter, sans-serif;
+  --e-font-headline: Inter, sans-serif;
+  --e-font-title-sm: Inter, sans-serif;
+}
+
+/* Professional Government Design System Helpers */
+.gov-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.gov-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.03);
+}
+.gov-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(17, 66, 50, 0.2);
+  border-radius: 9999px;
+}
+.gov-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(17, 66, 50, 0.4);
+}
+
+@keyframes govRadar {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-gov-radar {
+  animation: govRadar 8s linear infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.15); }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+/* Hide horizontal scrollbars on chip rows (command palette, filters) */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  height: 0;
+}
+
+
+.gov-mobile {
+  --e-background: 249 249 255;
+  --e-error: 197 48 48;
+  --e-error-container: 255 218 214;
+  --e-inverse-on-surface: 236 240 255;
+  --e-inverse-primary: 160 209 187;
+  --e-inverse-surface: 42 48 61;
+  --e-on-background: 22 28 39;
+  --e-on-error: 255 255 255;
+  --e-on-error-container: 147 0 10;
+  --e-on-primary: 255 255 255;
+  --e-on-primary-container: 126 174 153;
+  --e-on-primary-fixed: 0 33 22;
+  --e-on-primary-fixed-variant: 32 79 62;
+  --e-on-secondary: 255 255 255;
+  --e-on-secondary-container: 0 71 127;
+  --e-on-secondary-fixed: 0 28 56;
+  --e-on-secondary-fixed-variant: 0 72 129;
+  --e-on-surface: 26 32 44;
+  --e-on-surface-variant: 74 85 104;
+  --e-on-tertiary: 255 255 255;
+  --e-on-tertiary-container: 116 66 16;
+  --e-on-tertiary-fixed: 42 23 0;
+  --e-on-tertiary-fixed-variant: 101 62 0;
+  --e-outline: 220 227 222;
+  --e-outline-variant: 192 200 195;
+  --e-primary: 17 66 50;
+  --e-primary-container: 17 66 50;
+  --e-primary-fixed: 187 237 214;
+  --e-primary-fixed-dim: 160 209 187;
+  --e-secondary: 43 108 176;
+  --e-secondary-container: 235 248 255;
+  --e-secondary-fixed: 211 228 255;
+  --e-secondary-fixed-dim: 162 201 255;
+  --e-surface: 250 249 245;
+  --e-surface-bright: 255 255 255;
+  --e-surface-container: 250 249 245;
+  --e-surface-container-high: 240 239 234;
+  --e-surface-container-highest: 221 226 243;
+  --e-surface-container-low: 245 244 240;
+  --e-surface-container-lowest: 255 255 255;
+  --e-surface-dim: 236 234 228;
+  --e-surface-tint: 57 103 85;
+  --e-surface-variant: 221 226 243;
+  --e-tertiary: 183 121 31;
+  --e-tertiary-container: 84 51 0;
+  --e-tertiary-fixed: 255 221 184;
+  --e-tertiary-fixed-dim: 255 185 95;
+  --e-space-space-xl: 2rem;
+  --e-space-gutter: 1rem;
+  --e-space-margin: 1rem;
+  --e-font-display: Inter, sans-serif;
+  --e-font-body-medium: Inter, sans-serif;
+  --e-font-label: Inter, sans-serif;
+  --e-font-body: Inter, sans-serif;
+  --e-font-title: Inter, sans-serif;
+  --e-font-label-sm: Inter, sans-serif;
+  --e-font-headline: Inter, sans-serif;
+  --e-font-title-sm: Inter, sans-serif;
+}
+
+/* Professional Government Design System Helpers */
+.gov-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.gov-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.03);
+}
+.gov-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(17, 66, 50, 0.2);
+  border-radius: 9999px;
+}
+.gov-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(17, 66, 50, 0.4);
+}
+
+@keyframes govRadar {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-gov-radar {
+  animation: govRadar 8s linear infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.15); }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+/* Hide horizontal scrollbars on chip rows (command palette, filters) */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  height: 0;
+}

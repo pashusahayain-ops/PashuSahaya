@@ -1,0 +1,107 @@
+[
+  {
+    "id": "pharm-dose-principles",
+    "boost": 8,
+    "title": "Safe dose calculation principles",
+    "tags": ["dose", "mg kg", "weight", "species", "route", "frequency", "duration", "prescription", "veterinary"],
+    "text": "A safe veterinary dose needs the exact active ingredient, accurate body weight, species, route, frequency, duration and the animal's age, pregnancy and kidney/liver status. Do not convert a human tablet dose to an animal by guesswork, and do not use a dog dose in a cat or a pet dose in livestock. Confirm the product label and let a vet calculate the regimen."
+  },
+  {
+    "id": "pharm-antiparasitic-selection",
+    "boost": 7,
+    "title": "Choosing antiparasitics",
+    "tags": ["dewormer", "antiparasitic", "roundworm", "tapeworm", "flea", "tick", "praziquantel", "ivermectin", "permethrin"],
+    "text": "Roundworms and hookworms often need a benzimidazole or macrocyclic lactone; tapeworms need praziquantel; fleas and ticks need species-approved spot-ons, collars or oral products. Dog permethrin products can be fatal to cats. Faecal egg counts, life cycle and resistance guide livestock programmes — identify the parasite before repeatedly dosing."
+  },
+  {
+    "id": "pharm-heartworm-prevention",
+    "boost": 6,
+    "title": "Heartworm prevention",
+    "tags": ["heartworm", "dirofilaria", "preventive", "dog", "cat", "mosquito", "test"],
+    "text": "Heartworm preventives work against larvae and must be given on schedule after testing; adult worms require strictly veterinary-supervised treatment with exercise restriction. Dogs and cats need species-appropriate products. Never attempt adulticide treatment at home."
+  },
+  {
+    "id": "pharm-nsaids",
+    "boost": 7,
+    "title": "NSAID safety in animals",
+    "tags": ["nsaid", "painkiller", "ibuprofen", "diclofenac", "carprofen", "meloxicam", "kidney", "stomach", "cat"],
+    "text": "Veterinary NSAIDs reduce pain and inflammation but can cause stomach ulcers and kidney injury, especially in dehydrated, older or kidney-compromised animals. Human ibuprofen and diclofenac are dangerous in dogs and cats; paracetamol is often fatal to cats. Use only a species-approved product with veterinary guidance and monitoring."
+  },
+  {
+    "id": "pharm-steroids",
+    "boost": 6,
+    "title": "Corticosteroid use and risks",
+    "tags": ["steroid", "prednisolone", "dexamethasone", "inflammation", "allergy", "diabetes", "adrenal", "withdrawal"],
+    "text": "Steroids can reduce inflammation and allergic reactions but may worsen infection, delay wound healing, raise blood glucose and suppress the adrenal axis. Never stop a long course abruptly without veterinary instruction, and do not combine steroids with NSAIDs unless a vet explicitly directs it."
+  },
+  {
+    "id": "pharm-antiemetics-gi",
+    "boost": 5,
+    "title": "Antiemetics and gastrointestinal drugs",
+    "tags": ["vomiting", "antiemetic", "nausea", "diarrhoea", "probiotic", "rehydration", "human drug"],
+    "text": "Persistent vomiting needs a diagnosis, not just a human anti-nausea tablet. Veterinary antiemetics are selected by cause and species; rehydration and small frequent water sips matter more at home. Blood, abdominal pain, fever or a young unvaccinated animal are red flags for urgent care."
+  },
+  {
+    "id": "pharm-sedation-anesthesia",
+    "boost": 7,
+    "title": "Sedation and anaesthesia safety",
+    "tags": ["sedation", "anaesthesia", "anesthesia", "premedication", "monitoring", "recovery", "emergency"],
+    "text": "Sedation and anaesthesia require species-specific drugs, fasting assessment where appropriate, airway support and monitoring of heart rate, breathing, blood pressure and temperature. Dogs, cats, horses and ruminants respond very differently. Never use human sedatives or leftover anaesthetic drugs at home."
+  },
+  {
+    "id": "pharm-flukicides",
+    "boost": 5,
+    "title": "Flukicides and liver fluke timing",
+    "tags": ["fluke", "fasciola", "flukicide", "liver", "cattle", "sheep", "withdrawal", "snail"],
+    "text": "Flukicides differ in activity against immature versus adult liver flukes, so timing and product choice matter. Diagnosis uses faecal eggs, serology or ultrasound. Observe meat/milk withdrawal times and control snail-infested wet grazing; repeated blanket dosing can select resistance."
+  },
+  {
+    "id": "pharm-coccidiostats",
+    "boost": 5,
+    "title": "Coccidiostats and coccidiosis",
+    "tags": ["coccidia", "coccidiosis", "coccidiostat", "poultry", "calf", "kid", "puppy", "litter"],
+    "text": "Coccidiosis is treated with veterinary coccidiostats, not ordinary antibiotics. Confirm with a faecal oocyst count where possible, keep litter dry, reduce stocking density and rotate drug classes to slow resistance. Heavy bloody diarrhoea or sudden death needs urgent veterinary care."
+  },
+  {
+    "id": "pharm-withdrawal-record",
+    "boost": 6,
+    "title": "Withdrawal periods and treatment records",
+    "tags": ["withdrawal", "milk", "meat", "egg", "residue", "record", "food animal", "treatment"],
+    "text": "Every medicine used in a food-producing animal has a withdrawal period before milk, meat or eggs enter the food chain. Record animal ID, date, product, dose, route and withdrawal date; keep treated animals identified. Residues are a public-health hazard and can lead to rejected milk or carcasses."
+  },
+  {
+    "id": "pharm-storage-stability",
+    "boost": 5,
+    "title": "Medicine storage and expiry",
+    "tags": ["storage", "expiry", "refrigeration", "light", "reconstituted", "syringe", "contamination"],
+    "text": "Store medicines as the label directs — some need refrigeration, some must not freeze, and many need protection from light. Check expiry dates, do not use cloudy or discoloured injections, and use sterile needles. Discard or return expired products safely; never give a leftover drug to another animal."
+  },
+  {
+    "id": "pharm-interactions",
+    "boost": 5,
+    "title": "Drug interactions and duplicate therapy",
+    "tags": ["interaction", "combination", "duplicate", "nsaid steroid", "antibiotic", "liver", "kidney"],
+    "text": "Combining drugs can cause harm: steroids with NSAIDs raise ulcer risk, some antibiotics alter heart rhythm or interact with anaesthetics, and two products may share the same active ingredient under different brand names. Always give the vet a full list of current medicines, supplements and recent injections."
+  },
+  {
+    "id": "pharm-injection-technique",
+    "boost": 5,
+    "title": "Injection route and site basics",
+    "tags": ["injection", "im", "sc", "iv", "site", "needle", "aseptic", "site rotation"],
+    "text": "Use the route stated on the label: intramuscular, subcutaneous or intravenous products are not interchangeable. Use a sterile needle and syringe, clean the site, rotate sites for repeated injections and observe for swelling or pain. Incorrect route or contaminated technique can cause abscesses, nerve injury or treatment failure."
+  },
+  {
+    "id": "pharm-antimicrobial-resistance",
+    "boost": 7,
+    "title": "Antimicrobial resistance and stewardship",
+    "tags": ["resistance", "antibiotic", "stewardship", "underdose", "course", "residue", "one health"],
+    "text": "Underdosing, stopping early, using the wrong drug and routine prophylaxis drive antimicrobial resistance that affects animals and people. Use antibiotics only when indicated, choose by culture/sensitivity where possible, complete the prescribed course, and never share leftovers. Vaccination, hygiene and biosecurity reduce the need for antibiotics."
+  },
+  {
+    "id": "pharm-pain-recognition",
+    "boost": 6,
+    "title": "Recognising pain in animals",
+    "tags": ["pain", "grimace", "lameness", "hunched", "appetite", "vocalising", "silent", "welfare"],
+    "text": "Pain signs include a hunched posture, reluctance to move, lameness, decreased appetite, changes in grooming, vocalising, trembling or hiding. Many animals hide pain, so normal behaviour does not prove comfort. A vet uses a species-appropriate pain scale and treats the cause, not just the behaviour."
+  }
+]

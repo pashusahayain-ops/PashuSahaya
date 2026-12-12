@@ -1,0 +1,139 @@
+/* Scoped palettes for the two merged rescue views.
+   Tailwind colour/font/spacing utilities read these variables, so the same
+   class name (bg-primary, text-on-surface, ...) resolves to the desktop
+   palette inside .engions-desktop and the mobile palette inside .engions-mobile. */
+.engions-desktop {
+  --e-background: 250 249 255;
+  --e-error: 186 26 26;
+  --e-error-container: 255 218 214;
+  --e-inverse-on-surface: 237 240 255;
+  --e-inverse-primary: 249 187 102;
+  --e-inverse-surface: 0 45 108;
+  --e-on-background: 0 25 67;
+  --e-on-error: 255 255 255;
+  --e-on-error-container: 147 0 10;
+  --e-on-primary: 255 255 255;
+  --e-on-primary-container: 103 66 0;
+  --e-on-primary-fixed: 41 24 0;
+  --e-on-primary-fixed-variant: 99 63 0;
+  --e-on-secondary: 255 255 255;
+  --e-on-secondary-container: 116 42 0;
+  --e-on-secondary-fixed: 54 15 0;
+  --e-on-secondary-fixed-variant: 124 46 2;
+  --e-on-surface: 0 25 67;
+  --e-on-surface-variant: 80 69 55;
+  --e-on-tertiary: 255 255 255;
+  --e-on-tertiary-container: 0 87 9;
+  --e-on-tertiary-fixed: 0 34 1;
+  --e-on-tertiary-fixed-variant: 0 83 8;
+  --e-outline: 130 117 102;
+  --e-outline-variant: 212 196 178;
+  --e-primary: 131 85 1;
+  --e-primary-container: 234 174 90;
+  --e-primary-fixed: 255 221 180;
+  --e-primary-fixed-dim: 249 187 102;
+  --e-secondary: 155 69 25;
+  --e-secondary-container: 254 145 95;
+  --e-secondary-fixed: 255 219 205;
+  --e-secondary-fixed-dim: 255 181 150;
+  --e-surface: 250 249 255;
+  --e-surface-bright: 250 249 255;
+  --e-surface-container: 233 237 255;
+  --e-surface-container-high: 225 232 255;
+  --e-surface-container-highest: 217 226 255;
+  --e-surface-container-low: 241 243 255;
+  --e-surface-container-lowest: 255 255 255;
+  --e-surface-dim: 204 218 255;
+  --e-surface-tint: 131 85 1;
+  --e-surface-variant: 217 226 255;
+  --e-tertiary: 0 110 14;
+  --e-tertiary-container: 109 207 98;
+  --e-tertiary-fixed: 149 250 135;
+  --e-tertiary-fixed-dim: 122 220 110;
+  --e-space-margin: 2rem;
+  --e-space-space-xl: 2.5rem;
+  --e-space-gutter: 1.5rem;
+  --e-font-body: "Plus Jakarta Sans", sans-serif;
+  --e-font-body-medium: Inter, sans-serif;
+  --e-font-title-sm: Inter, sans-serif;
+  --e-font-display: Outfit, sans-serif;
+  --e-font-headline: Outfit, sans-serif;
+  --e-font-label: "Plus Jakarta Sans", sans-serif;
+  --e-font-label-sm: Inter, sans-serif;
+  --e-font-title: Inter, sans-serif;
+}
+
+.engions-mobile {
+  --e-background: 249 249 255;
+  --e-error: 197 48 48;
+  --e-error-container: 255 245 245;
+  --e-inverse-on-surface: 236 240 255;
+  --e-inverse-primary: 160 209 187;
+  --e-inverse-surface: 42 48 61;
+  --e-on-background: 22 28 39;
+  --e-on-error: 255 255 255;
+  --e-on-error-container: 116 42 42;
+  --e-on-primary: 255 255 255;
+  --e-on-primary-container: 11 45 34;
+  --e-on-primary-fixed: 0 33 22;
+  --e-on-primary-fixed-variant: 32 79 62;
+  --e-on-secondary: 255 255 255;
+  --e-on-secondary-container: 0 71 127;
+  --e-on-secondary-fixed: 0 28 56;
+  --e-on-secondary-fixed-variant: 0 72 129;
+  --e-on-surface: 26 32 44;
+  --e-on-surface-variant: 74 85 104;
+  --e-on-tertiary: 255 255 255;
+  --e-on-tertiary-container: 218 150 60;
+  --e-on-tertiary-fixed: 42 23 0;
+  --e-on-tertiary-fixed-variant: 101 62 0;
+  --e-outline: 220 227 222;
+  --e-outline-variant: 203 213 224;
+  --e-primary: 17 66 50;
+  --e-primary-container: 232 240 236;
+  --e-primary-fixed: 187 237 214;
+  --e-primary-fixed-dim: 160 209 187;
+  --e-secondary: 43 108 176;
+  --e-secondary-container: 235 248 255;
+  --e-secondary-fixed: 211 228 255;
+  --e-secondary-fixed-dim: 162 201 255;
+  --e-surface: 250 249 245;
+  --e-surface-bright: 255 255 255;
+  --e-surface-container: 250 249 245;
+  --e-surface-container-high: 227 232 249;
+  --e-surface-container-highest: 221 226 243;
+  --e-surface-container-low: 241 243 255;
+  --e-surface-container-lowest: 255 255 255;
+  --e-surface-dim: 236 234 228;
+  --e-surface-tint: 57 103 85;
+  --e-surface-variant: 221 226 243;
+  --e-tertiary: 183 121 31;
+  --e-tertiary-container: 84 51 0;
+  --e-tertiary-fixed: 255 221 184;
+  --e-tertiary-fixed-dim: 255 185 95;
+  --e-space-margin: 1rem;
+  --e-space-space-xl: 2rem;
+  --e-space-gutter: 1rem;
+  --e-font-body: Inter, sans-serif;
+  --e-font-body-medium: Inter, sans-serif;
+  --e-font-title-sm: Inter, sans-serif;
+  --e-font-display: Inter, sans-serif;
+  --e-font-headline: Inter, sans-serif;
+  --e-font-label: Inter, sans-serif;
+  --e-font-label-sm: Inter, sans-serif;
+  --e-font-title: Inter, sans-serif;
+}
+
+/* The dashboard uses animate-in fade-in duration-200 without an animation plugin. */
+@keyframes pslFadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-in.fade-in {
+  animation: pslFadeIn 200ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-in.fade-in { animation: none; }
+}

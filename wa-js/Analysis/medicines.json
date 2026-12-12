@@ -1,0 +1,86 @@
+{
+  "helpline": "1962",
+  "disclaimer": "AI support only. Medicine, dosage and treatment must be confirmed by a qualified veterinarian. This is not a medical diagnosis.",
+  "general": {
+    "bn_name": "সাধারণ পশু স্বাস্থ্য",
+    "category": "General",
+    "report": "Describe the species, age, symptoms, duration and location to Anaya Sen AI.",
+    "vaccine": null,
+    "medicines": [],
+    "care": "Keep the animal calm, provide clean water, isolate from others if fever or discharge is present, and call a veterinarian."
+  },
+  "diseases": {
+    "foot_and_mouth": {
+      "bn_name": "খুর ও মুখ রোগ",
+      "category": "Viral",
+      "report": "Fever, drooling and vesicles on mouth/feet. Notify the animal health department.",
+      "vaccine": "FMD vaccination as per NADCP schedule",
+      "medicines": [],
+      "care": "Isolate the animal, avoid movement, and contact a veterinarian immediately."
+    },
+    "lumpy_skin": {
+      "bn_name": "লাম্পি স্কিন ডিজিজ",
+      "category": "Viral",
+      "report": "Fever with firm nodules on the skin; report an outbreak immediately.",
+      "vaccine": "LSD vaccination as per state campaign",
+      "medicines": [],
+      "care": "Isolate, control vectors, and call the veterinary helpline 1962."
+    },
+    "mastitis": {
+      "bn_name": "স্তনপ্রদাহ",
+      "category": "Infection",
+      "report": "Swollen, painful udder with abnormal milk.",
+      "vaccine": null,
+      "medicines": [],
+      "care": "Milk out gently, keep the udder clean, and seek veterinary treatment."
+    },
+    "coccidiosis": {
+      "bn_name": "কক্সিডিওসিস",
+      "category": "Parasitic",
+      "report": "Diarrhoea, weakness and poor growth in young animals.",
+      "vaccine": null,
+      "medicines": [],
+      "care": "Keep housing dry and clean; consult a veterinarian for treatment."
+    },
+    "newcastle": {
+      "bn_name": "রানিকেট",
+      "category": "Viral",
+      "report": "Respiratory distress, Green diarrhoea and nervous signs in poultry.",
+      "vaccine": "Newcastle disease vaccine as per schedule",
+      "medicines": [],
+      "care": "Isolate the flock and inform the poultry health officer."
+    },
+    "salmonella": {
+      "bn_name": "সালমোনেলোসিস",
+      "category": "Bacterial",
+      "report": "Fever, diarrhoea and dehydration.",
+      "vaccine": null,
+      "medicines": [],
+      "care": "Provide fluids and call a veterinarian."
+    },
+    "brucellosis": {
+      "bn_name": "ব্রুসেলোসিস",
+      "category": "Bacterial",
+      "report": "Reproductive loss and fever; a notifiable disease.",
+      "vaccine": null,
+      "medicines": [],
+      "care": "Isolate and contact the veterinary department."
+    },
+    "anthrax": {
+      "bn_name": "অ্যানথ্রাক্স",
+      "category": "Bacterial",
+      "report": "Sudden death with bleeding from body openings; emergency notification.",
+      "vaccine": "Anthrax vaccination in endemic areas",
+      "medicines": [],
+      "care": "Do not open the carcass. Call 1962 immediately."
+    },
+    "healthy": {
+      "bn_name": "সুস্থ",
+      "category": "General",
+      "report": "No obvious disease signs reported.",
+      "vaccine": null,
+      "medicines": [],
+      "care": "Continue routine vaccination, deworming and clean housing."
+    }
+  }
+}

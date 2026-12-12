@@ -1,0 +1,645 @@
+{
+  "generated_at": "2026-12-03T12:34:38.167888+00:00",
+  "voices": {
+    "en": {
+      "male": {
+        "files": {
+          "slow": "en/male_slow.mp3",
+          "normal": "en/male_normal.mp3",
+          "fast": "en/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 103.6,
+          "p25Hz": 97.6,
+          "p75Hz": 114.3,
+          "voicedFrames": 272,
+          "durationSec": 8.3
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "espeak",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "en/female_slow.mp3",
+          "normal": "en/female_normal.mp3",
+          "fast": "en/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 242.4,
+          "p25Hz": 195.1,
+          "p75Hz": 280.7,
+          "voicedFrames": 325,
+          "durationSec": 10.99
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "as": {
+      "male": {
+        "files": {
+          "slow": "as/male_slow.mp3",
+          "normal": "as/male_normal.mp3",
+          "fast": "as/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 106.0,
+          "p25Hz": 100.0,
+          "p75Hz": 111.9,
+          "voicedFrames": 489,
+          "durationSec": 14.82
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "as/female_slow.mp3",
+          "normal": "as/female_normal.mp3",
+          "fast": "as/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 213.3,
+          "p25Hz": 199.4,
+          "p75Hz": 228.6,
+          "voicedFrames": 568,
+          "durationSec": 14.97
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      }
+    },
+    "bn": {
+      "male": {
+        "files": {
+          "slow": "bn/male_slow.mp3",
+          "normal": "bn/male_normal.mp3",
+          "fast": "bn/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 130.1,
+          "p25Hz": 101.9,
+          "p75Hz": 150.9,
+          "voicedFrames": 259,
+          "durationSec": 10.27
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "bn/female_slow.mp3",
+          "normal": "bn/female_normal.mp3",
+          "fast": "bn/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 242.4,
+          "p25Hz": 209.2,
+          "p75Hz": 266.7,
+          "voicedFrames": 295,
+          "durationSec": 10.37
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "gu": {
+      "male": {
+        "files": {
+          "slow": "gu/male_slow.mp3",
+          "normal": "gu/male_normal.mp3",
+          "fast": "gu/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 107.0,
+          "p25Hz": 93.0,
+          "p75Hz": 143.2,
+          "voicedFrames": 332,
+          "durationSec": 11.78
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "gu/female_slow.mp3",
+          "normal": "gu/female_normal.mp3",
+          "fast": "gu/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 231.9,
+          "p25Hz": 197.5,
+          "p75Hz": 266.7,
+          "voicedFrames": 369,
+          "durationSec": 12.67
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "hi": {
+      "male": {
+        "files": {
+          "slow": "hi/male_slow.mp3",
+          "normal": "hi/male_normal.mp3",
+          "fast": "hi/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 106.3,
+          "p25Hz": 89.9,
+          "p75Hz": 156.9,
+          "voicedFrames": 318,
+          "durationSec": 11.47
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "hi/female_slow.mp3",
+          "normal": "hi/female_normal.mp3",
+          "fast": "hi/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 231.9,
+          "p25Hz": 195.1,
+          "p75Hz": 271.2,
+          "voicedFrames": 351,
+          "durationSec": 12.77
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "kn": {
+      "male": {
+        "files": {
+          "slow": "kn/male_slow.mp3",
+          "normal": "kn/male_normal.mp3",
+          "fast": "kn/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 111.1,
+          "p25Hz": 103.2,
+          "p75Hz": 122.1,
+          "voicedFrames": 282,
+          "durationSec": 10.49
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "kn/female_slow.mp3",
+          "normal": "kn/female_normal.mp3",
+          "fast": "kn/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 202.5,
+          "p25Hz": 186.0,
+          "p75Hz": 225.4,
+          "voicedFrames": 312,
+          "durationSec": 10.99
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "kok": {
+      "male": {
+        "files": {
+          "slow": "kok/male_slow.mp3",
+          "normal": "kok/male_normal.mp3",
+          "fast": "kok/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 103.9,
+          "p25Hz": 99.4,
+          "p75Hz": 109.6,
+          "voicedFrames": 756,
+          "durationSec": 22.47
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "kok/female_slow.mp3",
+          "normal": "kok/female_normal.mp3",
+          "fast": "kok/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 210.5,
+          "p25Hz": 197.5,
+          "p75Hz": 222.2,
+          "voicedFrames": 850,
+          "durationSec": 22.66
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      }
+    },
+    "ml": {
+      "male": {
+        "files": {
+          "slow": "ml/male_slow.mp3",
+          "normal": "ml/male_normal.mp3",
+          "fast": "ml/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 108.1,
+          "p25Hz": 93.0,
+          "p75Hz": 124.0,
+          "voicedFrames": 261,
+          "durationSec": 9.79
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "ml/female_slow.mp3",
+          "normal": "ml/female_normal.mp3",
+          "fast": "ml/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 196.3,
+          "p25Hz": 175.3,
+          "p75Hz": 210.5,
+          "voicedFrames": 324,
+          "durationSec": 10.92
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "mr": {
+      "male": {
+        "files": {
+          "slow": "mr/male_slow.mp3",
+          "normal": "mr/male_normal.mp3",
+          "fast": "mr/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 108.1,
+          "p25Hz": 94.7,
+          "p75Hz": 144.8,
+          "voicedFrames": 323,
+          "durationSec": 11.18
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "mr/female_slow.mp3",
+          "normal": "mr/female_normal.mp3",
+          "fast": "mr/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 235.3,
+          "p25Hz": 200.6,
+          "p75Hz": 266.7,
+          "voicedFrames": 342,
+          "durationSec": 11.54
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "ne": {
+      "male": {
+        "files": {
+          "slow": "ne/male_slow.mp3",
+          "normal": "ne/male_normal.mp3",
+          "fast": "ne/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 130.1,
+          "p25Hz": 108.3,
+          "p75Hz": 145.5,
+          "voicedFrames": 306,
+          "durationSec": 9.89
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "ne/female_slow.mp3",
+          "normal": "ne/female_normal.mp3",
+          "fast": "ne/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 219.2,
+          "p25Hz": 205.1,
+          "p75Hz": 231.9,
+          "voicedFrames": 334,
+          "durationSec": 10.44
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "or": {
+      "male": {
+        "files": {
+          "slow": "or/male_slow.mp3",
+          "normal": "or/male_normal.mp3",
+          "fast": "or/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 103.2,
+          "p25Hz": 95.2,
+          "p75Hz": 111.1,
+          "voicedFrames": 352,
+          "durationSec": 10.58
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "or/female_slow.mp3",
+          "normal": "or/female_normal.mp3",
+          "fast": "or/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 205.1,
+          "p25Hz": 188.2,
+          "p75Hz": 225.4,
+          "voicedFrames": 392,
+          "durationSec": 10.62
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      }
+    },
+    "pa": {
+      "male": {
+        "files": {
+          "slow": "pa/male_slow.mp3",
+          "normal": "pa/male_normal.mp3",
+          "fast": "pa/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 101.9,
+          "p25Hz": 97.0,
+          "p75Hz": 109.6,
+          "voicedFrames": 282,
+          "durationSec": 9.0
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "pa/female_slow.mp3",
+          "normal": "pa/female_normal.mp3",
+          "fast": "pa/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 202.5,
+          "p25Hz": 190.5,
+          "p75Hz": 219.2,
+          "voicedFrames": 319,
+          "durationSec": 9.11
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      }
+    },
+    "sd": {
+      "male": {
+        "files": {
+          "slow": "sd/male_slow.mp3",
+          "normal": "sd/male_normal.mp3",
+          "fast": "sd/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 104.6,
+          "p25Hz": 99.4,
+          "p75Hz": 112.7,
+          "voicedFrames": 333,
+          "durationSec": 9.69
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "sd/female_slow.mp3",
+          "normal": "sd/female_normal.mp3",
+          "fast": "sd/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 210.5,
+          "p25Hz": 195.1,
+          "p75Hz": 228.6,
+          "voicedFrames": 381,
+          "durationSec": 9.92
+        },
+        "engines": {
+          "slow": "espeak",
+          "normal": "espeak",
+          "fast": "espeak"
+        }
+      }
+    },
+    "ta": {
+      "male": {
+        "files": {
+          "slow": "ta/male_slow.mp3",
+          "normal": "ta/male_normal.mp3",
+          "fast": "ta/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 144.1,
+          "p25Hz": 134.5,
+          "p75Hz": 160.0,
+          "voicedFrames": 423,
+          "durationSec": 12.12
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "ta/female_slow.mp3",
+          "normal": "ta/female_normal.mp3",
+          "fast": "ta/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 235.3,
+          "p25Hz": 200.0,
+          "p75Hz": 262.3,
+          "voicedFrames": 450,
+          "durationSec": 12.29
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "te": {
+      "male": {
+        "files": {
+          "slow": "te/male_slow.mp3",
+          "normal": "te/male_normal.mp3",
+          "fast": "te/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 130.1,
+          "p25Hz": 108.8,
+          "p75Hz": 146.8,
+          "voicedFrames": 374,
+          "durationSec": 11.5
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "te/female_slow.mp3",
+          "normal": "te/female_normal.mp3",
+          "fast": "te/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 235.3,
+          "p25Hz": 207.8,
+          "p75Hz": 262.3,
+          "voicedFrames": 393,
+          "durationSec": 11.62
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    },
+    "ur": {
+      "male": {
+        "files": {
+          "slow": "ur/male_slow.mp3",
+          "normal": "ur/male_normal.mp3",
+          "fast": "ur/male_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 115.9,
+          "p25Hz": 97.0,
+          "p75Hz": 141.6,
+          "voicedFrames": 378,
+          "durationSec": 12.38
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      },
+      "female": {
+        "files": {
+          "slow": "ur/female_slow.mp3",
+          "normal": "ur/female_normal.mp3",
+          "fast": "ur/female_fast.mp3"
+        },
+        "normal": {
+          "f0Hz": 200.0,
+          "p25Hz": 186.0,
+          "p75Hz": 216.2,
+          "voicedFrames": 372,
+          "durationSec": 12.48
+        },
+        "engines": {
+          "slow": "edge",
+          "normal": "edge",
+          "fast": "edge"
+        }
+      }
+    }
+  }
+}

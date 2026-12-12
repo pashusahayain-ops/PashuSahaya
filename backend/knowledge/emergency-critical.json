@@ -1,0 +1,114 @@
+[
+  {
+    "id": "emerg-triage-redflags",
+    "boost": 9,
+    "title": "Emergency red flags in any animal",
+    "tags": ["emergency", "red flag", "breathing", "bleeding", "collapse", "seizure", "poison", "bloat", "dystocia", "1962", "urgent"],
+    "text": "Call a vet or 1962 immediately for: difficulty breathing or blue gums, uncontrolled bleeding, collapse or shock, repeated seizures, suspected poisoning, a distended abdomen with retching or a tight left flank, difficult birth, severe heatstroke, urinary obstruction, or sudden paralysis. Keep the animal calm, do not give human medicines, and do not delay transport to an emergency clinic."
+  },
+  {
+    "id": "emerg-bleeding-control",
+    "boost": 6,
+    "title": "External bleeding control",
+    "tags": ["bleeding", "wound", "pressure", "bandage", "tourniquet", "emergency", "first aid"],
+    "text": "Apply steady direct pressure with a clean cloth for several minutes; add more cloth rather than removing the first layer. A pressure bandage can maintain pressure after bleeding slows. Tight tourniquets are risky and should only be used briefly by a trained person in life-threatening haemorrhage. Deep punctures, bites and wounds with embedded objects need veterinary cleaning and often antibiotics or tetanus protection."
+  },
+  {
+    "id": "emerg-shock-signs",
+    "boost": 6,
+    "title": "Recognising shock",
+    "tags": ["shock", "collapse", "pale gums", "weak pulse", "cold", "capillary refill", "emergency"],
+    "text": "Shock signs include pale, grey or blue gums, a weak rapid pulse, cold extremities, prolonged capillary refill, weakness or collapse. Keep the animal warm and quiet, control visible bleeding, do not force liquids into an unconscious animal, and transport urgently. Shock needs veterinary fluids and treatment of the cause — oral home remedies are not enough."
+  },
+  {
+    "id": "emerg-fluid-therapy-principles",
+    "boost": 5,
+    "title": "Fluid therapy principles",
+    "tags": ["fluid", "iv", "ringer", "dehydration", "shock", "rate", "monitor", "veterinary"],
+    "text": "Fluid choice and rate depend on species, body weight, dehydration percentage, shock status, heart and kidney health, and ongoing losses. Crystalloids such as Ringer's lactate are common, but subcutaneous fluids are not suitable for every patient. Over-infusion can cause pulmonary oedema — a vet must set the rate and monitor lungs, weight, electrolytes and urine output."
+  },
+  {
+    "id": "emerg-cpr-guidance",
+    "boost": 5,
+    "title": "CPR in animals",
+    "tags": ["cpr", "cardiac arrest", "compression", "breathing", "emergency", "vet guided"],
+    "text": "If an animal is unresponsive and not breathing, check the airway, begin rescue breathing and chest compressions only under telephone guidance from a vet or emergency service, and transport immediately. CPR success depends on the underlying cause; do not delay professional care to attempt prolonged home resuscitation."
+  },
+  {
+    "id": "emerg-heatstroke-care",
+    "boost": 7,
+    "title": "Heatstroke first aid",
+    "tags": ["heatstroke", "heat", "panting", "cooling", "emergency", "dog", "brachycephalic"],
+    "text": "Heatstroke causes excessive panting, drooling, vomiting, weakness and collapse with a high body temperature. Move to shade, use cool (not ice-cold) water and airflow, offer water only if the animal is conscious and swallowing, and go to a vet immediately. Do not cover with wet towels for long or use alcohol rubs; cool gradually while transporting."
+  },
+  {
+    "id": "emerg-hypothermia-newborn",
+    "boost": 5,
+    "title": "Hypothermia and newborn warming",
+    "tags": ["hypothermia", "cold", "newborn", "calf", "puppy", "kitten", "warming", "emergency"],
+    "text": "A hypothermic newborn or collapsed animal must be warmed gradually with a heat source wrapped in a towel — never direct high heat or hot water. Provide a dry clean bed and check suckling. A weak, cold newborn needs urgent veterinary help; rapid or uneven reheating can cause shock."
+  },
+  {
+    "id": "emerg-seizure-first-aid",
+    "boost": 6,
+    "title": "Seizure first aid",
+    "tags": ["seizure", "fit", "convulsion", "timing", "safety", "emergency"],
+    "text": "During a seizure, move furniture away, do not put anything in the mouth, do not restrain, and time the episode. Record preceding signs and any toxins accessed. A first seizure, cluster, seizure over five minutes, or seizure with poisoning or heatstroke needs urgent veterinary care; do not give human sedatives."
+  },
+  {
+    "id": "emerg-ruminant-bloat",
+    "boost": 7,
+    "title": "Ruminant bloat emergency",
+    "tags": ["bloat", "rumen", "tympany", "cattle", "goat", "sheep", "left flank", "emergency"],
+    "text": "Bloat causes a tight distended left flank, restlessness and breathing difficulty. Frothy bloat follows lush legumes or grain; free-gas bloat can follow an oesophageal obstruction. Do not drench an animal struggling to breathe. Call a vet urgently — passing a stomach tube or trocar is veterinary-only."
+  },
+  {
+    "id": "emerg-gdv-dog",
+    "boost": 7,
+    "title": "Gastric dilatation-volvulus in dogs",
+    "tags": ["gdv", "bloat", "dog", "retching", "distended abdomen", "surgery", "emergency"],
+    "text": "GDV is a surgical emergency in deep-chested dogs: a hard distended abdomen, unproductive retching, drooling, restlessness and collapse. Do not feed or give water, keep the dog calm and transport immediately. Only a vet can decompress the stomach and correct the torsion; delay is often fatal."
+  },
+  {
+    "id": "emerg-poisoning-basics",
+    "boost": 7,
+    "title": "Poisoning first response",
+    "tags": ["poison", "toxin", "vomit", "charcoal", "packet", "emergency", "1962"],
+    "text": "Remove the source, keep the animal calm and warm, and call a vet or 1962. Do not induce vomiting — corrosives, petroleum products and seizures make it dangerous. Activated charcoal is only useful for certain oral toxins and only under veterinary direction. Bring the packet, plant sample or substance container."
+  },
+  {
+    "id": "emerg-snakebite-first-aid",
+    "boost": 7,
+    "title": "Snakebite first aid",
+    "tags": ["snakebite", "snake", "bite", "limb", "tourniquet", "antivenom", "emergency"],
+    "text": "Keep the animal calm and limit movement; keep the bitten limb still. Do not cut, suck, ice or tightly tourniquet the wound, and never give human antivenom or painkillers. Transport to a vet immediately; a safe photo of the snake may help identification but never risk another bite."
+  },
+  {
+    "id": "emerg-anaphylaxis",
+    "boost": 7,
+    "title": "Vaccine or drug anaphylaxis",
+    "tags": ["anaphylaxis", "allergy", "vaccine", "injection", "swelling", "breathing", "emergency"],
+    "text": "Facial swelling, hives, vomiting, difficulty breathing or collapse soon after an injection suggests anaphylaxis. Keep the animal calm and quiet, maintain airway, do not force food or fluids, and call a vet or 1962 immediately. Record the product, batch and time given."
+  },
+  {
+    "id": "emerg-fracture-immobilisation",
+    "boost": 6,
+    "title": "Fracture and lameness transport",
+    "tags": ["fracture", "broken leg", "lameness", "splint", "transport", "emergency"],
+    "text": "For a suspected fracture, do not manipulate the limb or attempt to set it. Keep the animal still, support the body during transport, and use a padded rigid splint only if trained and it does not worsen pain. Open fractures with bone through skin need urgent veterinary surgery and tetanus/antibiotic assessment."
+  },
+  {
+    "id": "emerg-eye-trauma",
+    "boost": 6,
+    "title": "Eye injury and sudden blindness",
+    "tags": ["eye", "corneal ulcer", "conjunctivitis", "sudden blindness", "human drops", "e-collar"],
+    "text": "Squinting, tearing, redness, cloudiness or pawing at the eye needs veterinary assessment — a corneal ulcer can worsen rapidly. Do not use human eye drops or steroids. Prevent rubbing with an e-collar and transport promptly; sudden blindness with a red or painful eye is an emergency."
+  },
+  {
+    "id": "emerg-urinary-obstruction",
+    "boost": 7,
+    "title": "Urinary obstruction emergency",
+    "tags": ["urinary blockage", "male cat", "straining", "urolith", "emergency", "kidney"],
+    "text": "A male cat or dog straining in the litter box with little or no urine, vomiting, lethargy or a distended abdomen may have a urinary obstruction. This is life-threatening — do not wait or give human diuretics. A vet must relieve the blockage and correct potassium and kidney effects."
+  }
+]

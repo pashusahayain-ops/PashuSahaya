@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PashuSahay Storage Admin</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: Inter, system-ui, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  pre.json { white-space: pre-wrap; word-break: break-word; }
+</style>
+</head>
+<body class="bg-stone-100 text-stone-900 min-h-screen">
+<header class="bg-emerald-900 text-white px-6 py-4 shadow">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <div>
+      <h1 class="text-xl font-semibold">PashuSahay Storage Admin</h1>
+      <p class="text-xs text-emerald-200">Local offline storage &amp; separated content</p>
+    </div>
+    <a href="/" class="text-xs underline text-emerald-100">Back to app</a>
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-6 py-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+  <!-- Status -->
+  <section class="lg:col-span-3 bg-white rounded-xl border border-stone-200 p-5">
+    <div class="flex items-center justify-between mb-3">
+      <h2 class="font-semibold">Storage status</h2>
+      <button onclick="refreshStatus()" class="text-xs px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-50">Refresh</button>
+    </div>
+    <div id="status" class="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm"></div>
+  </section>
+
+  <!-- Cloud storage is opt-in; this build is offline-first. -->
+  <section class="lg:col-span-3 bg-white rounded-xl border border-stone-200 p-5">
+    <h2 class="font-semibold mb-2">Local-only storage</h2>
+    <p class="text-xs text-stone-500">
+      Google Drive is disabled by default. Case files and AI chats stay on this machine.
+      An owner can opt in with <code>GOOGLE_DRIVE_ENABLED=true</code> plus OAuth credentials.
+    </p>
+  </section>
+
+  <!-- AI chat folder -->
+  <section class="lg:col-span-3 bg-white rounded-xl border border-stone-200 p-5">
+    <div class="flex items-center justify-between mb-2">
+      <div>
+        <h2 class="font-semibold">AI chat folder</h2>
+        <p class="text-xs text-stone-500">Anaya Sen AI / Arjun AI sessions are archived under <code>ai/chats</code> and listed under <code>ai/sessions</code>.</p>
+      </div>
+      <div class="flex gap-2">
+        <button onclick="refreshAi()" class="text-xs px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-50">Refresh</button>
+        <button onclick="ensureAiFolders()" class="text-xs px-3 py-1.5 bg-emerald-700 text-white rounded hover:bg-emerald-800">Ensure ai folder</button>
+      </div>
+    </div>
+    <div id="aiStatus" class="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs"></div>
+    <div id="aiFolders" class="mt-3 mono text-[11px] text-stone-600"></div>
+  </section>
+
+  <!-- Content editor -->
+  <section class="lg:col-span-2 bg-white rounded-xl border border-stone-200 p-5">
+    <h2 class="font-semibold mb-3">Content (separated)</h2>
+    <div class="flex flex-wrap gap-2 mb-3">
+      <select id="contentScope" class="border border-stone-300 rounded px-3 py-1.5 text-sm"></select>
+      <select id="contentClient" class="border border-stone-300 rounded px-3 py-1.5 text-sm"></select>
+      <select id="contentSection" class="border border-stone-300 rounded px-3 py-1.5 text-sm"></select>
+      <button onclick="loadContent()" class="text-xs px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-50">Load</button>
+      <button onclick="saveContent()" class="text-xs px-3 py-1.5 bg-emerald-700 text-white rounded hover:bg-emerald-800">Save</button>
+    </div>
+    <textarea id="contentBody" class="w-full h-80 border border-stone-300 rounded p-3 mono text-xs"></textarea>
+    <div id="contentMsg" class="mt-2 text-xs text-stone-500"></div>
+  </section>
+
+  <!-- Upload + files -->
+  <section class="bg-white rounded-xl border border-stone-200 p-5">
+    <h2 class="font-semibold mb-3">Upload file</h2>
+    <select id="uploadFolder" class="w-full border border-stone-300 rounded px-3 py-1.5 text-sm mb-2"></select>
+    <input type="file" id="uploadFile" class="w-full text-sm mb-2" />
+    <button onclick="uploadFile()" class="w-full text-xs px-3 py-1.5 bg-emerald-700 text-white rounded hover:bg-emerald-800">Upload</button>
+    <div id="uploadMsg" class="mt-2 text-xs text-stone-500"></div>
+
+    <h3 class="font-semibold mt-5 mb-2">Files in selected folder</h3>
+    <select id="browseFolder" class="w-full border border-stone-300 rounded px-3 py-1.5 text-sm mb-2"></select>
+    <button onclick="browseFiles()" class="w-full text-xs px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-50 mb-2">List files</button>
+    <ul id="fileList" class="space-y-1 text-xs"></ul>
+  </section>
+
+  <!-- Events -->
+  <section class="lg:col-span-3 bg-white rounded-xl border border-stone-200 p-5">
+    <h2 class="font-semibold mb-3">Recent storage events</h2>
+    <div id="events" class="mono text-xs text-stone-600 max-h-48 overflow-y-auto"></div>
+  </section>
+</main>
+
+<script>
+const API = "/api";
+const ADMIN_HEADER = "x-storage-admin";
+
+async function json(path, opts = {}) {
+  // The admin page receives a same-site HttpOnly cookie from /storage-admin;
+  // this header is the second half of the local write guard.
+  const headers = new Headers(opts.headers || {});
+  headers.set(ADMIN_HEADER, "1");
+  const res = await fetch(API + path, { ...opts, headers });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || res.statusText);
+  return data;
+}
+
+async function refreshStatus() {
+  const s = await json("/storage/status");
+  const el = document.getElementById("status");
+  el.innerHTML = `
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Mode</div><div class="font-semibold">${s.mode}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Reachable</div><div class="font-semibold">${s.reachable}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Writable</div><div class="font-semibold">${s.writable}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Folders</div><div class="font-semibold">${s.counts.folders}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Files</div><div class="font-semibold">${s.counts.files}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Content docs</div><div class="font-semibold">${s.counts.content}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Root</div><div class="font-semibold mono text-[11px]">${s.rootFolderId}</div></div>
+    ${s.uploadError ? `<div class="col-span-full p-3 rounded-lg bg-red-50 border border-red-200 text-red-700 text-xs"><b>Upload error:</b> ${s.uploadError}</div>` : ""}
+  `;
+  await loadFolders();
+  await loadScopes();
+  await loadEvents();
+  try { await refreshAi(); } catch (e) { document.getElementById("aiStatus").textContent = "Error: " + e.message; }
+}
+
+async function refreshAi() {
+  const s = await json("/ai/folders/status");
+  const st = s.storage || {};
+  document.getElementById("aiStatus").innerHTML = `
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">AI storage mode</div><div class="font-semibold">${st.mode}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Drive enabled</div><div class="font-semibold">${st.driveEnabled ? "yes" : "no"}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Chat archive</div><div class="font-semibold mono text-[11px]">${s.chatFolder}</div></div>
+    <div class="p-3 rounded-lg bg-stone-50"><div class="text-stone-500 text-xs">Session index</div><div class="font-semibold mono text-[11px]">${s.sessionFolder}</div></div>
+  `;
+  const folders = s.folders || [];
+  document.getElementById("aiFolders").innerHTML = folders.length
+    ? folders.map(f => `${f.driveId ? "drive:" + f.driveId : "local"} ${f.path}`).join("<br>")
+    : '<span class="text-stone-400">No ai folders registered yet</span>';
+}
+
+async function ensureAiFolders() {
+  const data = await json("/ai/folders/ensure", { method: "POST" });
+  await refreshAi();
+  return data;
+}
+
+let scopesData = [];
+async function loadScopes() {
+  const data = await json("/content/scopes");
+  scopesData = data.scopes;
+  const scopeSel = document.getElementById("contentScope");
+  const clientSel = document.getElementById("contentClient");
+  scopeSel.innerHTML = scopesData.map(s => `<option value="${s.scope}">${s.scope}</option>`).join("");
+  function syncClients() {
+    const scope = scopesData.find(s => s.scope === scopeSel.value);
+    clientSel.innerHTML = scope.clients.map(c => `<option value="${c.client}">${c.client}</option>`).join("");
+    syncSections();
+  }
+  function syncSections() {
+    const scope = scopesData.find(s => s.scope === scopeSel.value);
+    const client = scope.clients.find(c => c.client === clientSel.value);
+    // sections loaded on demand; keep empty until Load
+    document.getElementById("contentSection").innerHTML = "";
+  }
+  scopeSel.onchange = syncClients;
+  clientSel.onchange = syncSections;
+  syncClients();
+}
+
+async function loadSections() {
+  const scope = document.getElementById("contentScope").value;
+  const client = document.getElementById("contentClient").value;
+  const data = await json(`/content/${scope}/${client}`);
+  const sel = document.getElementById("contentSection");
+  sel.innerHTML = data.sections.map(s => `<option value="${s.section}">${s.section}</option>`).join("");
+  if (!sel.options.length) sel.innerHTML = "<option value=''>-- no sections --</option>";
+}
+
+async function loadContent() {
+  await loadSections();
+  const scope = document.getElementById("contentScope").value;
+  const client = document.getElementById("contentClient").value;
+  const section = document.getElementById("contentSection").value;
+  if (!section) return;
+  const data = await json(`/content/${scope}/${client}/${section}`);
+  document.getElementById("contentBody").value = JSON.stringify(data.item.body, null, 2);
+  document.getElementById("contentMsg").textContent = `Loaded ${scope}/${client}/${section}`;
+}
+
+async function saveContent() {
+  const scope = document.getElementById("contentScope").value;
+  const client = document.getElementById("contentClient").value;
+  const section = document.getElementById("contentSection").value;
+  let body;
+  try { body = JSON.parse(document.getElementById("contentBody").value); }
+  catch (e) { document.getElementById("contentMsg").textContent = "Invalid JSON: " + e.message; return; }
+  const data = await json(`/content/${scope}/${client}/${section}`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ title: section, body }),
+  });
+  document.getElementById("contentMsg").textContent = `Saved ${data.item.section} (${new Date().toLocaleTimeString()})`;
+}
+
+let folderPaths = [];
+async function loadFolders() {
+  const data = await json("/storage/folders");
+  folderPaths = (data.folders || []).map(f => f.path).filter(Boolean);
+  const sel1 = document.getElementById("uploadFolder");
+  const sel2 = document.getElementById("browseFolder");
+  sel1.innerHTML = folderPaths.map(p => `<option value="${p}">${p}</option>`).join("");
+  sel2.innerHTML = folderPaths.map(p => `<option value="${p}">${p}</option>`).join("");
+}
+
+async function uploadFile() {
+  const folder = document.getElementById("uploadFolder").value;
+  const file = document.getElementById("uploadFile").files[0];
+  if (!file) { document.getElementById("uploadMsg").textContent = "Choose a file first"; return; }
+  const form = new FormData();
+  form.append("path", folder);
+  form.append("file", file);
+  const res = await fetch(API + "/storage/upload", {
+    method: "POST",
+    body: form,
+    headers: { [ADMIN_HEADER]: "1" },
+  });
+  const data = await res.json();
+  if (!res.ok) { document.getElementById("uploadMsg").textContent = data.error || "Upload failed"; return; }
+  document.getElementById("uploadMsg").textContent = `Uploaded ${data.file.name} (${data.file.size} bytes)`;
+  await browseFiles();
+}
+
+async function browseFiles() {
+  const folder = document.getElementById("browseFolder").value;
+  const data = await json("/storage/tree?path=" + encodeURIComponent(folder));
+  const list = document.getElementById("fileList");
+  list.innerHTML = "";
+  for (const f of data.files) {
+    const li = document.createElement("li");
+    li.className = "flex items-center justify-between p-2 rounded bg-stone-50";
+    li.innerHTML = `
+      <span class="truncate">${f.name} <span class="text-stone-400">(${f.size}b)</span></span>
+      <span class="flex gap-2">
+        <a class="text-emerald-700 underline" href="${API}/storage/files/${f.id}/download">download</a>
+        <button class="text-red-600 underline" onclick="deleteFile(${f.id})">delete</button>
+      </span>`;
+    list.appendChild(li);
+  }
+  if (!data.files.length) list.innerHTML = '<li class="text-stone-400">No files</li>';
+}
+
+async function deleteFile(id) {
+  if (!confirm("Delete this file?")) return;
+  await json("/storage/files/" + id, { method: "DELETE" });
+  await browseFiles();
+}
+
+async function loadEvents() {
+  const data = await json("/storage/events?limit=30");
+  const el = document.getElementById("events");
+  el.innerHTML = (data.events || []).map(e => `[${e.created_at}] ${e.action} ${e.detail || ""}`).join("<br>");
+}
+
+refreshStatus().catch(e => { document.getElementById("status").textContent = "Error: " + e.message; });
+</script>
+</body>
+</html>

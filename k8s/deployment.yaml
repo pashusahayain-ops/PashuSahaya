@@ -1,0 +1,67 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pashusahay
+  namespace: pashusahay
+  labels:
+    app: pashusahay
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: pashusahay
+  template:
+    metadata:
+      labels:
+        app: pashusahay
+    spec:
+      containers:
+        - name: pashusahay
+          image: pashusahay-all-in-one:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8080
+              protocol: TCP
+          envFrom:
+            - configMapRef:
+                name: pashusahay-config
+            - secretRef:
+                name: pashusahay-secret
+          volumeMounts:
+            - name: data-vol
+              mountPath: /app/backend/data
+            - name: storage-vol
+              mountPath: /app/backend/storage
+          readinessProbe:
+            httpGet:
+              path: /api/health
+              port: 8080
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            httpGet:
+              path: /api/health
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 20
+            timeoutSeconds: 5
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "1Gi"
+            limits:
+              cpu: "4000m"
+              memory: "6Gi"
+      volumes:
+        - name: data-vol
+          persistentVolumeClaim:
+            claimName: pashusahay-data-pvc
+        - name: storage-vol
+          persistentVolumeClaim:
+            claimName: pashusahay-storage-pvc

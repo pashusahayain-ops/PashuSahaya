@@ -1,0 +1,9 @@
+[
+  {
+    "id": "all-veterinary-knowledge-index",
+    "boost": 9,
+    "title": "Complete local veterinary knowledge index",
+    "tags": ["veterinary", "vetinary", "vetnary", "all", "knowledge", "complete", "general", "animal", "dog", "cat", "cattle", "buffalo", "sheep", "goat", "pig", "horse", "poultry", "bird", "rabbit", "fish", "disease", "emergency", "diagnostic", "medicine", "surgery", "reproduction", "nutrition", "behavior", "welfare", "parasite", "toxicology", "zoonosis", "one health", "preventive"],
+    "text": "This offline library covers the full veterinary range: emergency triage (bleeding, shock, collapse, seizures, bloat, heatstroke, poisoning, dystocia, urinary blockage, fractures, eye trauma); diagnostics (CBC, biochemistry, urinalysis, faecal tests, skin scraping, cytology, culture, PCR/serology, X-ray, ultrasound, ECG); medicine (gastrointestinal, respiratory, cardiac, kidney/urinary, liver, endocrine, neurological, skin, eye, dental, musculoskeletal, oncology, geriatric); pharmacology (antibiotic safety, antiparasitics, NSAIDs, steroids, antiemetics, sedatives, withdrawal periods, interactions); reproduction and livestock (mastitis, retained placenta, metritis, milk fever, ketosis, pregnancy toxaemia, dystocia, infertility, colostrum, hoof care, foot bathing); infectious and notifiable diseases (rabies, FMD, brucellosis, leptospirosis, PPR, HS, black quarter, anthrax, CSF/ASF, Newcastle, avian influenza, Gumboro, Marek's, coccidiosis, FIP, FeLV, heartworm, tick-borne diseases); toxicology (snakebite, pesticides, rodenticides, xylitol/chocolate/onion/lily/antifreeze); nutrition and welfare; behaviour; biosecurity; and One Health zoonoses. Human vaccine education is included only for One Health context — animal decisions belong to a vet and personal human decisions to a doctor."
+  }
+]

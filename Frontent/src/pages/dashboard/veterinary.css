@@ -1,0 +1,353 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================ Veterinary desktop shell ============================ */
+.vet-shell {
+  background:
+    radial-gradient(1200px 500px at 100% 0%, rgba(22, 68, 48, 0.07), transparent 60%),
+    linear-gradient(180deg, #f7f8f6 0%, #f3f5f2 100%);
+}
+
+.vet-sidebar {
+  background: linear-gradient(180deg, #164430 0%, #0f3323 100%);
+  box-shadow: 4px 0 24px rgba(15, 51, 35, 0.18);
+}
+
+/* Desktop menu keeps scrolling, but the scrollbar itself stays hidden. */
+.vet-desktop .vet-sidebar {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+.vet-desktop .vet-sidebar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+.vet-card {
+  background: #fff;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
+}
+
+.vet-card-hover {
+  transition: box-shadow 0.18s ease, transform 0.18s ease;
+}
+.vet-card-hover:hover {
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.08);
+  transform: translateY(-1px);
+}
+
+.vet-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #fafaf9;
+}
+
+.vet-nav-item {
+  position: relative;
+}
+.vet-nav-item.is-active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 3px;
+  border-radius: 9999px;
+  background: #8fe3a5;
+}
+
+.vet-timeline {
+  position: relative;
+}
+.vet-timeline::before {
+  content: "";
+  position: absolute;
+  left: 23px;
+  top: 24px;
+  bottom: 24px;
+  width: 1px;
+  background: #e7e5e4;
+}
+
+/* Independent scrollbars for the veterinary desktop shell */
+.vet-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(22, 68, 48, 0.35) transparent;
+}
+.vet-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.vet-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.vet-scroll::-webkit-scrollbar-thumb {
+  background: rgba(22, 68, 48, 0.35);
+  border-radius: 9999px;
+}
+.vet-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 68, 48, 0.55);
+}
+
+/* ================= Professional clinical operations (desktop only) ================= */
+
+/* Refined card surfaces */
+.vet-desktop .vet-card {
+  border-color: #e3eae4;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03), 0 4px 14px rgba(16, 24, 40, 0.04);
+}
+
+/* Hero / command header */
+.vet-desktop .vet-pro-hero {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #dce8e0;
+  border-radius: 16px;
+  background:
+    radial-gradient(680px 220px at 94% -50%, rgba(47, 143, 91, 0.16), transparent 72%),
+    linear-gradient(112deg, #ffffff 0%, #fcfdfc 45%, #f2f8f4 100%);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03), 0 10px 28px rgba(15, 51, 35, 0.05);
+}
+.vet-desktop .vet-pro-hero::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, #3aa06a 0%, #164430 100%);
+}
+.vet-desktop .vet-pro-hero::after {
+  content: "";
+  position: absolute;
+  right: -52px; top: -76px;
+  width: 240px; height: 240px;
+  border-radius: 50%;
+  border: 1px solid rgba(22, 68, 48, 0.06);
+  box-shadow: 0 0 0 28px rgba(22, 68, 48, 0.025), 0 0 0 56px rgba(22, 68, 48, 0.018);
+  pointer-events: none;
+}
+.vet-desktop .vet-pro-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.vet-desktop .vet-pro-title {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: #17231c;
+}
+.vet-desktop .vet-pro-sub {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6b7a70;
+}
+.vet-desktop .vet-pro-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #56655b;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #dfe7e1;
+}
+.vet-desktop .vet-pro-chip-live {
+  color: #166534;
+  background: #eefaf2;
+  border-color: #bfe6cc;
+}
+.vet-desktop .vet-pro-btn-primary,
+.vet-desktop .vet-pro-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 9px;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, filter 0.15s ease;
+}
+.vet-desktop .vet-pro-btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, #1b5a3e 0%, #0f3323 100%);
+  border: 1px solid #0f3323;
+  box-shadow: 0 2px 6px rgba(15, 51, 35, 0.18);
+}
+.vet-desktop .vet-pro-btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.07);
+  box-shadow: 0 8px 18px rgba(15, 51, 35, 0.24);
+}
+.vet-desktop .vet-pro-btn-ghost {
+  color: #33453a;
+  background: #fff;
+  border: 1px solid #d7dfd9;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+}
+.vet-desktop .vet-pro-btn-ghost:hover {
+  transform: translateY(-1px);
+  background: #f8fbf9;
+  box-shadow: 0 6px 14px rgba(16, 24, 40, 0.07);
+}
+
+/* KPI cards */
+.vet-desktop .vet-pro-stat {
+  position: relative;
+  overflow: hidden;
+  min-height: 126px;
+  padding: 16px 16px 13px;
+  border: 1px solid #e4eae5;
+  border-radius: 14px;
+  background: #fff;
+  text-align: left;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03), 0 4px 12px rgba(16, 24, 40, 0.035);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.vet-desktop .vet-pro-stat::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 3px;
+  background: var(--vet-stat-accent, #164430);
+}
+.vet-desktop .vet-pro-stat:hover {
+  transform: translateY(-2px);
+  border-color: #cbdad0;
+  box-shadow: 0 12px 26px rgba(16, 24, 40, 0.09);
+}
+.vet-desktop .vet-pro-stat-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--vet-stat-soft, #eef6f0);
+  color: var(--vet-stat-accent, #164430);
+}
+.vet-desktop .vet-pro-stat-value {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: #17231c;
+}
+.vet-desktop .vet-pro-stat-value.is-alert { color: #dc2626; }
+.vet-desktop .vet-pro-stat-foot {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed #e7ece8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 10.5px;
+  color: #849188;
+}
+.vet-desktop .vet-pro-stat-track {
+  width: 62px;
+  height: 3px;
+  flex: none;
+  border-radius: 9999px;
+  background: #eef1ee;
+  overflow: hidden;
+}
+.vet-desktop .vet-pro-stat-track > span {
+  display: block;
+  height: 100%;
+  border-radius: 9999px;
+  background: var(--vet-stat-accent, #164430);
+}
+
+/* Section headers for every content page */
+.vet-desktop .vet-pro-section {
+  position: relative;
+  padding-left: 14px;
+}
+.vet-desktop .vet-pro-section::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 3px; bottom: 3px;
+  width: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #3aa06a 0%, #164430 100%);
+}
+.vet-desktop .vet-pro-section h1 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #17231c;
+  margin-top: 3px;
+}
+.vet-desktop .vet-pro-section p {
+  font-size: 12px;
+  color: #748077;
+  margin-top: 5px;
+}
+.vet-desktop .vet-pro-eyebrow {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: #2f8f5b;
+}
+.vet-desktop .vet-pro-panel-title {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #25332a;
+}
+.vet-desktop .vet-pro-panel-head {
+  background: linear-gradient(100deg, #ffffff 0%, #fbfdfb 100%);
+}
+
+/* Priority triage panel */
+.vet-desktop .vet-pro-critical-head {
+  background: linear-gradient(100deg, #7f1d1d 0%, #b91c1c 100%);
+  border-bottom: 1px solid rgba(127, 29, 29, 0.5);
+}
+.vet-desktop .vet-pro-critical-row { border-left-width: 3px; }
+.vet-desktop .vet-pro-case-index {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #b91c1c;
+}
+
+/* Data tables */
+.vet-desktop .vet-pro-table thead th {
+  background: #f6f9f7 !important;
+  color: #64736a;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.vet-desktop .vet-pro-table tbody td {
+  padding-top: 11px;
+  padding-bottom: 11px;
+}
+
+/* Clinical schedule timeline */
+.vet-desktop .vet-pro-schedule-active {
+  border: 1px solid #cfe6d6;
+  background: linear-gradient(100deg, #f4fbf6 0%, #fbfdfb 100%);
+  border-radius: 10px;
+}
+.vet-desktop .vet-pro-schedule-active .vet-pro-active-chip {
+  background: #dcf5e5;
+  color: #166534;
+}

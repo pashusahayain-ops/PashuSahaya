@@ -1,0 +1,15 @@
+# The all-in-one Dockerfile inlines shell scripts via BuildKit heredocs.
+# If those files get CRLF line endings the container fails with
+# "bad interpreter: /bin/bash^M", so force LF for everything that is baked
+# into the image or used as its entrypoint.
+Dockerfile      text eol=lf
+.dockerignore   text eol=lf
+
+*.sh            text eol=lf
+*.sql           text eol=lf
+*.conf          text eol=lf
+
+# Normalise text files in general, but keep Windows scripts as CRLF.
+*               text=auto
+*.bat           text eol=crlf
+*.ps1           text eol=crlf

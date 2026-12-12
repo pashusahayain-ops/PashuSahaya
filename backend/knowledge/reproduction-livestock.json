@@ -1,0 +1,107 @@
+[
+  {
+    "id": "repro-mastitis",
+    "boost": 8,
+    "title": "Mastitis in dairy animals",
+    "tags": ["mastitis", "udder", "milk", "cattle", "buffalo", "goat", "swelling", "pus", "culture"],
+    "text": "Mastitis is udder inflammation, usually bacterial: a hot, swollen, painful quarter, abnormal milk with clots or blood, fever and reduced yield. Take a milk sample for culture before treatment where possible, follow a licensed dry-cow and milking-hygiene programme, and observe milk withdrawal times. Severe systemic mastitis is an emergency."
+  },
+  {
+    "id": "repro-retained-placenta-metritis",
+    "boost": 7,
+    "title": "Retained placenta and metritis",
+    "tags": ["retained placenta", "metritis", "afterbirth", "calving", "kidding", "foul discharge", "uterus"],
+    "text": "Retained placenta or metritis after birth causes foul vaginal discharge, fever, dullness and reduced milk yield. Do not pull membranes, insert chemicals or repeatedly put hands into the uterus. Call a vet for uterine therapy, antibiotics and fluids, and monitor for septicaemia."
+  },
+  {
+    "id": "repro-milk-fever",
+    "boost": 7,
+    "title": "Milk fever and hypocalcaemia",
+    "tags": ["milk fever", "hypocalcaemia", "hypocalcemia", "calving", "cow", "weakness", "recumbency"],
+    "text": "Milk fever around calving causes weakness, tremors, recumbency and appetite loss from low calcium. It needs prompt veterinary calcium treatment and monitoring; do not drench an animal that cannot swallow. Relapses are common, so follow the vet's aftercare."
+  },
+  {
+    "id": "repro-ketosis",
+    "boost": 6,
+    "title": "Ketosis in dairy animals",
+    "tags": ["ketosis", "ketone", "cow", "calving", "appetite", "weight loss", "milk yield"],
+    "text": "Ketosis in early lactation causes anorexia, weight loss, reduced milk and a positive ketone test. It needs veterinary glucose/fluid therapy and dietary correction; do not force feed an animal that cannot swallow. Prevent with good transition-cow nutrition."
+  },
+  {
+    "id": "repro-pregnancy-toxaemia",
+    "boost": 7,
+    "title": "Pregnancy toxaemia in ewes and does",
+    "tags": ["pregnancy toxaemia", "pregnancy toxemia", "twin lamb disease", "ewe", "doe", "ketone", "recumbency"],
+    "text": "Late-pregnant ewes and does carrying twins, especially in poor condition, can develop anorexia, weakness, tremors, recumbency and positive ketones. It needs urgent veterinary glucose/fluid therapy and often controlled delivery. Prevent with good late-gestation nutrition and avoiding sudden feed changes."
+  },
+  {
+    "id": "repro-dystocia",
+    "boost": 8,
+    "title": "Dystocia and difficult birth",
+    "tags": ["dystocia", "difficult birth", "calving", "kidding", "farrowing", "foaling", "emergency"],
+    "text": "Strong contractions without delivery, prolonged membranes, foul discharge, maternal exhaustion or a stuck fetus make dystocia an emergency. Do not pull hard or contaminate the birth canal. Call a vet or 1962 — assisted delivery, caesarean section and retained-placenta care are veterinary decisions."
+  },
+  {
+    "id": "repro-infertility",
+    "boost": 5,
+    "title": "Infertility and reproductive checks",
+    "tags": ["infertility", "repeat breeding", "heat detection", "cycling", "bull", "ram", "breeding soundness", "ultrasound"],
+    "text": "Repeat breeding or lack of oestrus can reflect nutrition, disease, uterine infection, hormonal problems or male infertility. Work through heat detection, body condition, uterine health and a breeding-soundness exam of the male. Do not give hormones blindly — diagnose the cause first."
+  },
+  {
+    "id": "repro-colostrum-newborn",
+    "boost": 8,
+    "title": "Colostrum and newborn care",
+    "tags": ["colostrum", "newborn", "calf", "kid", "lamb", "puppy", "kitten", "passive immunity", "navel"],
+    "text": "Newborn mammals need clean colostrum within the first hours to gain passive immunity; failure causes septicaemia and poor vaccine responses. Provide warmth, a dry clean bed and navel care, and check each newborn suckles. Weak or hypothermic newborns need urgent veterinary help; never feed cow milk to puppies or kittens."
+  },
+  {
+    "id": "repro-lambing-kidding",
+    "boost": 5,
+    "title": "Lambing and kidding management",
+    "tags": ["lambing", "kidding", "ewe", "doe", "newborn", "tail docking", "castration", "marks"],
+    "text": "Prepare a clean dry lambing/kidding area, monitor quietly and intervene only when necessary. Check that each newborn breathes, suckles and passes meconium; dip navels promptly. Tail docking, castration and disbudding are painful procedures that should use approved methods and analgesia under local rules."
+  },
+  {
+    "id": "repro-farrowing-piglets",
+    "boost": 5,
+    "title": "Farrowing and piglet care",
+    "tags": ["farrowing", "sow", "piglet", "colostrum", "saving", "iron", "tail biting"],
+    "text": "Piglets need colostrum quickly, a warm creep area and protection from crushing. Iron supplementation, tail-biting prevention, good flooring and early treatment of scours reduce losses. A sow with fever, agalactia or a prolonged farrowing needs veterinary attention."
+  },
+  {
+    "id": "repro-foaling",
+    "boost": 5,
+    "title": "Foaling and mare aftercare",
+    "tags": ["foaling", "mare", "foal", "placenta", "colostrum", "retained placenta", "emergency"],
+    "text": "A normal foal should stand and nurse within a few hours and receive colostrum; retained placenta in the mare is an emergency. Dystocia, a sideways presentation or a mare that is exhausted needs immediate veterinary help. Do not delay for a 'few more minutes'."
+  },
+  {
+    "id": "repro-egg-production",
+    "boost": 6,
+    "title": "Egg drop and laying problems",
+    "tags": ["egg drop", "layer", "hen", "egg", "shell", "reproductive", "poultry", "production"],
+    "text": "A sudden fall in egg production can follow disease, stress, heat, feed changes, predators or reproductive disorders. Check feed and water, shell quality, mortality and signs of illness; thin shells often reflect calcium, age or disease. Report notifiable avian diseases and call a poultry vet for persistent drops."
+  },
+  {
+    "id": "repro-hoof-care",
+    "boost": 6,
+    "title": "Routine hoof care and lameness",
+    "tags": ["hoof", "trimming", "lameness", "cattle", "sheep", "goat", "horse", "farrier"],
+    "text": "Regular hoof trimming, clean dry footing and early lameness checks prevent serious disease. Overgrown feet, foul smell, heat or separation of the white line needs veterinary or farrier attention. Do not aggressively cut into a sensitive or inflamed hoof."
+  },
+  {
+    "id": "repro-foot-bathing",
+    "boost": 5,
+    "title": "Foot bathing and foot rot control",
+    "tags": ["foot bath", "foot rot", "digital dermatitis", "sheep", "cattle", "disinfectant", "biosecurity"],
+    "text": "Foot baths help control digital dermatitis and foot rot when correctly mixed and changed; dirty solution can spread disease. Isolate lame animals, trim to allow drainage, treat with veterinary products and improve drainage and footing. Notifiable foot rot outbreaks require reporting."
+  },
+  {
+    "id": "repro-castration-disbudding",
+    "boost": 4,
+    "title": "Castration and disbudding welfare",
+    "tags": ["castration", "disbudding", "dehorning", "pain", "analgesia", "calf", "kid", "welfare"],
+    "text": "Castration and disbudding cause pain; use age-appropriate methods, analgesia and clean technique under local rules. Young animals recover better, and wound care prevents infection. Unqualified home methods risk bleeding, prolapse and prolonged suffering — ask a vet."
+  }
+]

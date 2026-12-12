@@ -1,0 +1,514 @@
+{
+ "test1": {
+  "updated": 1788928749.8549383,
+  "history": [
+   {
+    "role": "user",
+    "content": "???? ????? ????, ?? ?????"
+   },
+   {
+    "role": "assistant",
+    "content": "আপনি বলেছেন যে আপনার কানে যন্ত্রণা হচ্ছে, তবে বাকি অংশটা স্পষ্টভাবে বুঝতে পারিনি। আপনি কি আরও কিছু সমস্যা বোধ করছেন? কানে যন্ত্রণার কথা নিয়ে যদি উত্তর চান, তাহলে এটা সাধারণ কানের সমস্যা হতে পারে, যেমন কানে জল পড়া, কানের সংক্রমণ বা কানের দগদগি। যদি যন্ত্রণা প্রচণ্ড বা স্থায়ী হয়, তাহলে ডাক্তারের সাথে যোগাযোগ করার পরামর্শ দেওয়া হচ্ছে। তবে আপনি যদি আরও বিস্তারিত তথ্য দেন, তাহলে আমি আরও সহায়ক হতে পারি।"
+   }
+  ]
+ },
+ "test2": {
+  "updated": 1788928854.8134313,
+  "history": [
+   {
+    "role": "user",
+    "content": "???? ????? ????, ?? ?????"
+   },
+   {
+    "role": "assistant",
+    "content": "আপনি যদি কোনো প্রশ্ন জিজ্ঞাসা করতে চান, তাহলে সেটি স্পষ্টভাবে লিখুন। আমি আপনার প্রশ্নের উত্তর দিতে চাই। আপনি কি বলতে চান তা বুঝতে পারছি না। আমি শুধুমাত্র চিকিৎসা বা স্বাস্থ্য সম্পর্কিত প্রশ্নের উত্তর দিতে পারি। আপনি আমার কাছে যা জানতে চান, তা স্পষ্টভাবে জানান।"
+   },
+   {
+    "role": "user",
+    "content": "?????? ????"
+   },
+   {
+    "role": "assistant",
+    "content": "আপনার প্রশ্নটি স্পষ্টভাবে লেখা হয়নি। আমি সাহায্য করতে চাই, তাই অনুগ্রহ করে আপনার প্রশ্নটি স্পষ্টভাবে লিখুন। আমি শুধুমাত্র চিকিৎসা বা স্বাস্থ্য সম্পর্কিত প্রশ্নের উত্তর দিতে পারি।"
+   }
+  ]
+ },
+ "vet:unknown": {
+  "updated": 1788929996.9422266,
+  "history": [
+   {
+    "role": "user",
+    "content": "আমার গরুর গায়ে বড় ফোসকা/দানা দেখা যাচ্ছে, লম্পি স্কিন কি?"
+   },
+   {
+    "role": "assistant",
+    "content": "(ক) সম্ভবত গরুটির রোগটি হচ্ছে লাম্পি স্কিন (Lumpy Skin Disease, LSD)। এর প্রধান লক্ষণ গায়ে বড় ফোসকা/দানা, উত্তেজনা, অমনোযোগী আচরণ, খাদ্য ত্যাগ, তাপমাত্রা বেড়ে যাওয়া ও দুধের উৎপাদন কমে যাওয়া।\n\n(খ) ঘরোয়া ব্যবস্থা হিসেবে গরুটিকে শান্ত ও শুচিত্ব অবস্থার মধ্যে রাখুন। খাদ্য ও পানীয় নিয়মিত দিন এবং পর্যাপ্ত আশ্রয় দিন। ফোসকাগুলোতে জলের ফোঁটা দিয়ে ঠাণ্ডা রাখতে পারেন।\n\n(গ) অবশ্যই গরুটিকে ভেটেরিনারি ডাক্তার/প্রাণিসম্পদ কর্মকর্তার কাছে দেখাতে হবে। নিকটস্থ প্রাণি হাসপাতাল, উপজেলা/তালুকা প্রাণিসম্পদ দপ্তর বা হেল্পলাইন ১৯৬২-এ যোগাযোগ করুন। লাম্পি স্কিন একটি নোটিফায়েবল রোগ, তাই অবিলম্বে কর্মকর্তাকে জানাতে হবে। মৃত পশু খুলতে নিষেধ।"
+   },
+   {
+    "role": "user",
+    "content": "আমার গরুর গায়ে বড় ফোসকা/দানা দেখা যাচ্ছে, লম্পি স্কিন কি?"
+   },
+   {
+    "role": "assistant",
+    "content": "(ক) হ্যাঁ, গরুর গায়ে বড় ফোসকা/দানা দেখলে সম্ভবত লাম্পি স্কিন (Lumpy Skin Disease, LSD) হতে পারে। এর অন্যান্য লক্ষণ হল: উত্তেজনা, অমনোযোগী আচরণ, খাদ্য ত্যাগ, তাপমাত্রা বেড়ে যাওয়া ও দুধের উৎপাদন কমে যাওয়া।\n\n(খ) ঘরোয়া ব্যবস্থা হিসেবে গরুটিকে শান্ত ও শুচিত্ব অবস্থার মধ্যে রাখুন। খাদ্য ও পানীয় নিয়মিত দিন এবং পর্যাপ্ত আশ্রয় দিন। ফোসকাগুলোতে ঠাণ্ডা জলের ফোঁটা দিয়ে ঠাণ্ডা রাখতে পারেন। মশা ও পোকামাকড় থেকে সুরক্ষা দিন।\n\n(গ) অবশ্যই গরুটিকে ভেটেরিনারি ডাক্তার/প্রাণিসম্পদ কর্মকর্তার কাছে দেখাতে হবে। নিকটস্থ প্রাণি হাসপাতাল, উপজেলা/তালুকা প্রাণিসম্পদ দপ্তর বা হেল্পলাইন ১৯৬২-এ যোগাযোগ করুন। লাম্পি স্কিন একটি নোটিফায়েবল রোগ, তাই অবিলম্বে কর্মকর্তাকে জানাতে হবে। মৃত পশু খুলতে নিষেধ।"
+   },
+   {
+    "role": "user",
+    "content": "আমার গরুর গায়ে বড় ফোসকা/দানা দেখা যাচ্ছে, লম্পি স্কিন কি?"
+   },
+   {
+    "role": "assistant",
+    "content": "(ক) হ্যাঁ, গরুর গায়ে বড় ফোসকা/দানা দেখলে সম্ভবত লাম্পি স্কিন (Lumpy Skin Disease, LSD) হতে পারে। এর অন্যান্য লক্ষণ হল: উত্তেজনা, অমনোযোগী আচরণ, খাদ্য ত্যাগ, তাপমাত্রা বেড়ে যাওয়া ও দুধের উৎপাদন কমে যাওয়া।\n\n(খ) ঘরোয়া ব্যবস্থা হিসেবে গরুটিকে শান্ত ও শুচিত্ব অবস্থার মধ্যে রাখুন। খাদ্য ও পানীয় নিয়মিত দিন এবং পর্যাপ্ত আশ্রয় দিন। ফোসকাগুলোতে ঠাণ্ডা জলের ফোঁটা দিয়ে ঠাণ্ডা রাখতে পারেন। মশা ও পোকামাকড় থেকে সুরক্ষা দিন।\n\n(গ) অবশ্যই গরুটিকে ভেটেরিনারি ডাক্তার/প্রাণিসম্পদ কর্মকর্তার কাছে দেখাতে হবে। নিকটস্থ প্রাণি হাসপাতাল, উপজেলা/তালুকা প্রাণিসম্পদ দপ্তর বা হেল্পলাইন ১৯৬২-এ যোগাযোগ করুন। লাম্পি স্কিন একটি নোটিফায়েবল রোগ, তাই অবিলম্বে কর্মকর্তাকে জানাতে হবে। মৃত পশু খুলতে নিষেধ।"
+   }
+  ]
+ },
+ "vet:banglish-test": {
+  "updated": 1788931443.6635766,
+  "history": [
+   {
+    "role": "user",
+    "content": "amar gorur gai te dana poreche, eta ki lumpy skin disease?"
+   },
+   {
+    "role": "assistant",
+    "content": "hobe, apnar gorur lumpy skin disease (LSD) hote pare. eta ek virus based disease jeta gorur, barah, ebong gaddi pashur modhye thake. eta disease er lokkho hoy: gai er gaire dana, jwala, onoshtha, khela jharap, ebong somoy somoy amon nirog.\n\n(ক) sambhobjo rog: lumpy skin disease (LSD)\n(খ) ghorojol/upaay: \n1. gorur ko alada rakhen\n2. bhalo bhata deyen\n3. jol porer somoy chai deyen\n4. ekta ACV (apple cider vinegar) solution diye gorur gaira dhulite pari\n(গ) vet doctor/panisampad karmokarta der ke dekhtey hobe jodi:\n1. gorur er jonno sokol upaay korleo bhalo hoy na\n2. bhitar 24 ghonto khela jharap thake\n3. gorur er onoshtha bhalo hoy na bhalo hoy na\n\nlumpy skin disease amon nirog tohini notun, tai apni local panisampad daptor er sathe kontakto koren."
+   },
+   {
+    "role": "user",
+    "content": "amar gorur gai te dana poreche, eta ki lumpy skin disease?"
+   },
+   {
+    "role": "assistant",
+    "content": "hobe, apnar gorur gai te dana poreche, eta lumpy skin disease (LSD) hoite pare. eta ek prottirodhota virus-based disease jeta gorur er modhe thake. \n\n(ক) samvhabjo rog: lumpy skin disease (LSD)\n\n(খ) ghorojol/prottimik upaay:\n1. gorur ko alada rakhen\n2. gorur er gaire kichu jol diye dhulun\n3. bhalo bhata deun\n4. gorur er khetre insect control korun, jemon: mosquito net use koren\n\n(গ) vet doctor/panisampad karmokarta dekhate hobe jodi:\n1. gorur er onoshtha bhalo hoy na\n2. gorur er gai te bhalo kore dana pore\n3. gorur er jonno sokol upaay korleo bhalo hoy na\n\napni nijer upojela/porishod panisampad daptor er sathe kontakto koren, bahin helpline 1962 a call koren. LSD amon nirog tohini notun, tai apni jekhane thaken seta amon nirog bhalo korar jonno karmokarta der sathe kontakto kore feli."
+   }
+  ]
+ },
+ "vet:greet-test": {
+  "updated": 1788931582.6632407,
+  "history": [
+   {
+    "role": "user",
+    "content": "hlw"
+   },
+   {
+    "role": "assistant",
+    "content": "হ্যালো! আমি পশু সহায় (PashuSahaya)। আপনি কেমন আছেন? আপনার কোনো পশুর সমস্যা আছে কি? আমি আপনাকে সাহায্য করতে চাই।"
+   },
+   {
+    "role": "user",
+    "content": "hello"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! I'm PashuSahaya, your veterinary assistant. How are you? Do you have any concerns about your livestock or pets? I'm here to help."
+   },
+   {
+    "role": "user",
+    "content": "ki obostha"
+   },
+   {
+    "role": "assistant",
+    "content": "Ami bhalo achi, dhonnobad! Apni kemon achen? Apnar kono pashu er obostha ba samasya janate chai."
+   },
+   {
+    "role": "user",
+    "content": "hlw bro"
+   },
+   {
+    "role": "assistant",
+    "content": "হ্যালো! আমি ভালো আছি, ধন্যবাদ! আপনি কেমন আছেন? কোনো পশুর সমস্যা আছে কি? আমি আপনাকে সাহায্য করতে চাই।"
+   }
+  ]
+ },
+ "vet:uid_mttnbnu8i9u0": {
+  "updated": 1788932011.6692307,
+  "history": [
+   {
+    "role": "user",
+    "content": "bengali te bolo"
+   },
+   {
+    "role": "assistant",
+    "content": "ঠিক আছে, আমি বাংলা হরফে উত্তর দিচ্ছি। আপনি আমার কী সাহায্য চান? গরু, ছাগল-ভেড়া, শুয়োর, মুরগি, কুকুর, বিড়াল বা অন্য কোনো পশু সম্পর্কে কী প্রশ্ন করবেন?"
+   },
+   {
+    "role": "user",
+    "content": "Helpline & compensation"
+   },
+   {
+    "role": "assistant",
+    "content": "হেল্পলাইন ও ক্ষতিপূরণ সংক্রান্ত তথ্য নিচে দেওয়া হল:\n\n### হেল্পলাইন\n- **প্রাণিসম্পদ হেল্পলাইন**: ১৯৬২\n- এই নম্বরে প্রাণিসম্পদ সম্পর্কিত যেকোনো সমস্যার জন্য সাহায্য পেতে পারেন। এখানে পশুচিকিৎসক ও প্রাণিসম্পদ কর্মকর্তাদের সাথে যোগাযোগ করা যায়।\n\n### ক্ষতিপূরণ\n- **নোটিফায়েবল রোগ সম্পর্কিত ক্ষতিপূরণ**:\n  - ফুট অ্যান্ড মাউথ ডিজিজ (FMD)\n  - লাম্পি স্কিন ডিজিজ (LSD)\n  - পেস্ট অফ স্মল রানেটস (PPR)\n  - আফ্রিকান সুয়াইন ফিভার (ASF)\n  - H5N1 ইনফ্লুয়েঞ্জা\n\n  এই রোগগুলি আইনগতভাবে দায়ী রোগ হলে, প্রাণিসম্পদ দপ্তর থেকে ক্ষতিপূরণ পাওয়া যায়। এর জন্য:\n  - রোগের চিহ্নগুলি স্পষ্টভাবে নির্দেশ করতে হবে।\n  - কর্মকর্তাদের কাছে সমস্যাটি অবিলম্বে জানাতে হবে।\n  - প্রয়োজনীয় প্রমাণপত্র সংগ্রহ করতে হবে (যেমন, পশুর রেজিস্ট্রেশন নম্বর, চিকিৎসা রিপোর্ট ইত্যাদি)।\n\n### সাধারণ পরামর্শ\n- **কোনো পশু মৃত্যুবরণ করলে**: মৃত পশুকে খুলতে নিষেধ। প্রাণিসম্পদ কর্মকর্তাদের কাছে অবিলম্বে জানাতে হবে।\n- **নিয়মিত তত্ত্বাবধান**: পশুদের স্বাস্থ্য ও পুষ্টির জন্য নিয়মিত তত্ত্বাবধান করতে হবে।\n- **টিকা ও চিকিৎসা**: পশুদের নিরাপদ ও সুস্থ রাখার জন্য নির্দিষ্ট সময়ে টিকা দেওয়া ও প্রয়োজনীয় চিকিৎসা করতে হবে।\n\nআশা করি এই তথ্যগুলি আপনাকে সাহায্য করবে। আরও কোনো প্রশ্ন থাকলে অবশ্যই জানান।"
+   }
+  ]
+ },
+ "vet:tst-17889406": {
+  "updated": 1788940735.7621045,
+  "history": [
+   {
+    "role": "user",
+    "content": "amar goru te jor, khaye na, ki hote pare?"
+   },
+   {
+    "role": "assistant",
+    "content": "apnar gorur khete nite jor hole, eta hoite shudhu ekta karon hoye thakte pare, kintu amra shothik khola dukkho lagaite hobe. \n\n(ক) সম্ভাব্য রোগ/সমস্যা:\n- গরুর পেটে gas বা bloat হয়ে থাকতে পারে\n- কীট বা parasite attack হয়ে থাকতে পারে\n- কোনো আহার্য সামগ্রী খেয়ে ফাঁসা হয়ে থাকতে পারে\n- কোনো জ্বর বা fever হয়ে থাকতে পারে\n\n(খ) ঘরোয়া/প্রাথমিক ব্যবস্থা:\n- গরুকে শান্ত একটা জায়গায় রেখে দিন\n- পর্যাপ্ত পানি দিন, কিন্তু একসাথে অনেক পানি খাওয়াবেন না\n- কিছু মিষ্টি ঘি দিয়ে গরুর মুখে দিতে পারেন\n- গরুর পেটে মালমশলা মেখে মালিশ করতে পারেন\n\n(গ) কখন ভেটেরিনারি ডাক্তার দেখাতে হবে:\n- যদি গরু 24 ঘন্টার মধ্যে কিছুই খায় না বা দুর্বল হয়ে যায়\n- যদি গরুর পেট ফুলে যায় বা কষ্ট পায়\n- যদি গরুর ক্ষীণতা বা জ্বর বেড়ে যায়\n\nগরুটির অবস্থা যদি উন্নত না হয় বা খারাপ হয়, তাহলে নিকটস্থ প্রাণি চিকিৎসালয়ে বা উপজেলা প্রাণিসম্পদ দপ্তরে যোগাযোগ করুন। হেল্পলাইন 1962 এ যোগাযোগ করা যেতে পারে।"
+   },
+   {
+    "role": "user",
+    "content": "emon korleo jodi bhalo na hoy tobe kothay neya jabe?"
+   },
+   {
+    "role": "assistant",
+    "content": "jodi apnar gorur shothik pariborton dekha jay na, tahole amra prottom bhalo kore bhalo kaj korbo:\n\n1. **Nikotostho Pashu Chikitsalay:**\n   - Apni area-er kono pashu chikitsalay achen kina check korun. Google Maps a thakle search korte paren \"Pashu Chikitsalay near me\" বা \"নিকটস্থ প্রাণি চিকিৎসালয়\".\n\n2. **Upazila/Thana Pashu Sompad Daptar:**\n   - Apni upazila/thana-er pashu sampad daptar achen. Apni upazila/thana-er ওয়েবসাইট বা ফোন নম্বর দেখে যোগাযোগ করতে পারেন।\n\n3. **Helpline 1962:**\n   - Dhaka niye thakle 1962 নম্বরে ফোন করতে পারেন। এই হেল্পলাইন থেকে আপনি পেশাদার পরামর্শ পেতে পারেন এবং নিকটস্থ চিকিৎসকের ঠিকানা পেতে পারেন।\n\n4. **Local Pashu Chikitsak:**\n   - Apni area-er kono local pashu chikitsak achen kina shudhu jante hote paren. Gaon-er dokan-er owner, kishor, বা অন্যান্য কৃষকদের কাছ থেকে তথ্য সংগ্রহ করতে পারেন।\n\n5. **Online Resources:**\n   - Internet a pashu chikitsa-er সম্পর্কিত অনেক তথ্য পাওয়া যায়। Online forums, YouTube ভিডিও, বা স্পেশালিজড ওয়েবসাইট দেখে আরও সাহায্য পেতে পারেন।\n\napni gorur abostha shudhu কিছু দিনেই ভালো হওয়া উচিত, kintu jodi problem ta thik kore na hoy tahole prottom prochar jonno specialist-er sathe contact korun."
+   }
+  ]
+ },
+ "vet:uid_mttt90kr3ep8": {
+  "updated": 1788941059.933909,
+  "history": [
+   {
+    "role": "user",
+    "content": "hi amake bnegali answer dau"
+   },
+   {
+    "role": "assistant",
+    "content": "ঠিক আছে, আমি বাংলায় উত্তর দিচ্ছি। আপনি কী সম্পর্কে জানতে চাইছেন? কোনো পশুর সমস্যা নিয়ে প্রশ্ন করুন।"
+   },
+   {
+    "role": "user",
+    "content": "hindi te bolo"
+   },
+   {
+    "role": "assistant",
+    "content": "ठीक है, हिन्दी में बोल रहा हूँ। आप किस बारे में पूछना चाहते हैं? किसी पशु की समस्या या स्वास्थ्य से संबंधित कोई प्रश्न पुछिए।"
+   }
+  ]
+ },
+ "vet:uid_mttufrtxz3m5": {
+  "updated": 1788943624.8096979,
+  "history": [
+   {
+    "role": "user",
+    "content": "hi bengali te bolo"
+   },
+   {
+    "role": "assistant",
+    "content": "হ্যালো! আমি তোমার প্রশ্ন বা সমস্যার সাথে সাহায্য করতে চাই। আমি বাংলায় কথা বলতে পারি। তোমার কী প্রশ্ন আছে? গরু, মুরগি, ছাগল, ভেড়া, কুকুর বা অন্য কোনো পশু সম্পর্কিত কোনো সমস্যা হলে বলে দাও, আমি তোমার সাহায্য করব।"
+   }
+  ]
+ },
+ "vet:uid_mtu6x3mx6eqj": {
+  "updated": 1788967423.9709566,
+  "history": [
+   {
+    "role": "user",
+    "content": "hi"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! I am **PashuSahaya**, your AI veterinary assistant. \n\nHow can I help you today? Please tell me about your animal (cow, goat, poultry, pet, etc.) and any symptoms or questions you have regarding:\n\n- Disease symptoms or emergencies\n- Vaccination and prevention\n- Nutrition and care\n- Breeding and management\n\n*Note: For urgent medical issues, please contact your nearest local veterinary officer or call the national livestock helpline at 1962.*"
+   },
+   {
+    "role": "user",
+    "content": "hi amr dog er jor hoyeche ki korbo bolotoh"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! Dog-er jor (fever) howa kono infection ba roger sposhto lokkhon hote pare. Unnat chikits"
+   },
+   {
+    "role": "user",
+    "content": "amr dog kemon akta paglamo korche ki korbo"
+   },
+   {
+    "role": "assistant",
+    "content": "Chinta korben na, ami apnake shahajjo korchhi. Dog unusual behavior ba unusual aggression (paglamo) dekhale shurokk"
+   },
+   {
+    "role": "user",
+    "content": "my dog somthing show like mad what id do"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! Please stay calm, but prioritize your safety right now. Sudden \"mad\" or abnormal behavior in a dog requires immediate attention and caution."
+   },
+   {
+    "role": "user",
+    "content": "bengali te bolo"
+   },
+   {
+    "role": "assistant",
+    "content": "আপনার কুকুরের হঠাৎ অস্বাভাবিক বা পাগলাটে আচরণ করা একটি জরুরি স্বাস্থ্য সমস্যা হতে পারে। এতে আতঙ্কিত না হয়ে অবিলম্বে সতর্কতামূলক ব্যবস্থা নিন।"
+   }
+  ]
+ },
+ "gemtest": {
+  "updated": 1788964444.4941144,
+  "history": [
+   {
+    "role": "user",
+    "content": "amar buk betha korche, ki korte parbo?"
+   },
+   {
+    "role": "assistant",
+    "content": "**সতর্কতা:** আমার এই তথ্যগুলো কোনো ডাক্তারি নির্ণয় বা সরাসরি চিকিৎসা নয়, শুধুমাত্র সাধারণ তথ"
+   }
+  ]
+ },
+ "vet:gemtest-vet": {
+  "updated": 1788964464.5646248,
+  "history": [
+   {
+    "role": "user",
+    "content": "amar gorur gai te dana poreche eta ki?"
+   },
+   {
+    "role": "assistant",
+    "content": "Apnar gorur gaye dana ba fula dekhe mone hochhe eta **Lumpy Skin Disease (LSD)** ba kono allergic reaction"
+   }
+  ]
+ },
+ "vet:lang-vet": {
+  "updated": 1788966896.492128,
+  "history": [
+   {
+    "role": "user",
+    "content": "amar gorur gai te dana poreche eta ki?"
+   },
+   {
+    "role": "assistant",
+    "content": "Apnar gorur gaye dana ba fola dekha deoya sombhoboto **Lumpy Skin Disease (LSD)** er lokkh"
+   }
+  ]
+ },
+ "__conn_test__": {
+  "updated": 1788975912.7067623,
+  "history": [
+   {
+    "role": "user",
+    "content": "t1"
+   },
+   {
+    "role": "assistant",
+    "content": "r1"
+   }
+  ]
+ },
+ "vet:move-test-1": {
+  "updated": 1788976515.016263,
+  "history": [
+   {
+    "role": "user",
+    "content": "amar gorur gai te dana poreche eta ki korbo?"
+   },
+   {
+    "role": "assistant",
+    "content": "**1) Sombhabo Rog o Lokkhon (Possible Disease & Symptoms):**\nApnar gorur gaye dana ba gouta"
+   },
+   {
+    "role": "user",
+    "content": "amar gorur gai te dana poreche eta ki korbo?"
+   },
+   {
+    "role": "assistant",
+    "content": "**১) সম্ভাব্য রোগ ও লক্ষণ:**\nআপনার গরুর গায়ে দানা বা গুটি দেখে মনে হচ্ছে এটি **Lumpy Skin Disease (L"
+   }
+  ]
+ },
+ "vet:pro-vet": {
+  "updated": 1788978521.364083,
+  "history": [
+   {
+    "role": "user",
+    "content": "my cow has fever and nodules, what to do?"
+   },
+   {
+    "role": "assistant",
+    "content": "Based on your description of fever and nodules on your cow, it is highly possible that your cow is suffering from **Lumpy Skin Disease (LSD)**. Other conditions might also present with fever and skin lesions, but LSD is a significant concern given these symptoms.\n\nHere are some immediate steps you can take:\n1.  **Isolate the animal:** Immediately separate the affected cow from healthy animals to prevent the potential spread of the disease.\n2.  **Provide supportive care:** Ensure the cow has access to fresh, clean water and soft, easily digestible feed.\n3.  **Maintain hygiene:** Keep the cow's living area clean and dry.\n4.  **Vector"
+   }
+  ]
+ },
+ "pro-med": {
+  "updated": 1788978525.2919638,
+  "history": [
+   {
+    "role": "user",
+    "content": "কী করলে গরুর দানা সেরে যাবে?"
+   },
+   {
+    "role": "assistant",
+    "content": "আমি একজন মেডিকেল তথ্যদাতা সহকারী এবং শুধুমাত্র মানুষের স্বাস্থ্য সম্পর্কিত প্রশ্নের উত্তর দিতে পারি। গরুর দানা বা পশুর স্বাস্থ্য সংক্রান্ত বিষয়ে আমি কোনো তথ্য দিতে অক্ষম। এই বিষয়ে জানতে হলে একজন পশুচিকিৎসকের (veterinarian) সাথে যোগাযোগ করার পরামর্শ দেব।"
+   }
+  ]
+ },
+ "vet:62264191225881@lid": {
+  "updated": 1788999043.8569589,
+  "history": [
+   {
+    "role": "user",
+    "content": "amr dog ke ki khawano uchit for healthy health"
+   },
+   {
+    "role": "assistant",
+    "content": "Apnar dog er healthy health er jonno proper nutrition khub joruri. Ekta balanced diet dog ke shokto o shustho rakhte"
+   }
+  ]
+ },
+ "vet:final-test": {
+  "updated": 1789013339.7708986,
+  "history": [
+   {
+    "role": "user",
+    "content": "my cow has fever and nodules"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello, I understand your concern about your cow. The symptoms you've described – fever and nodules – are quite significant.\n\n**(a) Possible Disease/Problem & Symptoms:**\nBased on your description, your cow might be suffering from **Lumpy Skin Disease (LSD)**. This is a highly contagious viral disease affecting cattle. Other symptoms often include a drop in milk production, loss of appetite, lameness, and swelling of the superficial lymph nodes. While LSD is a strong possibility, other conditions could also cause similar signs, though less likely with both fever and nodules.\n\n**(b) Home/Primary Measures & Remedies:**\n1.  **Isolation:** Immediately separate the affected cow from all other healthy animals to prevent the potential spread of infection.\n2.  **Hygiene:** Maintain strict cleanliness in the cow's environment.\n3.  **Vector Control:** Since diseases like LSD can be spread by insects (flies, mosquitoes, ticks), try to control these vectors in and around the shed"
+   },
+   {
+    "role": "user",
+    "content": "my cow has fever and nodules"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello, I understand your concern about your cow. The symptoms you've described – fever and nodules – are quite significant.\n\n**(a) Possible Disease/Problem & Symptoms:**\nBased on your description, your cow might be suffering from **Lumpy Skin Disease (LSD)**. This is a highly contagious viral disease affecting cattle. Other symptoms often include a drop in milk production, loss of appetite, lameness, and swelling of the superficial lymph nodes. While LSD is a strong possibility, other conditions could also cause similar signs, though less likely with both fever and nodules.\n\n**(b) Home/Primary Measures & Remedies:**\n1.  **Isolation:** Immediately separate the affected cow from all other healthy animals to prevent the potential spread of infection.\n2.  **Hygiene:** Maintain strict cleanliness in the cow's environment.\n3.  **Vector Control:** Since diseases like LSD can be spread by insects (flies, mosquitoes, ticks), try to control these vectors in and around the shed.\n4.  **Comfort:** Provide a clean, dry, and comfortable shelter for the cow. Ensure it has access to fresh drinking water and nutritious, easily digestible feed if it is willing to eat.\n5.  **Monitoring:** Observe your cow closely for any changes in its condition.\n\n**(c) When to contact a Veterinary Doctor/Livestock Officer:**\nIt is crucial to contact a qualified veterinary doctor or your local livestock officer immediately. Diseases like Lumpy Skin Disease are notifiable, meaning they must be reported to the authorities. They can accurately diagnose the condition and recommend appropriate treatment. Please contact your nearest veterinary hospital, Upazila/Taluka Livestock Office, or the animal helpline 196"
+   }
+  ]
+ },
+ "vet:253141144625281@lid": {
+  "updated": 1789018879.2006304,
+  "history": [
+   {
+    "role": "user",
+    "content": "My dog is limping"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello, I understand your concern about your dog limping. It can be distressing to see your pet in discomfort.\n\n**a) Possible Problems and Symptoms:**\nLimping in dogs can be caused by various issues, from minor injuries to more serious conditions. Some common causes include:\n*   **Injury:** This could be a cut, thorn, sprain, muscle strain, or even a fracture in the paw or leg. Check for any visible wounds, swelling, or foreign objects.\n*   **Arthritis:** Common in older dogs, leading to joint pain and stiffness.\n*   **Ligament or Tendon Issues:** Such as a cruciate ligament tear, often seen after sudden movements.\n*   **Infection:** An infected wound or even a bite from another animal can cause pain and limping.\n*   **Hip or Elbow Dysplasia:** Genetic conditions affecting joints, more common in certain breeds."
+   },
+   {
+    "role": "user",
+    "content": "My cow is not able to stand up"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello, I understand your concern. It is a very serious situation when your cow is unable to stand up, and it requires immediate attention.\n\n**a) Possible Problems and Symptoms:**\nA cow unable to stand (often called a 'downer cow') can be suffering from a variety of serious conditions. These include:\n*   **Metabolic Diseases:** Such as Milk Fever (hypocalcemia), which is very common in dairy cows around calving, or Grass Tetany (hypomagnesemia).\n*   **Injury:** This could be a fracture, severe sprain, nerve damage (especially after difficult calving), or muscle damage.\n*   **Infections:** Severe infections like mastitis, metritis, or a deep-seated infection in a joint or hoof.\n*   **Toxicity:** Ingestion of toxic plants or substances.\n*   **Severe Weakness/Malnutrition:** Prolonged lack of adequate nutrition.\n*   **Laminitis or Foot Problems:** Severe pain in hooves can prevent standing.\n\n**b) Home/Primary Care:**\nWhile waiting for professional help, you can take these immediate steps:\n*   **Comfort and Safety:** Move the cow to a comfortable, dry, and sheltered area. Ensure she is not on a slippery surface.\n*   **Food and Water:** Provide fresh water and feed within her reach."
+   },
+   {
+    "role": "user",
+    "content": "My areas dogs are doing unnatural activities. I can not know exact disease. Please suggest"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello, I understand your concern about the \"unnatural activities\" you're observing in dogs in your area. This is a serious situation, especially if multiple"
+   },
+   {
+    "role": "user",
+    "content": "I have a dog which have a property skin problems. What  I have to do"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello, I understand your concern about your dog having skin problems. Skin issues can be quite uncomfortable for dogs and can range from mild irritations to more serious conditions.\n\n**a) Possible Problems and Symptoms:**\nSkin problems in dogs can manifest in various ways and be caused by several factors. Common symptoms you might observe include:\n*   **Itching, scratching, or licking excessively:** This is a very common sign of skin irritation.\n*   **Redness or inflammation:** The skin might look red, swollen, or inflamed.\n*   **Hair loss (alopecia):** Patches of fur might be missing.\n*   **Bumps, scabs, or sores:** You might feel or see raised areas, crusts, or open wounds on the skin.\n*   **Flaky or dry skin:** Dandruff-like flakes or a general dryness.\n*   **Bad odor:** An unusual smell coming from the skin or ears.\n*   **Thickened or discolored skin:** Over time, affected skin can become tough and darker.\n\nPossible causes include:\n*   **Allergies:** To food, environmental factors (pollen, dust mites), or fleas.\n*   **Parasites:** Fleas, ticks, mites (causing conditions like mange).\n*   **Bacterial or Fungal Infections:** Often secondary to allergies or wounds.\n*   **Ringworm:** A common fungal infection.\n*   **Hormonal Imbalances:** Less common but can affect skin health.\n\n**b) Home/Primary Care:**\nWhile you should seek professional advice, here are some initial steps you can take:\n*   **Check for external parasites:** Look closely for fleas or ticks, especially around the ears, neck, and tail base. If you find them, you can use a dog-specific flea comb.\n*   **Gentle Cleaning:** If the skin is dirty or has mild crusts, you can gently clean the area with lukewarm water and a mild, pet-safe shampoo (if the dog is generally dirty) or just a clean cloth. Do not use human shampoos, as they can irritate dog skin.\n*   **Prevent further irritation:** Try to prevent your dog from excessive scratching or licking the affected area, as this can worsen the problem or lead to secondary infections. An Elizabethan collar (cone) might be necessary if the scratching is severe.\n*   **Observe Diet:** If you suspect a food allergy, note down what your dog eats.\n\n**c) When to see a Veterinary Doctor:**\nIt is highly recommended that you take your dog to a veterinary doctor as soon as possible for any persistent or worsening skin problems.\n*   A vet can accurately diagnose the specific cause of the skin issue through examination, skin scrapes, blood tests, or allergy tests.\n*   They can prescribe the appropriate and safe treatment, which might include medicated shampoos,"
+   },
+   {
+    "role": "user",
+    "content": "My dog is frotting from mouth"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello, I understand your concern. When a dog is \"frothing from the mouth\" (which is likely what you mean by 'frotting'), it is a serious symptom that requires immediate attention.\n\n**a) Possible Problems and Symptoms:**\nFrothing or foaming from the mouth can indicate several serious conditions, including:\n*   **Rabies:** This is a highly dangerous, fatal viral disease that affects the brain and nervous system. It is a zoonotic disease (can spread to humans). Other symptoms can include behavioral changes (aggression or unusual friendliness), disorientation, difficulty swallowing, paralysis, and staggering.\n*   **Seizures/Epilepsy:** During a seizure, a dog can lose consciousness, paddle its legs, drool excessively, and froth at the mouth.\n*   **Poisoning/Toxicity:** Ingestion of toxic substances (e.g., pesticides, certain plants, chemicals) can cause frothing, vomiting, tremors, and other neurological signs.\n*   **Heatstroke:** Severe overheating can lead to excessive panting, drooling, frothing, collapse, and disorientation.\n*   **Severe Oral Pain/Injury:** A foreign object lodged in the mouth or throat, a severe dental issue, or an injury can cause increased salivation and frothing due to discomfort or inability to swallow.\n*   **Extreme Anxiety/Nausea:** While less common for actual frothing, severe stress or nausea can cause excessive drooling.\n\n**b) Home/Primary Care:**\nGiven the seriousness of this symptom, especially the potential for rabies, your safety and the safety of others are paramount.\n*   **DO NOT APPROACH OR HANDLE THE DOG DIRECTLY:** Maintain a safe distance, particularly if the dog is showing any aggressive or unusual behavior.\n*   **Isolate the Dog:** Try to safely contain the dog in an area where it cannot come into contact with other animals or people, if possible without putting yourself at risk.\n*   **"
+   }
+  ]
+ },
+ "vet:uid_mtv1b5w0q72f": {
+  "updated": 1789014977.3533282,
+  "history": [
+   {
+    "role": "user",
+    "content": "my dog is frotting from the mouth"
+   },
+   {
+    "role": "assistant",
+    "content": "Frothing from the mouth in a dog is a serious symptom and requires immediate veterinary attention.\n\n**(a) Potential Disease/Problem & Symptoms:**\nThis symptom"
+   }
+  ]
+ },
+ "vet:137649574654103@lid": {
+  "updated": 1789016932.7329845,
+  "history": [
+   {
+    "role": "user",
+    "content": "How can we treat this"
+   },
+   {
+    "role": "assistant",
+    "content": "I understand you are looking for treatment advice. However, \"this\" is too general for me to provide any specific or helpful information.\n\nTo assist you, please tell me:\n*   **Which animal is affected?** (e.g., cow, goat, chicken, dog)\n*   **What are the specific symptoms you are observing?** (e.g., fever, loss of appetite, diarrhea, skin lesions, lameness, coughing)\n*   **How long have these symptoms been present?**\n*   **What is the age of the animal?**\n*   **Are there any other animals affected in your herd/flock?**\n\nOnce I have more details, I can provide you with information on potential issues and initial steps you might take. Please remember that I am an AI assistant and cannot provide a diagnosis or prescribe medication. A qualified veterinarian should always be consulted for proper diagnosis and treatment."
+   },
+   {
+    "role": "user",
+    "content": "Cow ,skin lump"
+   },
+   {
+    "role": "assistant",
+    "content": "I understand your cow has developed skin lumps. This is a concerning symptom, and it's important to address it promptly.\n\n**(a) Possible Disease/"
+   },
+   {
+    "role": "user",
+    "content": "Can you send me in hindi voice ?"
+   },
+   {
+    "role": "assistant",
+    "content": "मैं एक AI टेक्स्ट-आधारित सहायक हूँ और सीधे आवाज़ में जवाब नहीं दे सकता। लेकिन, मैं आपको 'गाय की त्वचा पर गांठ' के बारे"
+   },
+   {
+    "role": "user",
+    "content": "Which is the nearest doctor near me"
+   },
+   {
+    "role": "assistant",
+    "content": "As an AI assistant, I do not have access to your current location or a real-time database of veterinary doctors in your specific area. Therefore, I cannot tell you exactly who the nearest doctor is.\n\nHowever, I can guide you on how to find one:\n\n**(c) When to contact a Veterinarian/Livestock Officer:**\nGiven that your cow has skin lumps, it is crucial to contact a qualified veterinarian or your local Livestock Officer immediately. Skin lumps can be a symptom of various diseases, including Lumpy Skin Disease (LSD), which is highly contagious and needs urgent attention.\n\nPlease contact:\n*   **Your nearest Animal Hospital or Veterinary Clinic.**\n*   **Your local Upazila/Taluka Livestock Department (প্রাণিসম্পদ দপ্তর).**\n*   **For India, you can also try the national animal helpline number 1962** (if available in your region) for assistance in finding a veterinarian.\n\nThey will be able to provide an accurate diagnosis and appropriate treatment for your cow."
+   },
+   {
+    "role": "user",
+    "content": "Kolkata salt late sector 2"
+   },
+   {
+    "role": "assistant",
+    "content": "আমি বুঝতে পারছি আপনি কলকাতা, সল্ট লেক, সেক্টর ২-এর কাছাকাছি একজন পশুচিকিৎসক খুঁজছেন।\n\nএকজন AI সহকারী হিসাবে, আমার কাছে আপনার বর্তমান এলাকার রিয়েল-টাইম, নির্দিষ্ট পশুচিকিৎসক বা ক্লিনিকের তালিকা নেই। আমি আপনাকে সরাসরি তাদের যোগাযোগের তথ্য দিতে পারি না।\n\nতবে, আপনার গরুর ত্বকের পিণ্ড (skin lump) একটি গুরুতর লক্ষণ, বিশেষ করে Lumpy Skin Disease (LSD) এর মতো রোগের কারণে হতে পারে, যা দ্রুত চিকিৎসা প্রয়োজন।\n\n**পশুচিকিৎসক খুঁজে পাওয়ার জন্য আপনি নিম্নলিখিত উপায়গুলি অবলম্বন করতে পারেন:**\n\n1.  **অনলাইন অনুসন্ধান:** আপনি Google Maps বা অন্যান্য অনলাইন ডিরেক্টরিতে \"Veterinary doctor Salt Lake Sector 2 Kolkata\" বা \"পশু হাসপাতাল সল্ট লেক কলকাতা\" লিখে অনুসন্ধান করতে পারেন।\n2.  **রাজ্য প্রাণিসম্পদ দপ্তর:** পশ্চিমবঙ্গের প্রাণিসম্পদ উন্নয়ন দপ্তরের (Animal Resources Development Department, West Bengal) সাথে যোগাযোগ করুন। তাদের স্থানীয় অফিস বা হাসপাতালগুলি আপনাকে সাহায্য করতে পারবে।\n3.  **স্থানীয় পশু হাসপাতাল:** সল্ট লেক বা এর আশেপাশে সরকারি বা বেসরকারি পশু হাসপাতাল থাকতে পারে। তাদের সাথে সরাসরি যোগাযোগ করুন।\n4.  **জাতীয় হেল্পলাইন:** ভারতের জন্য আপনি 1962 নম্বরে ফোন করে আপনার এলাকার কাছাকাছি পশুচিকিৎসক সম্পর্কে তথ্য চাইতে পারেন।\n\nআপনার গরুর জন্য দ্রুত একজন যোগ্য পশুচিকিৎসকের সাথে যোগাযোগ করা অত্যন্ত গুরুত্বপূর্ণ। তারা সঠিক রোগ নির্ণয় করতে পারবেন এবং প্রয়োজনীয় চিকিৎসা শুরু করতে পারবেন।"
+   },
+   {
+    "role": "user",
+    "content": "Provide in english"
+   },
+   {
+    "role": "assistant",
+    "content": "I understand you are looking for a veterinarian near Salt Lake, Sector 2, Kolkata.\n\nAs an AI assistant, I do not have access to real-time, specific lists of veterinary doctors or clinics in your immediate area, nor can I provide their direct contact information.\n\nHowever, given that your cow has skin lumps, it is a serious symptom that could indicate diseases like Lumpy Skin Disease (LSD), which requires urgent veterinary attention.\n\n**Here's how you can find a veterinarian in or near Salt Lake, Sector 2, Kolkata:**\n\n1.  **Online Search:** Use Google Maps or other online directories. Search for \"Veterinary doctor Salt Lake Sector 2 Kolkata\" or \"Animal hospital Salt Lake Kolkata.\"\n2.  **State Animal Resources Development Department:** Contact the Animal Resources Development Department, West Bengal. Their local offices or hospitals should be able to assist you in finding a veterinarian.\n3.  **Local Animal Hospitals/Clinics:** There might be government or private animal hospitals or clinics in Salt Lake or nearby areas. Try to locate them and contact them directly.\n4.  **National Helpline:** For India, you can try calling the national animal helpline number **1962** (if available in your region) to inquire about veterinarians near your location.\n\nIt is crucial to contact a qualified veterinarian as quickly as possible for your cow. They will be able to provide an accurate diagnosis and initiate the necessary treatment."
+   }
+  ]
+ },
+ "vet:debug-2": {
+  "updated": 1795418992.9287438,
+  "history": [
+   {
+    "role": "user",
+    "content": "My cow has fever"
+   },
+   {
+    "role": "assistant",
+    "content": "Anaya Sen AI\n\n**Clinical Assessment:**\n\n1.  **Fever Detection:** The patient presents with a confirmed fever – a core body temperature elevation above the normal range for cattle. \n2.  **Differential Diagnosis (DDx):** Based on initial information, potential causes include:\n    *   Bacterial Mastitis (60% probability) - characterized by localized swelling and pain in mammary tissue.\n    *   Metritis (25% probability) – Inflammation of the uterus, often associated with retained fetal membranes or infection. \n    *   Infectious Bovine Rinderpest (IBR) (15% probability)- a viral disease causing fever, respiratory illness, and potentially mastitis.\n3.  **Vital Telemetry:** Please provide rectal temperature (°F), pulse rate (beats per minute - BPM), respiration rate (breaths per minute - RPM), and capillary refill time (CRT – seconds). \n4.  **Further Information Needed:** Could you describe the appearance of any discharge from the udder or other clinical signs, such as lethargy, loss of appetite, or nasal/eye discharge?\n\n5. **Visual Model:** Visual model: Bovine - Mammary gland with possible inflammation."
+   }
+  ]
+ },
+ "vet:verify-py-node": {
+  "updated": 1795419018.964802,
+  "history": [
+   {
+    "role": "user",
+    "content": "My cow has fever"
+   },
+   {
+    "role": "assistant",
+    "content": "Anaya Sen AI\n\n**Clinical Assessment:**\n\n1.  **Fever Detection:** The patient presents with a fever – a core body temperature elevation above the normal range for cattle. \n2.  **Differential Diagnosis (DDx):** Based on initial information, potential causes include:\n    *   Bacterial Mastitis (Probability: 40%): Inflammation of mammary tissue due to bacterial infection. Clinical signs may include localized heat, swelling, and pain in the affected quarter.\n    *   Metritis (Probability: 30%): Infection of the uterus, often following calving. Symptoms can include fever, abdominal distension, and discharge from the vulva.\n    *   Respiratory Disease (Probability: 20%): Infections like Bovine Viral Diarrhea (BVD) or pneumonia can cause systemic illness with elevated temperature.\n    *   Foot & Mouth Disease (FMD) (Probability: 10%) - Highly contagious viral disease affecting cattle and other livestock.\n\n3.  **Vital Telemetry:** Please provide the cow’s rectal temperature in Fahrenheit, pulse rate, respiration rate, and capillary refill time to assess its overall condition.\n\n4.  **Further Information Needed:** Could you describe any additional clinical signs observed, such as nasal discharge, coughing, decreased appetite or changes in manure? \n\n5.  **Zoonoses Consideration:** Given the potential for FMD, ensure strict biosecurity protocols are followed."
+   }
+  ]
+ }
+}

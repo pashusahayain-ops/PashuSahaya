@@ -1,0 +1,36 @@
+# --- never send host build output or caches ---
+**/node_modules
+**/dist
+**/target
+**/.gradle
+**/.vite
+**/__pycache__
+**/.venv
+**/*.pyc
+**/*.pth
+**/*.zip
+
+# --- version control / editor / OS ---
+.git
+.gitignore
+.vscode
+.idea
+**/.DS_Store
+**/Thumbs.db
+
+# --- host Windows binaries & scratch ---
+AI/bin/*.exe
+AI/bin/*.dll
+AI/bin/LICENSE-LLVM-OpenMP
+AI/tone_ai_voice/espeak/
+Frontent/scratch/
+wa-js/
+docs/
+html.html
+
+# --- secrets / local env (mounted or injected at runtime) ---
+backend/.env
+backend/.env.*
+backend/secrets/*.json
+*.pem
+*.key

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "hv-child-schedule",
+    "boost": 9,
+    "title": "Childhood vaccination schedule overview",
+    "tags": ["human", "child", "children", "infant", "baby", "pediatric", "paediatric", "vaccine", "schedule", "bcg", "hepatitis b", "polio", "opv", "ipv", "dtp", "dtap", "hib", "pneumococcal", "mmr", "je", "typhoid", "varicella", "hpv", "booster"],
+    "text": "National childhood schedules differ, but common doses include BCG and hepatitis B at birth; polio (OPV/IPV), DTP/DTaP, Hib and pneumococcal conjugate in infancy; MMR (measles, mumps, rubella) in the first year; JE or typhoid where endemic; and varicella where used. School-age boosters often include DTP/DTaP, polio and MMR, with Tdap and HPV in adolescence. A dose given too early may need repeating; keep the immunisation card and follow the local clinic's catch-up rules."
+  },
+  {
+    "id": "hv-adult-schedule",
+    "boost": 8,
+    "title": "Adult vaccination schedule overview",
+    "tags": ["human", "adult", "vaccine", "schedule", "tdap", "td", "influenza", "covid", "pneumococcal", "zoster", "hpv", "hepatitis a", "hepatitis b", "mmr", "varicella", "booster"],
+    "text": "Typical adult vaccines include Td or Tdap boosters every 10 years (one Tdap in pregnancy is common), seasonal influenza annually, COVID-19 boosters by age/risk, pneumococcal vaccine for older adults or risk groups, zoster vaccine from around age 50 in many countries, HPV through the recommended age window, and hepatitis A/B, MMR or varicella for susceptible people. Occupation, pregnancy, travel and immune status change the schedule — ask a physician or immunisation clinic."
+  },
+  {
+    "id": "hv-pregnancy-vaccines",
+    "boost": 9,
+    "title": "Vaccines in pregnancy",
+    "tags": ["human", "pregnancy", "pregnant", "vaccine", "influenza", "tdap", "covid", "mmr", "varicella", "live vaccine", "doctor"],
+    "text": "Commonly recommended vaccines in pregnancy are influenza (any trimester), Tdap usually in the third trimester, and COVID-19 when locally advised. Live vaccines such as MMR and varicella are generally avoided during pregnancy and considered before conception or postpartum. A doctor reviews prior immunity, gestational age and local guidance; animal vaccines or doses must never be used in people."
+  },
+  {
+    "id": "hv-travel-vaccines",
+    "boost": 9,
+    "title": "Travel vaccination planning",
+    "tags": ["human", "travel", "traveller", "vaccine", "yellow fever", "typhoid", "hepatitis a", "japanese encephalitis", "rabies", "polio", "meningococcal", "cholera", "clinic", "doctor"],
+    "text": "Travellers should first complete routine vaccines, then add destination-specific ones such as yellow fever, hepatitis A, typhoid, Japanese encephalitis, rabies pre-exposure, polio booster, meningococcal or cholera where indicated. Many need several doses or weeks to become effective, so see a travel clinic well in advance. A doctor weighs age, pregnancy, immunity and itinerary; carry an international certificate where required."
+  },
+  {
+    "id": "hv-occupational-vaccines",
+    "boost": 8,
+    "title": "Occupational and zoonotic-exposure vaccines",
+    "tags": ["human", "occupational", "worker", "vet", " veterinary", "abattoir", "lab", "healthcare", "farmer", "vaccine", "rabies", "hepatitis b", "tetanus", "influenza", "q fever", "anthrax", "ppe"],
+    "text": "People working with animals, abattoirs, laboratories or healthcare may need hepatitis B, rabies pre-exposure, tetanus, influenza and, in specific settings, Q fever or anthrax vaccine where available. Vaccination complements — never replaces — PPE, hand hygiene, ventilation and safe handling of birth products, needles and carcasses. Occupational health decides which doses are needed."
+  },
+  {
+    "id": "hv-hepb-exposure",
+    "boost": 7,
+    "title": "Hepatitis B after needlestick or exposure",
+    "tags": ["human", "hepatitis b", "needlestick", "blood", "exposure", "vaccine", "hb ig", "immunoglobulin", "doctor", "occupational"],
+    "text": "After a needlestick or blood/body-fluid exposure, wash the area and seek immediate medical assessment. Depending on the person's hepatitis B vaccination history and the source, a doctor may give hepatitis B vaccine and hepatitis B immunoglobulin, and arrange follow-up testing. This is human post-exposure care, not an animal-health decision."
+  },
+  {
+    "id": "hv-vaccine-platforms-types",
+    "boost": 7,
+    "title": "Types of human vaccine platforms",
+    "tags": ["human", "vaccine", "type", "types", "platform", "live attenuated", "inactivated", "toxoid", "subunit", "recombinant", "viral vector", "mrna", "adjuvant", "allergy"],
+    "text": "Human vaccines use live attenuated, inactivated, toxoid, subunit/recombinant protein, viral-vectored and mRNA platforms, sometimes with adjuvants. Live vaccines are usually avoided in pregnancy and severe immunosuppression; killed/subunit vaccines often need boosters. Mild fever and soreness are common, but difficulty breathing, facial swelling or collapse after a dose needs emergency medical care."
+  }
+]

@@ -1,0 +1,13 @@
+# Optional Python path (only if you run AI/python_server.py).
+# The default setup in AI/README.md uses llama.cpp's llama-server and needs no Python.
+
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+
+# CPU build:
+#   pip install llama-cpp-python
+#
+# CUDA build (RTX 3050, CUDA 12.1) — use the prebuilt wheel index:
+#   pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121
+llama-cpp-python>=0.3.2

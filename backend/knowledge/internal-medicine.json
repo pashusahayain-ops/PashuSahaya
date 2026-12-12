@@ -1,0 +1,149 @@
+[
+  {
+    "id": "med-vomiting-diarrhoea",
+    "boost": 7,
+    "title": "Vomiting and diarrhoea assessment",
+    "tags": ["vomiting", "diarrhoea", "diarrhea", "scours", "gastroenteritis", "hydration", "blood", "red flag"],
+    "text": "Assess hydration (gum moisture, skin turgor, sunken eyes, urine output) and look for blood, fever, severe pain, persistent vomiting or a young unvaccinated animal. Offer small frequent sips of water or veterinary oral rehydration solution; do not force food during active vomiting. Do not give human antiemetics, antibiotics or painkillers."
+  },
+  {
+    "id": "med-colic-horse",
+    "boost": 7,
+    "title": "Equine colic",
+    "tags": ["colic", "horse", "pawing", "rolling", "abdomen", "gut sounds", "surgery"],
+    "text": "Equine colic is a potentially fatal emergency: pawing, rolling, sweating, a distended abdomen, absent gut sounds and rising heart rate. Do not feed, do not give human painkillers, and call a vet immediately. Walk only if advised; severe or recurring colic may require hospital care and surgery."
+  },
+  {
+    "id": "med-respiratory-disease",
+    "boost": 7,
+    "title": "Respiratory signs and pneumonia",
+    "tags": ["cough", "breathing", "pneumonia", "bronchitis", "lungs", "nasal discharge", "fever", "oxygen"],
+    "text": "Coughing, laboured breathing, fever, nasal discharge and reduced appetite need veterinary assessment. Pneumonia may require imaging, culture and species-specific antimicrobials plus fluids and oxygen. Blue gums, open-mouth breathing in cats or severe distress are emergencies; do not give human cough syrups."
+  },
+  {
+    "id": "med-bovine-respiratory-disease",
+    "boost": 6,
+    "title": "Bovine respiratory disease complex",
+    "tags": ["cattle", "calf", "shipping fever", "brd", "pneumonia", "cough", "fever", "transport"],
+    "text": "Bovine respiratory disease follows stress, transport and viral infection with secondary bacteria: fever, cough, nasal discharge, dullness and reduced appetite. Isolate affected calves, reduce stress, provide clean air and water, and call a vet for diagnosis and licensed treatment. Prevention includes vaccination, colostrum and low-stress weaning."
+  },
+  {
+    "id": "med-cardiac-disease",
+    "boost": 6,
+    "title": "Heart disease and heart failure",
+    "tags": ["heart", "murmur", "heart failure", "cough", "exercise intolerance", "oedema", "ecg", "echo"],
+    "text": "Heart disease may present with a murmur, coughing, exercise intolerance, rapid breathing, abdominal distension or swollen limbs. Diagnosis needs examination, ECG, echocardiography and often chest imaging. Treatment is species- and cause-specific; do not give human heart medicines or diuretics."
+  },
+  {
+    "id": "med-kidney-disease",
+    "boost": 6,
+    "title": "Kidney disease and renal failure",
+    "tags": ["kidney", "renal", "creatinine", "bun", "sdma", "urine", "appetite", "hydration"],
+    "text": "Kidney disease causes increased thirst and urination, weight loss, vomiting, anaemia and rising creatinine/BUN/SDMA. Acute kidney injury can follow toxins, dehydration or obstruction and is an emergency. Management needs fluids, diet and drugs chosen by a vet; avoid NSAIDs and maintain water access."
+  },
+  {
+    "id": "med-urinary-tract-infection",
+    "boost": 6,
+    "title": "Urinary tract infection",
+    "tags": ["uti", "urine", "straining", "frequency", "blood", "culture", "cat", "dog"],
+    "text": "UTI signs include straining, frequent small amounts, blood in urine, licking the urinary opening or accidents. Confirm with urinalysis and culture rather than guessing antibiotics. Straining with no urine output — especially in a male cat — is an emergency obstruction, not a simple UTI."
+  },
+  {
+    "id": "med-urolithiasis",
+    "boost": 6,
+    "title": "Urinary stones and blocked cats",
+    "tags": ["stones", "urolith", "bladder", "straining", "male cat", "obstruction", "diet"],
+    "text": "Bladder stones cause straining, blood, frequent urination or obstruction. Stone type matters — some dissolve with prescription diet, others need removal. A blocked male cat can die within days from kidney effects and high potassium; urgent veterinary relief is essential."
+  },
+  {
+    "id": "med-hepatic-disease",
+    "boost": 5,
+    "title": "Liver disease signs",
+    "tags": ["liver", "hepatic", "jaundice", "alt", "ast", "bilirubin", "appetite", "toxin"],
+    "text": "Liver disease may cause jaundice, vomiting, anorexia, weight loss, dark urine or pale faeces and behavioural changes. ALT/AST and bilirubin support the diagnosis but do not identify the cause alone. Avoid unnecessary hepatotoxic drugs and seek veterinary investigation."
+  },
+  {
+    "id": "med-diabetes",
+    "boost": 6,
+    "title": "Diabetes mellitus in animals",
+    "tags": ["diabetes", "glucose", "insulin", "thirst", "urination", "weight loss", "cat", "dog"],
+    "text": "Diabetes causes increased thirst and urination, weight loss and sometimes cataracts in dogs. Diagnosis uses persistent hyperglycaemia with clinical signs and urine glucose/ketones. Insulin type and dose must be set by a vet with monitoring — never change a dose from one high reading alone."
+  },
+  {
+    "id": "med-thyroid",
+    "boost": 5,
+    "title": "Thyroid disease",
+    "tags": ["thyroid", "hyperthyroidism", "hypothyroidism", "cat", "dog", "weight", "coat", "heart rate"],
+    "text": "Hyperthyroid cats may lose weight despite a good appetite, have a rapid heart rate and hyperactivity; hypothyroid dogs may be lethargic, overweight and have coat changes. Confirm with species-appropriate blood tests and treat under veterinary monitoring; do not give human thyroid tablets."
+  },
+  {
+    "id": "med-adrenal-disease",
+    "boost": 5,
+    "title": "Cushing's and Addison's disease",
+    "tags": ["cushing", "addison", "adrenal", "cortisol", "pale gums", "vomiting", "weakness", "dog"],
+    "text": "Cushing's disease causes increased thirst/urination, a pot-bellied appearance and skin changes; Addison's disease can cause vomiting, weakness, pale gums and life-threatening collapse. Both need specific blood tests and life-long veterinary management. An Addisonian crisis is an emergency."
+  },
+  {
+    "id": "med-vestibular-disease",
+    "boost": 5,
+    "title": "Vestibular signs and head tilt",
+    "tags": ["head tilt", "vestibular", "circling", "nystagmus", "ear", "balance", "neurological"],
+    "text": "A head tilt, circling, rapid eye movement (nystagmus) and unsteady gait can come from ear disease, brain lesions or old-dog vestibular disease. Close examination distinguishes them; sudden severe signs, vomiting or inability to stand need urgent care. Do not give human motion-sickness tablets."
+  },
+  {
+    "id": "med-ivdd-spine",
+    "boost": 6,
+    "title": "Intervertebral disc disease and spinal pain",
+    "tags": ["ivdd", "spinal", "back pain", "paralysis", "dachshund", "walking", "emergency"],
+    "text": "Sudden back pain, reluctance to jump, wobbliness or loss of leg movement suggests spinal cord compression. Strict rest and urgent veterinary assessment matter — delaying can cost the ability to walk. Do not give human painkillers or manipulate the spine."
+  },
+  {
+    "id": "med-arthritis-lameness",
+    "boost": 5,
+    "title": "Arthritis and chronic lameness",
+    "tags": ["arthritis", "lameness", "joint", "stiffness", "exercise", "weight", "geriatric"],
+    "text": "Chronic lameness and stiffness may reflect osteoarthritis, cruciate injury, hip dysplasia or hoof disease. Weight control, appropriate exercise, joint diets and veterinary pain plans help; human NSAIDs are unsafe. A lameness exam and imaging identify the cause before long-term treatment."
+  },
+  {
+    "id": "med-allergy-dermatitis",
+    "boost": 6,
+    "title": "Allergic skin disease",
+    "tags": ["allergy", "itch", "skin", "rash", "flea", "food", "atopy", "secondary infection"],
+    "text": "Itching, redness and recurrent ear or skin infections often reflect flea allergy, food reaction or atopic dermatitis. Secondary bacterial or yeast infection must be treated too. Do not keep changing diets or giving steroids without a vet; flea control and diagnostic trials are more reliable."
+  },
+  {
+    "id": "med-otitis-externa",
+    "boost": 5,
+    "title": "Ear infections",
+    "tags": ["ear", "otitis", "head shaking", "scratching", "discharge", "smell", "eardrum"],
+    "text": "Head shaking, scratching and foul discharge suggest otitis externa. Veterinary cytology identifies bacteria or yeast and checks the eardrum before any drop is used — some drops are dangerous if the tympanum is ruptured. Clean only as instructed and complete the course."
+  },
+  {
+    "id": "med-eye-disease",
+    "boost": 5,
+    "title": "Non-emergency eye disease",
+    "tags": ["eye", "conjunctivitis", "cataract", "cloudy eye", "tearing", "vision", "herpes"],
+    "text": "Redness, discharge, cloudiness or gradual vision loss needs an eye examination. Herpesvirus conjunctivitis in cats, cataracts and lens luxation are different diseases with different treatments. Never use leftover steroid eye drops without diagnosis — corneal ulcers can worsen quickly."
+  },
+  {
+    "id": "med-dental-disease",
+    "boost": 5,
+    "title": "Dental and oral disease",
+    "tags": ["teeth", "dental", "gums", "bad breath", "periodontal", "toothache", "chewing"],
+    "text": "Bad breath, drooling, pawing at the mouth, reduced chewing and loose teeth suggest periodontal disease or tooth root pain. Professional dental assessment and cleaning under anaesthesia is different from cosmetic scaling. Do not pull teeth or use human mouthwashes at home."
+  },
+  {
+    "id": "med-oncology-basics",
+    "boost": 4,
+    "title": "Lumps, masses and cancer basics",
+    "tags": ["lump", "mass", "tumour", "cancer", "biopsy", "cytology", "weight loss"],
+    "text": "Any new or growing lump, non-healing wound, unexplained weight loss or persistent lameness needs veterinary assessment. Fine-needle cytology or biopsy distinguishes cysts, inflammation and tumours. Early diagnosis gives more treatment options; do not squeeze or apply caustic home remedies."
+  },
+  {
+    "id": "med-geriatric-care",
+    "boost": 5,
+    "title": "Geriatric animal care",
+    "tags": ["geriatric", "old", "senior", "screening", "kidney", "thyroid", "arthritis", "quality of life"],
+    "text": "Older animals benefit from regular veterinary screening, dental checks, weight and muscle monitoring, and bloodwork before anaesthesia. Treat pain and cognitive changes rather than dismissing them as normal ageing. Discuss quality of life and humane end-of-life decisions with a vet."
+  }
+]

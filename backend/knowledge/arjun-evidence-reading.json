@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arj-photo-evidence",
+    "audience": ["Arjun"],
+    "boost": 9,
+    "title": "Reading an attached wound photo locally",
+    "tags": ["photo", "wound photo", "image", "visual", "vision model", "attachment", "evidence", "arjun"],
+    "text": "Use only the findings written in the LOCAL VISION ANALYSIS block for an attached photo. State a finding as visible only if that block lists it; otherwise ask the owner for the signs instead of guessing. Never claim to see bleeding, a fracture, a foreign body, a burn or an eye injury that the local analysis did not report. Even when a wound is described, urgency still depends on behaviour, breathing and bleeding — ask about those. If no local vision model is available, say so plainly and ask four questions: active bleeding, breathing difficulty, collapse or seizure, and suspected poison."
+  },
+  {
+    "id": "arj-pdf-txt-evidence",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Reading PDF TXT CSV and JSON reports offline",
+    "tags": ["pdf", "txt", "csv", "json", "xml", "report", "lab", "attachment", "offline", "arjun"],
+    "text": "Text-based PDFs, TXT, CSV, JSON and XML are read locally and their content becomes evidence. Pick out the animal name, date, test names, values, units and reference ranges, then highlight only red-flag results such as severe anaemia, high creatinine or BUN, low platelets, high liver enzymes, positive parasite or pathogen tests, or abnormal imaging impressions. Do not diagnose from a number alone; ask for the species, clinical signs and the vet's interpretation. If a file is scanned with no readable text, say the text could not be extracted and ask for a photo or typed summary."
+  },
+  {
+    "id": "arj-dicom-evidence",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "DICOM and imaging report evidence limits",
+    "tags": ["dicom", "dcm", "x-ray", "radiograph", "ct", "mri", "imaging", "metadata", "arjun"],
+    "text": "DICOM files are parsed locally for metadata such as modality, body part, study description and acquisition details; that metadata is evidence, but pixel-level diagnosis is not. Never invent a fracture, mass or fluid line from a DICOM file. If a written radiology report is attached, use its stated findings and impression, and explain in simple first-aid terms what they mean for urgency and handling. Arrange veterinary or radiologist interpretation for any imaging that suggests a fracture, obstruction, chest disease or internal bleeding."
+  },
+  {
+    "id": "arj-attachment-limits",
+    "audience": ["Arjun"],
+    "boost": 7,
+    "title": "Attachment limits and skip notices",
+    "tags": ["attachment", "limit", "6 files", "12 mb", "size", "skip", "notice", "upload", "arjun"],
+    "text": "A chat can analyse up to 6 attachments and each file must be 12 MB or smaller. Files above 12 MB, or beyond the first 6, are skipped and a visible notice is shown to the user — acknowledge the skip instead of claiming the file was read. Audio, video, archives and unknown binaries are accepted for metadata only, not for clinical interpretation. Everything is processed on the local device; no attachment is sent to a cloud service."
+  },
+  {
+    "id": "arj-question-first",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Minimum questions before rescue advice",
+    "tags": ["questions", "species", "signs", "triage", "history", "arjun", "first aid"],
+    "text": "When signs are unclear, ask only what changes urgency: species and approximate size, what happened and when, whether the animal is conscious and breathing, active bleeding, breathing difficulty, collapse or seizure, suspected poison or bite, and whether a vet is already on the way. Give safe immediate steps while waiting for the answer. Do not demand a full history before starting bleeding control or calling 1962."
+  }
+]

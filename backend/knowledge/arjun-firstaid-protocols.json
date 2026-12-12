@@ -1,0 +1,106 @@
+[
+  {
+    "id": "arj-bleeding",
+    "audience": ["Arjun"],
+    "boost": 9,
+    "title": "First aid for external bleeding",
+    "tags": ["bleeding", "wound", "pressure", "bandage", "gauze", "first aid", "arjun"],
+    "text": "Apply steady direct pressure with sterile gauze or a clean cloth for 5 to 10 minutes; add more cloth on top instead of removing the first layer. A pressure bandage can maintain pressure once bleeding slows. A very tight tourniquet is risky and should only be used briefly by a trained person for life-threatening haemorrhage. Flush loose dirt with sterile saline or clean boiled-cooled water; do not pour raw alcohol or Dettol into a deep wound. Deep punctures, bites, embedded objects and bleeding that soaks through a bandage need a vet and 1962."
+  },
+  {
+    "id": "arj-bite-scratch",
+    "audience": ["Arjun"],
+    "boost": 9,
+    "title": "Bite and scratch first response",
+    "tags": ["bite", "scratch", "rabies", "soap", "15 minutes", "iodine", "first aid", "arjun"],
+    "text": "Wash any animal bite or scratch with soap and running water for at least 15 minutes and apply povidone-iodine. Do not suture tightly or seal the wound. A person bitten needs immediate medical care for rabies assessment and tetanus status; a doctor decides treatment. Do not try to catch an aggressive or wild animal yourself — call 1962 and the veterinary authority for containment and observation."
+  },
+  {
+    "id": "arj-fracture",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "First aid for a suspected fracture",
+    "tags": ["fracture", "broken leg", "lameness", "splint", "immobilise", "first aid", "arjun"],
+    "text": "Do not try to set the bone or manipulate the limb. Keep the animal still, support the body, and move it on a rigid padded board when possible. A splint may be applied only if trained, padded well, and does not increase pain; check that toes stay warm and not swollen. Open fractures with bone through skin need urgent veterinary surgery and assessment for antibiotics and tetanus. Call 1962."
+  },
+  {
+    "id": "arj-poison",
+    "audience": ["Arjun"],
+    "boost": 9,
+    "title": "First response to suspected poisoning",
+    "tags": ["poison", "toxin", "vomit", "charcoal", "packet", "first aid", "arjun", "snakebite"],
+    "text": "Remove the source, keep the animal calm and warm, and call 1962 or a vet immediately. Do not induce vomiting — corrosives, petroleum products and seizures make it dangerous. Activated charcoal is only useful for certain oral toxins and only under veterinary direction. Bring the packet, plant sample or substance container. For a snakebite, keep the animal quiet, keep the bitten limb still, and do not cut, suck, ice or tightly tourniquet the wound."
+  },
+  {
+    "id": "arj-heatstroke",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Heatstroke field first aid",
+    "tags": ["heatstroke", "heat", "panting", "cooling", "first aid", "arjun", "brachycephalic"],
+    "text": "Move the animal into shade, use cool not ice-cold water and airflow, and offer water only if it is conscious and swallowing. Stop cooling at a vet or when breathing settles to avoid overcooling. Do not wrap in wet towels for long, do not use alcohol rubs, and do not delay transport. Flat-faced dogs and older or overweight animals are at higher risk. Call 1962 if the animal is weak, collapsing or has a very high temperature."
+  },
+  {
+    "id": "arj-bloat-gdv",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Bloat and twisted stomach field first aid",
+    "tags": ["bloat", "gdv", "dog", "retching", "distended abdomen", "first aid", "arjun"],
+    "text": "A hard distended abdomen, unproductive retching, drooling, restlessness and collapse in a deep-chested dog is a surgical emergency. Do not feed or give water, keep the dog calm and transport immediately. Do not try to pass a tube or press the abdomen. In cattle, goats and sheep a tight left flank with breathing difficulty is also urgent — call 1962; passing a stomach tube or trocar is veterinary-only."
+  },
+  {
+    "id": "arj-seizure",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Seizure first aid",
+    "tags": ["seizure", "fit", "convulsion", "timing", "first aid", "arjun"],
+    "text": "Move furniture away, do not put anything in the mouth, do not restrain, and time the episode. Note what happened just before, any toxin accessed, and whether it is a first seizure or a cluster. A seizure over five minutes, repeated seizures, or seizures with poisoning or heatstroke need urgent veterinary care and 1962. Do not give human sedatives."
+  },
+  {
+    "id": "arj-drowning",
+    "audience": ["Arjun"],
+    "boost": 7,
+    "title": "Drowning and breathing difficulty first aid",
+    "tags": ["drowning", "water", "breathing", "choking", "oxygen", "first aid", "arjun"],
+    "text": "Remove the animal from the water, keep it warm, and hold it with the head lower than the body so water can drain — do not hang it by the tail or shake it. Clear visible debris from the mouth only if easy and safe; do not blind-finger deep in the throat. Give rescue breaths only under telephone guidance from a vet or 1962. Blue gums, open-mouth breathing in cats, or collapse are emergencies."
+  },
+  {
+    "id": "arj-eye-trauma",
+    "audience": ["Arjun"],
+    "boost": 7,
+    "title": "Eye injury field first aid",
+    "tags": ["eye", "corneal ulcer", "squint", "foreign body", "e-collar", "first aid", "arjun"],
+    "text": "Squinting, tearing, redness, cloudiness or pawing at the eye needs prompt veterinary assessment. Do not use human eye drops or steroid drops. Prevent rubbing with an e-collar and flush gently with sterile saline only when loose surface debris is clearly visible. Do not press on a bulging eye or remove an embedded object. Sudden blindness with a red or painful eye is an emergency."
+  },
+  {
+    "id": "arj-urinary-block",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Urinary blockage field first aid",
+    "tags": ["urinary blockage", "male cat", "straining", "first aid", "arjun", "kidney"],
+    "text": "A male cat or dog straining with little or no urine, vomiting, lethargy or a distended abdomen may be blocked. This is life-threatening — do not wait, do not squeeze the bladder, and do not give human diuretics or antibiotics. Keep the animal quiet and get to a vet or call 1962 immediately; the vet must relieve the blockage and correct potassium and kidney effects."
+  },
+  {
+    "id": "arj-hypothermia",
+    "audience": ["Arjun"],
+    "boost": 7,
+    "title": "Hypothermia and newborn warming",
+    "tags": ["hypothermia", "cold", "newborn", "calf", "puppy", "kitten", "warming", "first aid", "arjun"],
+    "text": "Warm a cold or newborn animal gradually with a heat source wrapped in a towel — no direct high heat, hot water or hair dryer. Provide a dry clean bed, check suckling and keep the area free of drafts. A weak, cold newborn or a collapsed animal needs urgent veterinary help; rapid or uneven reheating can cause shock."
+  },
+  {
+    "id": "arj-burn",
+    "audience": ["Arjun"],
+    "boost": 6,
+    "title": "Burn and chemical injury first aid",
+    "tags": ["burn", "scald", "chemical", "flush", "first aid", "arjun"],
+    "text": "Cool a thermal burn with cool running water for several minutes and cover loosely with a clean non-stick cloth. Do not use ice, butter, oil or strong antiseptic on the burn. For a chemical splash, flush with large amounts of clean water and keep the animal warm; bring the container or safety sheet. Burns, smoke inhalation and mouth burns need urgent veterinary care."
+  },
+  {
+    "id": "arj-dystocia",
+    "audience": ["Arjun"],
+    "boost": 8,
+    "title": "Difficult birth field first aid",
+    "tags": ["dystocia", "difficult birth", "calving", "kidding", "first aid", "arjun"],
+    "text": "Strong contractions without a calf, kid or pup after a reasonable time, membranes visible too long, foul discharge, maternal exhaustion or a stuck fetus make dystocia an emergency. Do not pull hard, do not contaminate the birth canal, and do not give hormones at home. Keep the mother calm and clean and call a vet or 1962 immediately; assisted delivery or caesarean is a veterinary decision."
+  }
+]

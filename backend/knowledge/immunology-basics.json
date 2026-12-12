@@ -1,0 +1,56 @@
+[
+  {
+    "id": "im-innate-adaptive",
+    "title": "Innate and adaptive immunity",
+    "tags": ["immunology", "immune", "innate", "adaptive", "antibody", "t cell", "b cell"],
+    "text": "Innate immunity (skin, mucus, phagocytes, complement) responds immediately but lacks memory. Adaptive immunity uses B cells (antibodies: IgM early, IgG later, IgA on mucosal surfaces) and T cells (helper and cytotoxic), is slower on first exposure, and creates memory that makes boosters work faster and stronger."
+  },
+  {
+    "id": "im-primary-secondary",
+    "title": "Primary response vs booster response",
+    "tags": ["immunology", "primary", "secondary", "booster", "memory", "antibody", "vaccine"],
+    "text": "A first vaccine dose mainly produces IgM and low-affinity antibody; later doses cause class switching to IgG, affinity maturation and memory cells. This is why primary series need repeated doses and boosters restore protection as antibody wanes. A single dose rarely gives full long-term immunity."
+  },
+  {
+    "id": "im-active-passive",
+    "title": "Active vs passive immunity",
+    "tags": ["immunology", "active", "passive", "colostrum", "maternal antibody", "antiserum", "rig", "antibody"],
+    "text": "Active immunity follows infection or vaccination and takes days to develop but lasts longer. Passive immunity comes from colostrum, placental transfer or injected antibody/antiserum and acts immediately but fades in weeks. Passive antibody can interfere with live vaccines; rabies immunoglobulin is given with vaccine because neither alone is enough after exposure."
+  },
+  {
+    "id": "im-antigen-adjuvant",
+    "title": "Antigens and adjuvants",
+    "tags": ["immunology", "antigen", "adjuvant", "vaccine", "immune response", "inactivated"],
+    "text": "An antigen is the part of a pathogen the immune system recognises. Adjuvants in killed/subunit vaccines stimulate innate immunity so the antigen produces a stronger, longer response; they cause much of the local swelling after injection. Live vaccines usually need no adjuvant because they replicate briefly."
+  },
+  {
+    "id": "im-serosity",
+    "title": "Serology: IgM, IgG and paired titres",
+    "tags": ["immunology", "serology", "igm", "igg", "titre", "diagnosis", "vaccine"],
+    "text": "IgM suggests recent or current infection, IgG indicates past infection or vaccination, and a fourfold rise in paired titres taken 2–4 weeks apart supports active infection. Vaccine-induced antibody does not always distinguish from natural infection. Serology must be read with species-specific reference ranges and clinical signs."
+  },
+  {
+    "id": "im-cell-humoral",
+    "title": "Humoral vs cell-mediated immunity",
+    "tags": ["immunology", "humoral", "cell mediated", "virus", "intracellular", "antibody", "t cell"],
+    "text": "Antibodies protect mainly against extracellular organisms and toxins. Cell-mediated immunity (T cells) controls intracellular viruses, some bacteria and tumours. Live vaccines tend to induce both; killed/subunit vaccines mainly induce antibody. This matters for diseases such as rabies, parvovirus and tuberculosis."
+  },
+  {
+    "id": "im-herd-threshold",
+    "title": "Herd immunity threshold",
+    "tags": ["immunology", "herd immunity", "coverage", "transmission", "r0", "outbreak", "vaccine"],
+    "text": "The proportion immune needed to stop transmission rises with how contagious the agent is (its R0). Measles and rabies in dogs need very high dog-vaccination coverage; poultry diseases spread fast in dense flocks. Because immunity and coverage are uneven, programs aim well above the theoretical threshold."
+  },
+  {
+    "id": "im-why-fail",
+    "title": "Immunological reasons vaccines fail",
+    "tags": ["immunology", "vaccine failure", "maternal antibody", "immunosuppression", "age", "stress", "cold chain", "route"],
+    "text": "Failure can come from maternal antibody neutralising a live vaccine, an immature or aged immune system, immunosuppressive drugs or disease, malnutrition/parasite burden, stress, wrong route, broken cold chain or a dose given before the minimum age. Investigate the whole chain rather than assuming the product is useless."
+  },
+  {
+    "id": "im-passive-transfer",
+    "title": "Colostrum and passive transfer failure",
+    "tags": ["immunology", "colostrum", "newborn", "passive transfer", "failure", "septicaemia", "calf", "kid", "puppy", "kitten"],
+    "text": "Many newborn mammals get little antibody before birth and depend on colostrum in the first hours for gut absorption. Failure of passive transfer leads to septicaemia and poor vaccine responses. Ensure a clean dry birth area, early suckling and a veterinary check of weak newborns."
+  }
+]

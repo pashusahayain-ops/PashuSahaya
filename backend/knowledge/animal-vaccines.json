@@ -1,0 +1,163 @@
+[
+  {
+    "id": "av-platforms",
+    "title": "Vaccine platforms (animal)",
+    "tags": ["vaccine", "type", "live", "inactivated", "toxoid", "recombinant", "subunit", "vectored", "mrna"],
+    "text": "Animal vaccines use several platforms: live attenuated (strong, long-lasting immunity, sometimes unsafe in pregnant or immunocompromised animals), inactivated/killed (safer, usually needs adjuvant and boosters), toxoid (against bacterial toxins such as tetanus), subunit/recombinant protein, viral-vectored, and newer nucleic-acid vaccines. Platform choice depends on species, age, safety and label — never swap one product's schedule for another."
+  },
+  {
+    "id": "av-routes",
+    "title": "Vaccine routes and sites",
+    "tags": ["vaccine", "route", "im", "sc", "intranasal", "oral", "drinking water", "eye drop", "wing web", "needle"],
+    "text": "Give each vaccine only by the route on its label: subcutaneous, intramuscular, intranasal, eye-drop, drinking-water, spray or wing-web stab for poultry. Wrong route can fail to immunise or cause injury. Use sterile needles, change needles between animals where advised, and record site and batch number."
+  },
+  {
+    "id": "av-cold-chain",
+    "title": "Cold chain and reconstitution",
+    "tags": ["vaccine", "cold chain", "storage", "diluent", "reconstitute", "freeze", "booster", "record"],
+    "text": "Most vaccines need 2–8°C and must not be frozen; some lyophilised poultry vaccines use a specific diluent. Once reconstituted, live vaccines often lose potency within hours. Check expiry, store in the original carton, avoid sunlight, and keep a written log of batch, date, route and animals treated."
+  },
+  {
+    "id": "av-contraindications",
+    "title": "When not to vaccinate",
+    "tags": ["vaccine", "sick", "fever", "pregnant", "young", "immunosuppressed", "parasites", "stress"],
+    "text": "Do not vaccinate sick, febrile, severely parasitised, stressed or debilitated animals. Live vaccines are usually avoided in pregnancy and immunodeficiency unless the label says otherwise. Very young animals may have maternal antibody that blocks response — follow the recommended series and revaccination interval."
+  },
+  {
+    "id": "av-reactions",
+    "title": "Vaccine reactions and anaphylaxis",
+    "tags": ["vaccine", "reaction", "allergy", "anaphylaxis", "swelling", "fever", "emergency"],
+    "text": "Mild fever, soreness and a small local swelling for a day or two are common. Facial swelling, vomiting, difficulty breathing, collapse or hives soon after injection suggest anaphylaxis — this is an emergency: keep the animal calm, maintain airway and call a vet immediately. Observe for 15–30 minutes after vaccination and record the reaction."
+  },
+  {
+    "id": "av-maternal-antibody",
+    "title": "Maternal antibody and primary series",
+    "tags": ["vaccine", "maternal antibody", "puppy", "kitten", "calf", "colostrum", "series", "booster"],
+    "text": "Colostrum gives newborn mammals passive antibody that protects early but can interfere with vaccines. Because the level wanes at different times, puppy and kitten core vaccines are repeated every 2–4 weeks until at least 16 weeks; calf and kid programmes are timed to local disease risk and label. A single early dose is rarely enough."
+  },
+  {
+    "id": "av-boosters",
+    "title": "Booster intervals",
+    "tags": ["vaccine", "booster", "annual", "three year", "revaccination", "titre"],
+    "text": "Booster intervals depend on vaccine type, species, age, local law and risk: many core vaccines are boosted at 1–3 years, while leptospirosis, kennel cough and influenza often need more frequent revaccination. Serology/titre testing can guide some core boosters but does not replace legal rabies requirements."
+  },
+  {
+    "id": "av-canine-core",
+    "boost": 8,
+    "title": "Dog core vaccines",
+    "tags": ["dog", "puppy", "canine", "vaccine", "dhpp", "dhrp", "rabies", "leptospirosis", "parvo", "distemper"],
+    "text": "Canine core vaccines cover rabies, distemper, hepatitis/adenovirus, parvovirus and usually parainfluenza (DHPP/DHRP), with leptospirosis added where risk exists. Puppies start around 6–8 weeks and repeat every 2–4 weeks until at least 16 weeks; rabies is given at the legally permitted age. Adult boosters follow label and local law."
+  },
+  {
+    "id": "av-canine-risk",
+    "title": "Dog risk-based vaccines",
+    "tags": ["dog", "canine", "vaccine", "kennel cough", "bordetella", "borrelia", "canine influenza", "tick"],
+    "text": "Non-core dog vaccines are chosen by lifestyle: Bordetella bronchiseptica and canine parainfluenza for kennel/boarding exposure, Borrelia burgdorferi for tick-heavy regions, and canine influenza where it circulates. They do not replace core vaccines and need veterinary risk assessment."
+  },
+  {
+    "id": "av-feline-core",
+    "boost": 7,
+    "title": "Cat core vaccines",
+    "tags": ["cat", "kitten", "feline", "vaccine", "fvrccp", "panleukopenia", "calicivirus", "rhinotracheitis", "rabies", "felv"],
+    "text": "Feline core vaccines are FVRCP (feline viral rhinotracheitis/herpesvirus, calicivirus, panleukopenia) plus rabies where required. Kittens start around 8 weeks and repeat every 3–4 weeks until 16–20 weeks. FeLV vaccine is recommended for at-risk cats; injection-site sarcomas are rare, so use the recommended site and record it."
+  },
+  {
+    "id": "av-bovine-core",
+    "title": "Cattle and buffalo vaccines",
+    "tags": ["cattle", "buffalo", "bovine", "cow", "calf", "vaccine", "fmd", "hs", "bq", "brucellosis", "anthrax", "rabies"],
+    "text": "Common cattle/buffalo programmes include FMD, hemorrhagic septicemia (HS), black quarter (BQ), and where authorised brucellosis, anthrax and rabies. Timing depends on maternal antibody, disease risk, pregnancy and product label. Keep cold chain and avoid vaccinating sick animals."
+  },
+  {
+    "id": "av-small-ruminant",
+    "title": "Sheep and goat vaccines",
+    "tags": ["sheep", "goat", "ovine", "caprine", "vaccine", "ppr", "fmd", "pox", "clostridial", "enterotoxaemia", "anthrax", "orf"],
+    "text": "Small-ruminant programmes commonly include PPR, FMD, sheep/goat pox where authorised, clostridial/enterotoxaemia vaccines, anthrax in endemic areas and rabies where risk exists. Orf is usually managed by hygiene and lesion care rather than routine vaccination. Follow local disease rules."
+  },
+  {
+    "id": "av-porcine",
+    "title": "Pig vaccines",
+    "tags": ["pig", "swine", "piglet", "vaccine", "csf", "asf", "fmd", "aujeszky", "erysipelas", "swine flu", "leptospirosis"],
+    "text": "Pig vaccines may cover classical swine fever, FMD, Aujeszky's disease, erysipelas, swine influenza and leptospirosis under official programmes. African swine fever has no licensed vaccine: control depends on biosecurity, movement stop and reporting. Never use a swine vaccine in birds or other species."
+  },
+  {
+    "id": "av-poultry-core",
+    "boost": 6,
+    "title": "Poultry vaccine groups",
+    "tags": ["bird", "poultry", "chicken", "duck", "turkey", "broiler", "layer", "vaccine", "newcastle", "infectious bronchitis", "gumboro", "ibd", "marek", "fowl pox", "avian influenza", "reovirus", "mycoplasma", "salmonella"],
+    "text": "Poultry vaccine groups include Newcastle disease (live lentogenic or inactivated), infectious bronchitis, infectious bursal disease/Gumboro, Marek's disease, fowl pox, avian influenza where authorised, reovirus/tenosynovitis, and Mycoplasma or Salmonella products in some programmes. The number and timing depend on broiler/layer/breeder status, day-old vaccination, local challenge and label — there is no universal count."
+  },
+  {
+    "id": "av-bird-vexin",
+    "boost": 6,
+    "title": "Bird vaccine brand names: 'Vexin' cannot be verified",
+    "tags": ["bird", "brid", "vexin", "brid vexin", "bird vexin", "poultry", "vaccine", "vaccing", "brand", "brucella", "swine"],
+    "text": "'Vexin' or 'brid vexin' is not a poultry product that can be verified from local references. It is usually a misspelling of a bird-vaccine question. Give the actual poultry vaccine groups (Newcastle, infectious bronchitis, Gumboro, Marek's, fowl pox, avian influenza where authorised) and ask for the label or photo. Never claim it is a Brucella vaccine for birds — a swine Brucella vaccine must not be used in poultry."
+  },
+  {
+    "id": "av-lixen-not-vaccine",
+    "boost": 6,
+    "title": "Virbac Lixen is an antibiotic, not a vaccine",
+    "tags": ["lixen", "virbac lixen", "cephalexin", "cefalexin", "antibiotic", "powder", "tablet", "bolus", "vaccine"],
+    "text": "Virbac Lixen is a veterinary cephalexin (cefalexin) antibiotic product supplied as oral powder, tablets and bolus — it is not a vaccine. It is used for susceptible bacterial infections under veterinary direction; viral diseases such as avian influenza or parvovirus are not treated by it. Confirm strength and mg/kg from the label."
+  },
+  {
+    "id": "av-equine",
+    "title": "Horse vaccines",
+    "tags": ["horse", "equine", "pony", "vaccine", "tetanus", "influenza", "eee", "wee", "west nile", "rabies", "strangles"],
+    "text": "Core equine vaccines usually include tetanus, rabies, equine influenza and, by region, eastern/western equine encephalomyelitis and West Nile virus. Strangles vaccine is risk-based. Foals need a primary series then boosters; pregnant mares are often vaccinated before foaling to raise colostral antibody."
+  },
+  {
+    "id": "av-rabbit",
+    "title": "Rabbit vaccination",
+    "tags": ["rabbit", "bunny", "vaccine", "rhdv", "myxomatosis", "gi stasis"],
+    "text": "Rabbits do not share the dog/cat vaccine schedule. Where disease is endemic, vaccines against rabbit haemorrhagic disease virus (RHDV) and myxomatosis may be used under an exotic-animal vet. Routine antibiotics or human cold medicines are dangerous; GI stasis is an emergency unrelated to vaccination."
+  },
+  {
+    "id": "av-avian-pet",
+    "title": "Pet bird and aviary vaccination",
+    "tags": ["parrot", "psittacine", "budgie", "aviary", "pet bird", "vaccine", "pacheco", "avian pox"],
+    "text": "Pet-bird vaccination is highly individual. Some countries use avian pox or Pacheco's disease vaccines in collections; most companion birds rely on quarantine, hygiene, vector control and an avian-vet health check rather than a routine schedule. Never use poultry vaccines in pet birds without specialist advice."
+  },
+  {
+    "id": "av-aquaculture",
+    "title": "Fish and aquaculture vaccines",
+    "tags": ["fish", "aquaculture", "shrimp", "vaccine", "immersion", "injectable", "autogenous"],
+    "text": "Aquaculture vaccines are species- and pathogen-specific, given by immersion, injection or feed, and sometimes autogenous (made from a farm's own isolate). They need cold chain, correct fish size and water temperature, and an aquaculture vet or health officer; human or terrestrial animal vaccines never apply to fish."
+  },
+  {
+    "id": "av-wildlife",
+    "title": "Wildlife and shelter vaccination",
+    "tags": ["wildlife", "shelter", "stray", "rescue", "vaccine", "rabies", "distemper", "panleukopenia"],
+    "text": "Shelter and rescue animals need rapid intake vaccination against rabies, distemper/parvo or panleukopenia according to species and local law, with isolation and boosters. Wildlife vaccination (for example oral rabies baiting) is run by authorities — never bait or handle wildlife yourself; call 1962 or the forest/veterinary department."
+  },
+  {
+    "id": "av-brucella-vaccines",
+    "title": "Brucellosis vaccines are species-specific",
+    "tags": ["brucellosis", "brucella", "vaccine", "rb51", "s19", "rev1", "swine", "cattle", "sheep", "goat", "human"],
+    "text": "Brucella vaccines are strictly species- and programme-specific: S19 or RB51 in cattle and Rev.1 in sheep/goats in authorised areas. There is no licensed human Brucella vaccine. A swine Brucella product must never be given to birds, and people should not handle vaccine or aborted material bare-handed."
+  },
+  {
+    "id": "av-combination",
+    "title": "Combined vaccines and antigen interference",
+    "tags": ["vaccine", "combination", "mixed", "dhpp", "fvrccp", "antigen", "interference"],
+    "text": "Combination vaccines reduce injections but can have antigen interference or higher reaction rates in small animals. Use only licensed combinations for that species and follow the minimum age and interval; do not mix separate products in one syringe unless the labels allow it."
+  },
+  {
+    "id": "av-record",
+    "title": "Vaccination records and herd immunity",
+    "tags": ["vaccine", "record", "card", "batch", "herd immunity", "coverage", "titre"],
+    "text": "Keep a vaccine card or herd register with date, product, batch, route, site, animal ID and next due date. High coverage protects unvaccinated individuals through herd immunity; in poultry and livestock, uneven coverage lets outbreaks persist. Titres can confirm response in some diseases but not all."
+  },
+  {
+    "id": "av-failure",
+    "title": "Why vaccination fails",
+    "tags": ["vaccine", "failure", "cold chain", "maternal antibody", "wrong route", "underdose", "immunosuppression", "parasites"],
+    "text": "Common reasons for vaccine failure: broken cold chain, expired or reconstituted product, wrong route or site, underdose, maternal antibody interference, vaccinating a sick or parasitised animal, immunosuppressive disease or drugs, and too-early boosters. Investigate these before blaming the product."
+  },
+  {
+    "id": "av-emergency-care",
+    "title": "Post-vaccination emergency triage",
+    "tags": ["vaccine", "anaphylaxis", "collapse", "breathing", "emergency", "1962"],
+    "text": "If an animal collapses or cannot breathe after vaccination, keep it calm and quiet, do not force fluids or food, and call a vet or 1962 immediately. Note the vaccine name, batch and time given so the vet can manage anaphylaxis and report the reaction."
+  }
+]

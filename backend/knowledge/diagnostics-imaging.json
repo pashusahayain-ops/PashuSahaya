@@ -1,0 +1,107 @@
+[
+  {
+    "id": "diag-reference-ranges",
+    "boost": 7,
+    "title": "Reading reference ranges and units",
+    "tags": ["lab", "reference range", "units", "interpretation", "diagnostic", "blood test"],
+    "text": "Always read results against the species-specific reference interval and the laboratory's units. A value can be normal for a horse but abnormal for a cat, and dehydration can raise many concentrations. One abnormal result is not a diagnosis; trends and clinical signs matter more than a single number."
+  },
+  {
+    "id": "diag-cbc",
+    "boost": 7,
+    "title": "Complete blood count interpretation",
+    "tags": ["cbc", "haemoglobin", "pcv", "wbc", "neutrophil", "lymphocyte", "platelet", "anaemia", "infection"],
+    "text": "CBC evaluates red cells (PCV/haemoglobin and indices), white cells (total and differential) and platelets. Low red cells suggest anaemia, blood loss or haemolysis; high white cells can indicate inflammation, stress or leukaemia; low platelets can cause bleeding. Reticulocytes show whether the marrow is responding. Interpretation needs species and clinical context."
+  },
+  {
+    "id": "diag-biochemistry",
+    "boost": 7,
+    "title": "Biochemistry panel interpretation",
+    "tags": ["biochemistry", "alt", "ast", "bun", "creatinine", "albumin", "glucose", "electrolytes", "liver", "kidney"],
+    "text": "Biochemistry assesses organ function and electrolytes: ALT/AST and bilirubin for liver or muscle, BUN/creatinine and SDMA for kidney and hydration, glucose for diabetes or stress, albumin for nutrition/loss, and sodium/potassium/calcium for metabolic problems. Patterns and repeat testing matter more than isolated values."
+  },
+  {
+    "id": "diag-urinalysis",
+    "boost": 6,
+    "title": "Urinalysis basics",
+    "tags": ["urine", "urinalysis", "specific gravity", "protein", "glucose", "blood", "ph", "uti", "kidney"],
+    "text": "Urinalysis covers colour, specific gravity, pH, protein, glucose, ketones, blood and sediment. Concentration reflects hydration and kidney function; glucose with high blood glucose suggests diabetes; blood or protein may indicate urinary tract disease, stones or kidney loss. A midstream or catheter sample reduces contamination."
+  },
+  {
+    "id": "diag-faecal-testing",
+    "boost": 6,
+    "title": "Faecal examination and parasite detection",
+    "tags": ["faeces", "stool", "fecal", "egg count", "worm", "coccidia", "giardia", "parasite"],
+    "text": "Faecal flotation detects roundworm/hookworm eggs and some coccidia; sedimentation is better for flukes; Ziehl-Neelsen stain is needed for Cryptosporidium; antigen tests help for Giardia. Faecal egg counts guide livestock deworming and resistance monitoring. A negative single sample does not exclude all parasites."
+  },
+  {
+    "id": "diag-skin-scraping-cytology",
+    "boost": 6,
+    "title": "Skin scraping, tape strip and cytology",
+    "tags": ["skin", "scraping", "mange", "ringworm", "cytology", "cells", "infection", "dermatology"],
+    "text": "Skin scrapings look for mites such as Sarcoptes and Demodex; a tape strip or impression smear shows surface bacteria and yeast; fungal culture or PCR checks ringworm. Cytology of ears, skin or masses helps distinguish infection, inflammation and tumour cells. Sampling before treatment gives the best result."
+  },
+  {
+    "id": "diag-culture-sensitivity",
+    "boost": 7,
+    "title": "Culture and sensitivity testing",
+    "tags": ["culture", "sensitivity", "antibiotic", "resistance", "pus", "mastitis", "urine", "wound"],
+    "text": "Culture grows the organism and sensitivity testing shows which antimicrobials are likely to work. Take the sample before antibiotics whenever possible — especially for mastitis, abscesses, urinary infection and non-healing wounds. Empiric treatment may be needed first in a sick animal, then adjusted to results."
+  },
+  {
+    "id": "diag-pcr-serology",
+    "boost": 6,
+    "title": "PCR versus serology",
+    "tags": ["pcr", "serology", "antibody", "igm", "igg", "pathogen", "diagnostic", "paired titre"],
+    "text": "PCR detects pathogen genetic material and is useful early or when the organism is hard to culture. Serology detects antibodies: IgM suggests recent infection, IgG past infection or vaccination, and a fourfold rise in paired titres supports active disease. Neither test replaces clinical signs and good sampling."
+  },
+  {
+    "id": "diag-blood-smear",
+    "boost": 5,
+    "title": "Blood smear and vector-borne parasites",
+    "tags": ["blood smear", "babesia", "ehrlichia", "anaplasma", "parasite", "microfilaria", "tick borne"],
+    "text": "A blood smear can show Babesia, Ehrlichia/Anaplasma inclusions, microfilariae and abnormal cell morphology. It is quick but insensitive — PCR or serology may be needed. Combined with fever, anaemia, tick exposure and locale, it guides species-specific treatment and tick control."
+  },
+  {
+    "id": "diag-radiography",
+    "boost": 6,
+    "title": "Radiography basics",
+    "tags": ["x ray", "radiograph", "imaging", "bone", "chest", "abdomen", "contrast"],
+    "text": "Radiographs assess bones, chest and abdomen; at least two views are often needed. Chest films evaluate lungs and heart size, abdominal films look for obstruction, masses or organ enlargement. Sedation may be needed for positioning. A vet radiologist or experienced vet should interpret them with the clinical signs."
+  },
+  {
+    "id": "diag-ultrasound",
+    "boost": 6,
+    "title": "Ultrasound basics",
+    "tags": ["ultrasound", "sonography", "abdomen", "pregnancy", "heart", "echo", "fluid"],
+    "text": "Ultrasound gives real-time images of soft tissue, pregnancy, heart motion (echocardiography) and free fluid, and can guide sample collection. It is operator-dependent and does not replace bloodwork or radiographs. Ask the vet what the scan was looking for and what it did or did not show."
+  },
+  {
+    "id": "diag-ecg-bloodpressure",
+    "boost": 5,
+    "title": "ECG and blood pressure",
+    "tags": ["ecg", "ekg", "arrhythmia", "blood pressure", "hypertension", "heart", "monitor"],
+    "text": "ECG records heart rhythm and electrical conduction, not pumping strength by itself. Blood pressure measurement matters in kidney disease, hyperthyroidism and anaesthesia. Both need correct technique and reference ranges for the species; one reading during stress may be misleading."
+  },
+  {
+    "id": "diag-ketone-metabolic",
+    "boost": 5,
+    "title": "Ketone and metabolic tests",
+    "tags": ["ketone", "ketosis", "pregnancy toxaemia", "diabetes", "blood gas", "lactate", "metabolic"],
+    "text": "Ketone tests support ketosis in dairy animals and pregnancy toxaemia in ewes/does, and ketoacidosis in diabetes. Blood gas and lactate assess acid-base status and tissue perfusion in shock or severe illness. These tests need prompt veterinary action, not just a number."
+  },
+  {
+    "id": "diag-sample-handling",
+    "boost": 5,
+    "title": "Sample collection and handling",
+    "tags": ["sample", "blood tube", "serum", "plasma", "edta", "heparin", "transport", "lab"],
+    "text": "Use the correct tube: EDTA for blood counts and some PCR, heparin for plasma/biochemistry, plain tube for serum, and sterile containers for culture. Label clearly, keep samples cool when instructed, and deliver quickly. A clotted or haemolysed sample may be rejected — repeat collection is safer than guessing."
+  },
+  {
+    "id": "diag-postmortem",
+    "boost": 5,
+    "title": "Post-mortem and notifiable disease caution",
+    "tags": ["post mortem", "necropsy", "carcass", "sudden death", "notifiable", "anthrax", "biosecurity"],
+    "text": "After sudden death in livestock, do not open the carcass if anthrax or another notifiable disease is possible. Isolate the site, keep scavengers away and call the veterinary authority. A veterinary post-mortem with proper PPE and disposal protects people and the herd."
+  }
+]

@@ -1,0 +1,52 @@
+# PashuSahay local file-reading AI — default configuration.
+# All relative paths are resolved against the directory containing this file.
+
+model:
+  # Existing GGUF models shipped with the project.
+  path: ../models/Arjun_Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf
+  # Multimodal projector GGUF.
+  mmproj_path: ../models/Anaya_mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf
+  n_ctx: 4096
+  # -1 = offload every layer only when a GPU is detected AND the wheel supports
+  # GPU offload; otherwise 0 (CPU). The tested Windows wheel uses CPU.
+  n_gpu_layers: -1
+  temperature: 0.2
+  top_p: 0.9
+  repeat_penalty: 1.1
+  max_tokens: 512
+  threads: null
+
+rag:
+  enabled: true
+  embed_model: BAAI/bge-small-en-v1.5
+  chunk_tokens: 800
+  chunk_overlap: 100
+  top_k: 4
+  use_faiss: false
+
+cache:
+  enabled: true
+  db_path: .cache/extractions.sqlite3
+  image_dir: .cache/images
+  upload_dir: .cache/uploads
+  embed_dir: .cache/embeddings
+
+processing:
+  # null = CPU count. Extraction is CPU-heavy, so one process per core is fine.
+  workers: null
+  page_parallel: true
+  # DPI used when a PDF page has no embedded text and is rendered as an image.
+  page_dpi: 200
+  max_text_chars: 60000
+  # Reject oversized uploads with HTTP 413 before they reach the extractors.
+  max_upload_bytes: 20971520
+
+safety:
+  # Remove patient name / ID / DOB before anything reaches the model.
+  anonymize: true
+  disclaimer: >-
+    This is an AI-assisted summary for animal-health awareness only. Please
+    confirm findings with a qualified veterinarian.
+
+logging:
+  level: INFO

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ab-human-drugs",
+    "boost": 7,
+    "title": "Never give human antibiotics or painkillers to animals",
+    "tags": ["antibiotic", "human", "dog", "cat", "animal", "paracetamol", "ibuprofen", "diclofenac", "poison", "veterinary"],
+    "text": "Human antibiotics and painkillers are not safe shortcuts for animals. Paracetamol is deadly to cats, and ibuprofen/diclofenac can cause kidney and gastrointestinal injury in dogs and cats. Human antibiotic strengths, intervals and combinations can overdose or underdose an animal and drive resistance. Ask a vet for the exact active ingredient, species dose and duration."
+  },
+  {
+    "id": "ab-classes",
+    "boost": 3,
+    "title": "Veterinary antibiotic classes",
+    "tags": ["antibiotic", "class", "penicillin", "cephalosporin", "tetracycline", "fluoroquinolone", "macrolide", "aminoglycoside", "metronidazole", "sulfonamide"],
+    "text": "Veterinary antibiotics include beta-lactams (penicillins, cephalosporins such as cephalexin), tetracyclines (doxycycline, oxytetracycline), fluoroquinolones (enrofloxacin), macrolides, aminoglycosides, metronidazole and sulfonamides. The right choice depends on the organism, species, site of infection, age, pregnancy and kidney/liver status — not on the brand name alone."
+  },
+  {
+    "id": "ab-no-virus",
+    "boost": 3,
+    "title": "Antibiotics do not treat viral disease",
+    "tags": ["antibiotic", "virus", "viral", "parvo", "distemper", "rabies", "influenza", "fmd", "newcastle", "avian influenza"],
+    "text": "Antibiotics kill susceptible bacteria, not viruses. Rabies, canine parvovirus, distemper, feline panleukopenia, foot-and-mouth disease, Newcastle disease and avian influenza need isolation, supportive care, vaccination and official control — not a course of cephalexin or enrofloxacin. Antibiotics are only for confirmed or strongly suspected secondary bacterial infection under veterinary direction."
+  },
+  {
+    "id": "ab-culture",
+    "boost": 2,
+    "title": "Culture and sensitivity before antibiotics",
+    "tags": ["antibiotic", "culture", "sensitivity", "resistance", "pus", "abscess", "mastitis", "urine"],
+    "text": "Where possible, take a sample for culture and sensitivity before starting antibiotics — especially for mastitis, abscesses, recurrent urinary infection and wounds that are not healing. Empirical therapy may be needed first in a sick animal, but the result should guide the final choice. Never stop a course early or save leftovers for another animal."
+  },
+  {
+    "id": "ab-withdrawal",
+    "boost": 3,
+    "title": "Meat, milk and egg withdrawal periods",
+    "tags": ["antibiotic", "withdrawal", "milk", "meat", "egg", "residue", "food animal", "cattle", "poultry"],
+    "text": "Every medicine used in a food-producing animal has a withdrawal period before milk, meat or eggs can enter the food chain. It varies by drug, dose, route, species and product. Record treatment, keep treated animals identified and follow the label or veterinary prescription exactly — residues are a public-health hazard."
+  },
+  {
+    "id": "ab-cat-risk",
+    "boost": 3,
+    "title": "Cat-specific drug dangers",
+    "tags": ["cat", "kitten", "feline", "antibiotic", "drug", "paracetamol", "nsaid", "dose", "poison"],
+    "text": "Cats metabolise many drugs differently: paracetamol is often fatal, NSAIDs are risky, and some antibiotics need dose adjustment. Never use a dog product on a cat. A cat that stops eating after any medicine needs urgent veterinary review."
+  },
+  {
+    "id": "ab-renal-hepatic",
+    "boost": 2,
+    "title": "Kidney and liver considerations in dosing",
+    "tags": ["antibiotic", "dose", "kidney", "liver", "renal", "hepatic", "geriatric", "dehydration"],
+    "text": "Dehydration, renal disease, hepatic disease and old age change how drugs are cleared. Veterinary dosing may need adjustment and blood monitoring; the same mg/kg is not automatically safe in every patient. Do not self-increase a dose when an animal appears worse — recheck the diagnosis instead."
+  }
+]

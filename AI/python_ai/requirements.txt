@@ -1,0 +1,37 @@
+# Core: always install these.
+# Windows/Python 3.11: install the pinned CPU wheel from README first.
+# pip install llama-cpp-python==0.3.36 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python==0.3.36         # Pinned tested wheel; Gemma-3 needs >=0.3.36
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+PyYAML>=6.0
+xxhash>=3.4
+filetype>=1.2
+Pillow>=10.0
+numpy>=1.26
+tqdm>=4.66
+
+# Document / image extraction. OCR is intentionally not used.
+PyMuPDF>=1.24                    # text PDFs + page rendering
+
+# Office formats.
+python-docx>=1.1
+openpyxl>=3.1
+pandas>=2.2
+python-pptx>=0.6.23
+
+# Medical formats. Install the ones you actually need; every import is lazy.
+pydicom>=3.0                     # DICOM
+nibabel>=5.2                     # NIfTI
+hl7>=0.3.5                       # HL7 v2
+fhir.resources>=7.0              # FHIR R4/R5
+mne>=1.7                         # EDF
+wfdb>=4.1                        # MIT-BIH .hea/.rec
+matplotlib>=3.8                  # ECG plots
+biopython>=1.83                  # FASTA
+cyvcf2>=0.30                     # VCF
+
+# Small local RAG.
+fastembed>=0.3                   # ONNX embeddings, no cloud calls
+faiss-cpu>=1.8                   # optional; numpy cosine is used when absent

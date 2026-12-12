@@ -1,0 +1,166 @@
+/* Scoped palettes for the two merged rescue views.
+   Tailwind colour/font/spacing utilities read these variables, so the same
+   class name (bg-primary, text-on-surface, ...) resolves to the desktop
+   palette inside .engions-desktop and the mobile palette inside .engions-mobile.
+
+   The desktop palette below is an emerald NGO theme that matches the green
+   sidebar, with a slate-blue secondary and amber tertiary for status accents. */
+.engions-desktop {
+  --e-background: 247 249 247;
+  --e-error: 186 26 26;
+  --e-error-container: 255 218 214;
+  --e-inverse-on-surface: 240 244 241;
+  --e-inverse-primary: 122 205 162;
+  --e-inverse-surface: 42 49 45;
+  --e-on-background: 23 31 27;
+  --e-on-error: 255 255 255;
+  --e-on-error-container: 65 0 2;
+  --e-on-primary: 255 255 255;
+  --e-on-primary-container: 4 44 29;
+  --e-on-primary-fixed: 3 41 26;
+  --e-on-primary-fixed-variant: 12 74 50;
+  --e-on-secondary: 255 255 255;
+  --e-on-secondary-container: 10 40 58;
+  --e-on-secondary-fixed: 8 33 49;
+  --e-on-secondary-fixed-variant: 28 62 84;
+  --e-on-surface: 23 31 27;
+  --e-on-surface-variant: 71 84 77;
+  --e-on-tertiary: 255 255 255;
+  --e-on-tertiary-container: 74 44 0;
+  --e-on-tertiary-fixed: 50 30 0;
+  --e-on-tertiary-fixed-variant: 90 54 4;
+  --e-outline: 118 132 124;
+  --e-outline-variant: 203 213 207;
+  --e-primary: 16 94 64;
+  --e-primary-container: 214 240 227;
+  --e-primary-fixed: 178 235 205;
+  --e-primary-fixed-dim: 122 205 162;
+  --e-secondary: 40 84 112;
+  --e-secondary-container: 219 234 245;
+  --e-secondary-fixed: 205 230 248;
+  --e-secondary-fixed-dim: 155 200 232;
+  --e-surface: 247 249 247;
+  --e-surface-bright: 255 255 255;
+  --e-surface-container: 241 244 242;
+  --e-surface-container-high: 234 238 235;
+  --e-surface-container-highest: 226 231 228;
+  --e-surface-container-low: 249 251 249;
+  --e-surface-container-lowest: 255 255 255;
+  --e-surface-dim: 215 222 218;
+  --e-surface-tint: 16 94 64;
+  --e-surface-variant: 222 232 226;
+  --e-tertiary: 158 96 20;
+  --e-tertiary-container: 255 236 207;
+  --e-tertiary-fixed: 255 223 176;
+  --e-tertiary-fixed-dim: 245 190 105;
+}
+
+/* Soft emerald wash behind the content area for depth. */
+.engions-desktop main {
+  background-image: radial-gradient(900px 420px at 100% 0%, rgba(16, 94, 64, 0.06), transparent 55%);
+}
+
+/* Typography and spacing tokens consumed by the Tailwind fontFamily/spacing scales. */
+.engions-desktop {
+  --e-space-margin: 2rem;
+  --e-space-space-xl: 2.5rem;
+  --e-space-gutter: 1.5rem;
+  --e-font-body: "Plus Jakarta Sans", sans-serif;
+  --e-font-body-medium: "Plus Jakarta Sans", sans-serif;
+  --e-font-title-sm: Inter, sans-serif;
+  --e-font-display: Outfit, sans-serif;
+  --e-font-headline: Outfit, sans-serif;
+  --e-font-label: "Plus Jakarta Sans", sans-serif;
+  --e-font-label-sm: Inter, sans-serif;
+  --e-font-title: Outfit, sans-serif;
+}
+
+/* Mobile palette — emerald + slate, matching the desktop NGO theme. */
+.engions-mobile {
+  --e-background: 249 250 249;
+  --e-error: 197 48 48;
+  --e-error-container: 255 235 233;
+  --e-inverse-on-surface: 236 240 238;
+  --e-inverse-primary: 160 209 187;
+  --e-inverse-surface: 42 48 45;
+  --e-on-background: 22 30 26;
+  --e-on-error: 255 255 255;
+  --e-on-error-container: 116 42 42;
+  --e-on-primary: 255 255 255;
+  --e-on-primary-container: 11 45 34;
+  --e-on-primary-fixed: 0 33 22;
+  --e-on-primary-fixed-variant: 32 79 62;
+  --e-on-secondary: 255 255 255;
+  --e-on-secondary-container: 10 40 58;
+  --e-on-secondary-fixed: 8 33 49;
+  --e-on-secondary-fixed-variant: 28 62 84;
+  --e-on-surface: 26 32 28;
+  --e-on-surface-variant: 74 85 78;
+  --e-on-tertiary: 255 255 255;
+  --e-on-tertiary-container: 74 44 0;
+  --e-on-tertiary-fixed: 42 23 0;
+  --e-on-tertiary-fixed-variant: 101 62 0;
+  --e-outline: 196 204 198;
+  --e-outline-variant: 208 216 211;
+  --e-primary: 17 66 50;
+  --e-primary-container: 232 240 236;
+  --e-primary-fixed: 187 237 214;
+  --e-primary-fixed-dim: 160 209 187;
+  --e-secondary: 43 108 176;
+  --e-secondary-container: 235 245 255;
+  --e-secondary-fixed: 211 228 255;
+  --e-secondary-fixed-dim: 162 201 255;
+  --e-surface: 249 250 249;
+  --e-surface-bright: 255 255 255;
+  --e-surface-container: 244 247 245;
+  --e-surface-container-high: 234 239 236;
+  --e-surface-container-highest: 225 231 227;
+  --e-surface-container-low: 247 249 248;
+  --e-surface-container-lowest: 255 255 255;
+  --e-surface-dim: 230 235 232;
+  --e-surface-tint: 57 103 85;
+  --e-surface-variant: 226 234 229;
+  --e-tertiary: 183 121 31;
+  --e-tertiary-container: 255 236 207;
+  --e-tertiary-fixed: 255 221 184;
+  --e-tertiary-fixed-dim: 255 185 95;
+  --e-space-margin: 1rem;
+  --e-space-space-xl: 2rem;
+  --e-space-gutter: 1rem;
+  --e-font-body: "Plus Jakarta Sans", sans-serif;
+  --e-font-body-medium: "Plus Jakarta Sans", sans-serif;
+  --e-font-title-sm: Outfit, sans-serif;
+  --e-font-display: Outfit, sans-serif;
+  --e-font-headline: Outfit, sans-serif;
+  --e-font-label: "Plus Jakarta Sans", sans-serif;
+  --e-font-label-sm: "Plus Jakarta Sans", sans-serif;
+  --e-font-title: Outfit, sans-serif;
+}
+
+/* Hide scrollbars on desktop */
+.engions-desktop * {
+  scrollbar-width: none;
+}
+.engions-desktop *::-webkit-scrollbar {
+  display: none;
+}
+.engions-desktop {
+  scrollbar-width: none;
+}
+.engions-desktop::-webkit-scrollbar {
+  display: none;
+}
+
+/* Desktop popovers/modal use animate-in fade-in (zoom-in-95) without a Tailwind animation plugin. */
+@keyframes engionsFadeIn {
+  from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.engions-desktop .animate-in.fade-in,
+.engions-mobile .animate-in.fade-in {
+  animation: engionsFadeIn 150ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .engions-desktop .animate-in.fade-in,
+  .engions-mobile .animate-in.fade-in { animation: none; }
+}

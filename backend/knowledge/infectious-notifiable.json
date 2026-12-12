@@ -1,0 +1,107 @@
+[
+  {
+    "id": "infect-brd-calves",
+    "boost": 6,
+    "title": "Calf and lamb respiratory infection",
+    "tags": ["calf", "lamb", "pneumonia", "cough", "fever", "nasal discharge", "bacteria", "virus"],
+    "text": "Young ruminants with cough, fever, nasal discharge and dullness need isolation and veterinary assessment. Viruses and bacteria often act together after transport or poor colostrum. Treatment and vaccination must match the local pathogen — antibiotics do not cure viral disease."
+  },
+  {
+    "id": "infect-clostridial-disease",
+    "boost": 7,
+    "title": "Clostridial diseases of livestock",
+    "tags": ["clostridium", "blackleg", "black quarter", "enterotoxaemia", "tetanus", "botulism", "sudden death", "vaccine"],
+    "text": "Clostridial diseases include blackleg/black quarter, enterotoxaemia, tetanus and botulism. Many cause sudden death or rapid deterioration after wounds, diet change or rich grazing. Do not incise bloated carcasses; vaccination, wound care and feed management are the main prevention."
+  },
+  {
+    "id": "infect-pasteurellosis-hs",
+    "boost": 7,
+    "title": "Hemorrhagic septicemia and pasteurellosis",
+    "tags": ["hs", "hemorrhagic septicemia", "pasteurella", "cattle", "buffalo", "neck swelling", "breathing", "monsoon"],
+    "text": "Pasteurella multocida causes hemorrhagic septicemia in cattle and buffalo, especially in monsoon weather: high fever, drooling, painful throat/neck swelling, breathing difficulty and sudden death. Isolate sick animals, reduce stress and call a vet immediately; HS vaccination prevents outbreaks."
+  },
+  {
+    "id": "infect-scours-calf",
+    "boost": 6,
+    "title": "Neonatal calf and lamb scours",
+    "tags": ["scours", "diarrhoea", "calf", "lamb", "e coli", "rotavirus", "coronavirus", "cryptosporidium", "rehydration"],
+    "text": "Scours in newborns can be caused by E. coli, rotavirus, coronavirus, Cryptosporidium or Salmonella and can kill quickly through dehydration. Rehydration with veterinary electrolytes, warmth, clean housing and colostrum are essential; severe or bloody cases need a vet. Some agents are zoonotic."
+  },
+  {
+    "id": "infect-cryptosporidium",
+    "boost": 5,
+    "title": "Cryptosporidium and zoonotic scours",
+    "tags": ["crypto", "cryptosporidium", "scours", "calf", "water", "chlorine", "zoonosis", "gloves"],
+    "text": "Cryptosporidium causes watery diarrhoea in calves and can infect people. Oocysts resist many common disinfectants, so remove manure, use effective products and wash hands thoroughly. Use gloves when treating scouring calves and keep sick animals isolated."
+  },
+  {
+    "id": "infect-canine-parvo-distemper",
+    "boost": 8,
+    "title": "Canine parvovirus and distemper",
+    "tags": ["parvo", "parvovirus", "distemper", "puppy", "vomiting", "diarrhoea", "blood", "unvaccinated", "isolation"],
+    "text": "Parvovirus causes severe vomiting, bloody diarrhoea, lethargy and rapid dehydration in unvaccinated puppies; distemper adds respiratory signs, fever, neurological signs and hard pads. Both are viral — antibiotics do not cure them. Isolate immediately, disinfect with virucidal products and get aggressive veterinary supportive care; vaccination prevents both."
+  },
+  {
+    "id": "infect-kennel-cough",
+    "boost": 6,
+    "title": "Canine infectious respiratory disease",
+    "tags": ["kennel cough", "bordetella", "parainfluenza", "dog", "cough", "boarding", "isolate"],
+    "text": "Kennel cough is a contagious respiratory complex involving Bordetella and viruses. A dry hacking cough in a bright dog may be mild, but fever, lethargy, nasal discharge or breathing difficulty needs veterinary care. Isolate for the advised period, avoid boarding and reduce aerosol spread; human cough medicines are unsafe."
+  },
+  {
+    "id": "infect-feline-herpes-calici",
+    "boost": 7,
+    "title": "Feline herpesvirus and calicivirus",
+    "tags": ["cat", "feline", "herpes", "calicivirus", "sneezing", "conjunctivitis", "mouth ulcers", "vaccine"],
+    "text": "Feline herpes and calicivirus cause sneezing, nasal/eye discharge, fever, mouth ulcers and reduced appetite. Supportive care, nutrition and veterinary antivirals where indicated help; antibiotics only treat secondary infection. Isolate affected cats and maintain core FVRCP vaccination."
+  },
+  {
+    "id": "infect-equine-strangles-influenza",
+    "boost": 6,
+    "title": "Equine strangles and influenza",
+    "tags": ["horse", "strangles", "streptococcus equi", "equine influenza", "fever", "nasal discharge", "quarantine", "vaccine"],
+    "text": "Strangles causes fever, painful throat swelling and nasal discharge with abscesses; equine influenza causes fever, cough and a rapid spread through naïve horses. Isolate new or sick horses, disinfect equipment and call a vet for testing and vaccination. Never lance abscesses without veterinary guidance."
+  },
+  {
+    "id": "infect-avian-mycoplasma",
+    "boost": 6,
+    "title": "Mycoplasma and chronic respiratory disease in poultry",
+    "tags": ["poultry", "mycoplasma", "chronic respiratory disease", "cough", "eye", "sinus", "air sac", "biosecurity"],
+    "text": "Mycoplasma gallisepticum causes chronic respiratory disease in chickens and turkeys: coughing, nasal/eye discharge, sinus swelling and air-sac lesions, often worsened by poor ventilation. Control depends on purchased-health-status stock, biosecurity, ventilation and veterinary programmes; ordinary antibiotics may suppress but not eliminate infection."
+  },
+  {
+    "id": "infect-infectious-bronchitis",
+    "boost": 6,
+    "title": "Infectious bronchitis in poultry",
+    "tags": ["infectious bronchitis", "ib", "chicken", "gasping", "egg production", "virus", "vaccine"],
+    "text": "Infectious bronchitis is a highly contagious coronavirus of chickens causing gasping, coughing, poor growth and a drop in egg quality/production. There is no cure; control uses vaccination, ventilation, stocking density and biosecurity. Shell abnormalities after an outbreak may persist."
+  },
+  {
+    "id": "infect-orf",
+    "boost": 5,
+    "title": "Orf (contagious ecthyma) in sheep and goats",
+    "tags": ["orf", "contagious ecthyma", "sheep", "goat", "mouth scabs", "zoonosis", "gloves"],
+    "text": "Orf causes wart-like scabs on the mouth and muzzle of sheep and goats and can infect people through direct contact. Use gloves, isolate affected animals and disinfect equipment. It is usually self-limiting, but secondary infection and difficulty eating need veterinary care."
+  },
+  {
+    "id": "infect-ringworm",
+    "boost": 6,
+    "title": "Ringworm in animals and people",
+    "tags": ["ringworm", "dermatophyte", "fungus", "skin", "hair loss", "zoonosis", "cat", "dog", "cattle"],
+    "text": "Ringworm causes circular hair loss and scaling and is a fungal infection, not a worm. It spreads between animals and to people via spores from hair and contaminated surfaces. Confirm with fungal culture/PCR, treat under veterinary direction and clean the environment; avoid steroid-only creams."
+  },
+  {
+    "id": "infect-mange",
+    "boost": 6,
+    "title": "Mange mites",
+    "tags": ["mange", "sarcoptes", "demodex", "psoroptes", "itch", "hair loss", "ear", "scraping"],
+    "text": "Sarcoptic mange is intensely itchy and contagious; demodectic mange is often linked to immunity; psoroptic mange affects ears or body in livestock. Diagnosis by skin scraping and species-specific miticidal treatment is essential. Treat contacts and the environment; human scabies medication is not automatically safe for pets."
+  },
+  {
+    "id": "infect-tick-borne-disease",
+    "boost": 7,
+    "title": "Tick-borne diseases",
+    "tags": ["tick", "ehrlichia", "babesia", "anaplasma", "fever", "anaemia", "pale gums", "blood smear", "PCR"],
+    "text": "Tick-borne diseases cause fever, lethargy, pale or yellow gums, pinpoint haemorrhages, lameness and sometimes red urine. Confirm with blood smear, PCR or serology. Treatment is organism-specific under a vet; combine with tick control rather than indiscriminate antibiotics."
+  }
+]

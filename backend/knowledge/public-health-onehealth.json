@@ -1,0 +1,100 @@
+[
+  {
+    "id": "public-zoonoses-overview",
+    "boost": 8,
+    "title": "Zoonotic disease precautions",
+    "tags": ["zoonosis", "zoonotic", "one health", "public health", "gloves", "handwashing", "ppe", "animal"],
+    "text": "Zoonoses pass between animals and people: rabies, brucellosis, leptospirosis, salmonellosis, Q fever, avian influenza, ringworm, toxoplasmosis and others. Use gloves, handwashing, PPE, ventilation and safe waste disposal; cover wounds and avoid contact with aborted material, urine, faeces or raw milk. Seek medical advice after high-risk exposure."
+  },
+  {
+    "id": "public-bite-wound",
+    "boost": 9,
+    "title": "Animal bite and scratch first response",
+    "tags": ["bite", "scratch", "rabies", "wound", "soap", "15 minutes", "iodine", "doctor", "1962"],
+    "text": "Wash any animal bite or scratch with soap and running water for at least 15 minutes and apply povidone-iodine. Do not tightly suture. Seek human medical care immediately for rabies assessment and tetanus status; the biting animal is observed or tested under veterinary authority. Call 1962 for containment."
+  },
+  {
+    "id": "public-aborted-material",
+    "boost": 7,
+    "title": "Handling aborted material safely",
+    "tags": ["abortion", "aborted", "placenta", "brucella", "q fever", "gloves", "disposal", "zoonosis"],
+    "text": "Aborted fetuses, placentas and contaminated bedding can carry Brucella, Q fever and other pathogens. Wear gloves and a mask, keep people and vulnerable animals away, bag and dispose of material safely, disinfect the area and call a vet to investigate the cause. Do not handle it bare-handed."
+  },
+  {
+    "id": "public-milk-pasteurisation",
+    "boost": 6,
+    "title": "Raw milk and food safety",
+    "tags": ["milk", "pasteurisation", "pasteurization", "cheese", "salmonella", "brucella", "e coli", "food safety"],
+    "text": "Raw milk and unpasteurised cheese can carry Brucella, Salmonella, E. coli and other organisms. Pasteurise milk and avoid raw dairy, especially for children, pregnant people and immunocompromised individuals. Withdrawal periods also keep veterinary drug residues out of the food chain."
+  },
+  {
+    "id": "public-ppe-biosecurity",
+    "boost": 7,
+    "title": "PPE and farm biosecurity",
+    "tags": ["ppe", "gloves", "mask", "boots", "disinfectant", "biosecurity", "quarantine", "hand hygiene"],
+    "text": "Use gloves, boots, dedicated clothing and hand hygiene when handling sick animals, births, needles or waste. Quarantine new arrivals, control rodents and insects, dedicate equipment and disinfect between groups. Biosecurity protects animals, people and neighbouring herds."
+  },
+  {
+    "id": "public-notifiable-reporting",
+    "boost": 8,
+    "title": "Notifiable animal disease reporting",
+    "tags": ["notifiable", "report", "authority", "outbreak", "movement control", "quarantine", "1962"],
+    "text": "Suspected rabies, FMD, brucellosis, anthrax, PPR, HS, avian influenza, Newcastle disease, CSF/ASF and other listed diseases must be reported to the veterinary authority. Stop movement, isolate affected animals, use PPE and do not sell, slaughter or move sick animals. Early reporting protects the whole region."
+  },
+  {
+    "id": "public-antimicrobial-resistance",
+    "boost": 7,
+    "title": "One Health antimicrobial resistance",
+    "tags": ["amr", "resistance", "antibiotic", "one health", "stewardship", "vaccination", "biosecurity"],
+    "text": "Resistant organisms move between animals, people and the environment. Prevent infection with vaccination, hygiene and biosecurity; use antibiotics only when indicated, at the correct species dose and duration, and based on sensitivity where possible. Never share leftovers or use human antibiotics in animals."
+  },
+  {
+    "id": "public-salmonella-food",
+    "boost": 6,
+    "title": "Salmonella and food hygiene",
+    "tags": ["salmonella", "food", "egg", "poultry", "handwashing", "cooking", "zoonosis"],
+    "text": "Salmonella can contaminate eggs, meat and environments. Wash hands, cook eggs and poultry thoroughly, separate raw and cooked foods and clean surfaces. Poultry vaccines may reduce shedding but do not replace kitchen hygiene."
+  },
+  {
+    "id": "public-q-fever",
+    "boost": 6,
+    "title": "Q fever exposure from livestock births",
+    "tags": ["q fever", "coxiella", "sheep", "goat", "cattle", "birth", "aerosol", "ppe", "vaccine"],
+    "text": "Coxiella burnetii spreads from birth products, urine and faeces of cattle, sheep and goats via dust and aerosols. Wear PPE during lambing/kidding/calving, isolate aborting animals and dispose of placenta safely. A human Q fever vaccine exists in limited settings for at-risk workers."
+  },
+  {
+    "id": "public-anthrax-carcass",
+    "boost": 8,
+    "title": "Suspected anthrax carcass handling",
+    "tags": ["anthrax", "carcass", "sudden death", "bleeding", "do not open", "spores", "authority"],
+    "text": "Sudden death in cattle or buffalo with blood from body openings suggests anthrax. Do not open the carcass — spores survive for years. Isolate the site, keep scavengers and people away, and call the veterinary authority for testing, vaccination and safe disposal."
+  },
+  {
+    "id": "public-tb-bovine",
+    "boost": 6,
+    "title": "Bovine tuberculosis and people",
+    "tags": ["tuberculosis", "tb", "m bovis", "cattle", "bcg", "milk", "zoonosis", "test and cull"],
+    "text": "Mycobacterium bovis can infect cattle and people. Herds are often managed by testing and culling rather than routine vaccination; human BCG reduces severe childhood disease but does not guarantee protection. Pasteurise milk and use PPE when handling potentially infected animals."
+  },
+  {
+    "id": "public-lepto-floodwater",
+    "boost": 6,
+    "title": "Leptospirosis after floods and rodent exposure",
+    "tags": ["leptospirosis", "lepto", "flood", "rat", "rodent", "water", "doxycycline", "zoonosis"],
+    "text": "Leptospirosis spreads through water or soil contaminated by rodent urine. Avoid wading in contaminated floodwater, cover cuts, wear boots and gloves, and control rodents. Human chemoprophylaxis is decided by a doctor; dogs and livestock have their own vaccines."
+  },
+  {
+    "id": "public-avian-flu-workers",
+    "boost": 7,
+    "title": "Avian influenza and poultry workers",
+    "tags": ["avian influenza", "bird flu", "h5n1", "poultry worker", "ppe", "ventilation", "human flu vaccine", "zoonosis"],
+    "text": "People working with infected poultry need PPE, ventilation, hand hygiene and occupational-health monitoring. Human seasonal flu vaccine does not specifically prevent avian strains but reduces co-infection risk. Fever or respiratory symptoms after exposure need immediate medical care; infected flocks are controlled under official authority."
+  },
+  {
+    "id": "public-carcass-disposal",
+    "boost": 6,
+    "title": "Safe carcass and waste disposal",
+    "tags": ["carcass", "disposal", "burial", "rendering", "compost", "biosecurity", "scavenger", "notifiable"],
+    "text": "Dispose of carcasses and contaminated bedding by approved burial, rendering or composting methods under local rules. Keep scavengers away, use PPE, and never sell or move a carcass from a suspected notifiable disease. Contaminated material must not enter the food chain."
+  }
+]

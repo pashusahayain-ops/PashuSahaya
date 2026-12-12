@@ -1,0 +1,88 @@
+# ===== Node / Frontend =====
+node_modules/
+Frontent/node_modules/
+frontend/node_modules/
+Frontent/dist/
+frontend/dist/
+dist/
+
+# Vite / build cache
+Frontent/.vite/
+*.vite/
+
+# ===== Logs =====
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Python / AI =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+Ai/tmp/
+Ai/runtime/sessions.json
+Ai/runtime/deleted_sessions.json
+Ai/runtime/*.log
+Ai/Analysis/__pycache__/
+
+# ===== Java / Kotlin (backend) =====
+.gradle/
+build/
+target/
+out/
+*.class
+
+# ===== Env / secrets =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+keystore*
+application-local.yml
+application-local.properties
+
+# ===== PashuSahay local database dumps =====
+database/**/*.sql
+database/**/*.dump
+*.dump
+
+# ===== IDE / OS =====
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+# Secrets
+credentials.json
+service-account.json
+wa-js/client_secret_*.json
+wa-js/pashuraksha-storage-*.json
+backend/secrets/
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# ===== Large AI models & Windows binaries (>100 MB GitHub limit) =====
+AI/models/*.gguf
+AI/bin/*.exe
+AI/bin/*.dll
+AI/bin/LICENSE-LLVM-OpenMP
+AI/bin/llama.cpp/
+AI/tone_ai_voice/espeak/
+AI/python_ai/.cache/
+
+# ===== Runtime DB, uploads, WhatsApp session cache & scratch =====
+backend/data/
+backend/storage/
+wa-js/wa-session/
+wa-js/.wwebjs_auth/
+wa-js/.wwebjs_cache/
+Frontent/scratch/
+
+

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "map-rabies",
+    "boost": 4,
+    "title": "Rabies: animal and human vaccine map",
+    "tags": ["map", "rabies", "vaccine", "dog", "cat", "cattle", "human", "pep", "zoonosis"],
+    "text": "Animal vaccine: available for dogs, cats, cattle and other mammals under local law; dog coverage is the main human-protection tool. Human vaccine: cell-culture vaccine plus immunoglobulin for post-exposure prophylaxis, sometimes pre-exposure for high-risk workers. After a bite, wound washing and human medical care come first; the animal is observed or tested under veterinary authority."
+  },
+  {
+    "id": "map-tetanus",
+    "title": "Tetanus: toxoid for animals and people",
+    "tags": ["map", "tetanus", "toxoid", "vaccine", "horse", "livestock", "human", "wound"],
+    "text": "Animal vaccine: tetanus toxoid, often combined, especially in horses and livestock; wounds need cleaning and sometimes antitoxin. Human vaccine: tetanus toxoid boosters and immunoglobulin for high-risk or contaminated wounds. Antibiotics alone do not neutralise tetanus toxin."
+  },
+  {
+    "id": "map-fmd",
+    "title": "Foot-and-mouth disease: animal vaccine only",
+    "tags": ["map", "fmd", "foot and mouth", "vaccine", "cattle", "pig", "sheep", "human", "notifiable"],
+    "text": "Animal vaccine exists for cloven-hoofed species and is used under official control with serotype matching. There is no routine human vaccine; human infection is rare. Suspected FMD means stop movement, isolate and notify immediately — antibiotics do not treat the virus."
+  },
+  {
+    "id": "map-brucellosis",
+    "title": "Brucellosis: species-specific animal vaccines, none for humans",
+    "tags": ["map", "brucellosis", "brucella", "vaccine", "cattle", "sheep", "goat", "swine", "human"],
+    "text": "Animal vaccines are limited to authorised species/programmes (for example S19/RB51 in cattle, Rev.1 in small ruminants). There is no licensed human vaccine. Never transfer a vaccine between species, and never assume a 'Brucella vaccine' applies to birds or people."
+  },
+  {
+    "id": "map-avian-influenza",
+    "title": "Avian influenza: poultry and restricted human vaccines",
+    "tags": ["map", "avian influenza", "bird flu", "h5n1", "vaccine", "poultry", "human", "notifiable"],
+    "text": "Poultry vaccination is used only where authorised as part of an official control programme; it does not replace culling, movement control and reporting. Human vaccines exist for specific strains and stockpiles but are not routine public vaccines. Antibiotics do not treat influenza."
+  },
+  {
+    "id": "map-je",
+    "title": "Japanese encephalitis: human and equine vaccines",
+    "tags": ["map", "je", "japanese encephalitis", "vaccine", "horse", "human", "pig", "mosquito"],
+    "text": "Human JE vaccine is routine in endemic areas; equine vaccine protects horses. Pigs amplify the virus but are not vaccinated for human protection. Mosquito control and equine reporting complement immunisation."
+  },
+  {
+    "id": "map-lepto",
+    "title": "Leptospirosis: animal vaccines, limited human options",
+    "tags": ["map", "leptospirosis", "lepto", "vaccine", "dog", "cattle", "human", "rodent"],
+    "text": "Dog and livestock vaccines exist and are serovar-sensitive; no widely used routine human vaccine exists. Rodent control, avoiding contaminated water and doctor-guided prophylaxis are the human-side measures."
+  },
+  {
+    "id": "map-tb",
+    "title": "Tuberculosis: BCG for humans, test-and-cull in cattle",
+    "tags": ["map", "tuberculosis", "tb", "bcg", "vaccine", "cattle", "human", "zoonosis"],
+    "text": "Human BCG vaccine reduces severe childhood TB but not all adult pulmonary disease. Cattle are managed mainly by testing and culling rather than routine vaccination in many countries; badger/wildlife vaccination is used in some regions. M. bovis can infect people, so milk pasteurisation and PPE matter."
+  },
+  {
+    "id": "map-parvo",
+    "title": "Parvovirus: vaccination prevents, no human equivalent",
+    "tags": ["map", "parvo", "parvovirus", "vaccine", "dog", "puppy", "cat", "panleukopenia", "human"],
+    "text": "Canine parvovirus and feline panleukopenia are prevented by core vaccines given as a repeated primary series. There is no human vaccine for animal parvoviruses. Treatment is supportive veterinary care, not antibiotics."
+  },
+  {
+    "id": "map-ppr",
+    "title": "PPR: small-ruminant vaccine, not a human disease",
+    "tags": ["map", "ppr", "peste des petits", "vaccine", "goat", "sheep", "human"],
+    "text": "PPR vaccine protects sheep and goats under official programmes. It is a disease of small ruminants, not a human vaccine target. Outbreaks require movement control, isolation and reporting."
+  },
+  {
+    "id": "map-asf",
+    "title": "African swine fever: no vaccine",
+    "tags": ["map", "asf", "african swine fever", "vaccine", "pig", "swine", "human"],
+    "text": "ASF has no licensed vaccine. Control is strict biosecurity, movement stop, culling and reporting; classical swine fever is a different disease with vaccine programmes in some areas. It does not infect humans."
+  },
+  {
+    "id": "map-salmonella",
+    "title": "Salmonella vaccines in poultry and people",
+    "tags": ["map", "salmonella", "vaccine", "poultry", "human", "food safety"],
+    "text": "Some poultry programmes use live or inactivated Salmonella vaccines to reduce colonisation and egg contamination. Human Salmonella vaccines are limited to specific serovars and high-risk settings; food hygiene and cooking remain the main protection."
+  },
+  {
+    "id": "map-westnile",
+    "title": "West Nile and equine encephalitis vaccines",
+    "tags": ["map", "west nile", "wnv", "eee", "wee", "vaccine", "horse", "human", "mosquito"],
+    "text": "Horses can be vaccinated against West Nile, eastern and western equine encephalomyelitis; human vaccines are not routinely available and prevention is mosquito control. Outbreaks in birds or horses signal local human risk."
+  }
+]

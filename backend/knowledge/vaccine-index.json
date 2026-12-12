@@ -1,0 +1,23 @@
+[
+  {
+    "id": "all-animal-vaccine-index",
+    "boost": 12,
+    "title": "All animal vaccine groups by species",
+    "tags": ["vaccine", "vaccines", "animal", "all", "list", "type", "types", "dog", "puppy", "canine", "cat", "kitten", "feline", "cattle", "buffalo", "bovine", "calf", "sheep", "goat", "ovine", "caprine", "pig", "swine", "porcine", "horse", "equine", "poultry", "bird", "chicken", "duck", "turkey", "rabbit", "fish", "aquaculture", "wildlife", "shelter", "camel", "ferret", "schedule", "programme", "protocol"],
+    "text": "Animal vaccines are always species- and product-specific. Dogs/puppies: rabies and DHPP/DHRP (distemper, hepatitis/adenovirus, parvovirus, parainfluenza), plus leptospirosis, Bordetella or influenza by risk. Cats/kittens: FVRCP (rhinotracheitis, calicivirus, panleukopenia), rabies, FeLV by risk. Cattle/buffalo: FMD, hemorrhagic septicemia, black quarter, and authorised brucellosis/anthrax/rabies programmes. Sheep/goats: PPR, FMD, pox where authorised, clostridial/enterotoxaemia, anthrax in endemic areas. Pigs: classical swine fever, FMD, Aujeszky's, erysipelas, swine influenza, leptospirosis under official programmes; no licensed ASF vaccine. Horses: tetanus, rabies, equine influenza, EEE/WEE/West Nile, strangles by risk. Poultry: Newcastle/Ranikhet, infectious bronchitis, Gumboro/IBD, Marek's, fowl pox, avian influenza where authorised, reovirus, Mycoplasma/Salmonella. Rabbits: RHDV and myxomatosis where endemic. Fish: species-specific immersion, injectable or autogenous vaccines. Wildlife/shelter: rabies and species-core vaccines under authority. Camelids/ferrets/exotics need an exotic vet. This is an index, not a dose schedule — confirm age, route, booster interval and label with a vet."
+  },
+  {
+    "id": "all-human-vaccine-index",
+    "boost": 12,
+    "title": "All human vaccine groups and schedules",
+    "tags": ["vaccine", "vaccines", "human", "people", "all", "list", "type", "types", "child", "infant", "adult", "pregnancy", "travel", "occupational", "schedule", "immunisation", "immunization", "bcg", "hepatitis", "polio", "dtp", "mmr", "hpv", "influenza", "covid", "rabies", "tetanus"],
+    "text": "Human immunisation is decided by a physician using the national schedule, not by animal-health advice. Common groups: BCG and hepatitis B at birth; polio (OPV/IPV), DTP/DTaP, Hib, pneumococcal conjugate, MMR and JE/typhoid where endemic in childhood; adolescent Tdap, HPV and meningococcal boosters; adult Td/Tdap every 10 years, seasonal influenza, COVID-19, pneumococcal and zoster by age/risk; travel vaccines such as yellow fever, hepatitis A, typhoid, JE, rabies pre-exposure and meningococcal; occupational vaccines such as rabies pre-exposure, hepatitis B, tetanus and influenza for vets, abattoir, lab and healthcare workers. After a bite, wound washing for 15 minutes and immediate medical care come first; animal rabies vaccination is separate. There is no licensed human Brucella vaccine."
+  },
+  {
+    "id": "one-health-vaccine-index",
+    "boost": 14,
+    "title": "One Health vaccine index: animals and humans together",
+    "tags": ["one health", "zoonosis", "zoonotic", "vaccine", "vaccines", "all", "animal", "human", "type", "types", "list", "dog", "cattle", "poultry", "child", "adult", "rabies", "tetanus", "influenza", "brucellosis", "leptospirosis"],
+    "text": "One Health links animal and human vaccination. Animals: dogs/cats (rabies, DHPP or FVRCP), cattle/buffalo (FMD, HS, BQ, authorised brucellosis), sheep/goats (PPR, pox, clostridial), pigs (CSF, FMD; no ASF vaccine), horses (tetanus, influenza, rabies), poultry (Newcastle, IB, IBD, Marek's, pox, authorised avian influenza), rabbits, fish and wildlife under specialist programmes. Humans: routine childhood and adult vaccines, travel/occupational vaccines, and post-exposure rabies vaccine plus immunoglobulin. Key bridges: dog rabies coverage protects people; tetanus toxoid is needed for both species after dirty wounds; human influenza vaccine reduces reassortment risk in poultry/pig workers; there is no human Brucella vaccine; antibiotics never replace vaccines or post-exposure care. Personal human decisions belong to a doctor, animal vaccines to a vet."
+  }
+]

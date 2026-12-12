@@ -1,0 +1,100 @@
+[
+  {
+    "id": "welf-pain-behavior",
+    "boost": 7,
+    "title": "Behaviour changes can mean pain or disease",
+    "tags": ["behaviour", "behavior", "pain", "hiding", "appetite", "aggression", "vocalising", "veterinary"],
+    "text": "Sudden aggression, hiding, reduced grooming, changes in appetite, lameness or house-soiling can reflect pain, neurological disease or metabolic illness rather than training failure. Ask a vet to rule out medical causes before punishment or purely behavioural interventions."
+  },
+  {
+    "id": "welf-aggression-safety",
+    "boost": 6,
+    "title": "Aggression and safety management",
+    "tags": ["aggression", "bite risk", "dog", "cat", "safety", "muzzle", "trainer", "rabies"],
+    "text": "Manage safety first: avoid triggering situations, use barriers or a properly fitted muzzle where trained, and seek a qualified behaviour professional. Do not punish aggression. Sudden unprovoked aggression with drooling, paralysis or neurological signs can indicate rabies — isolate and call 1962."
+  },
+  {
+    "id": "welf-anxiety-separation",
+    "boost": 5,
+    "title": "Anxiety and separation distress",
+    "tags": ["anxiety", "separation", "barking", "howling", "destruction", "enrichment", "trainer", "medication"],
+    "text": "Anxiety signs include pacing, panting, drooling, destructive behaviour and vocalisation. Provide predictable routine, exercise, enrichment and gradual alone-time training. Severe cases may need veterinary medication alongside behaviour work; do not use human sedatives."
+  },
+  {
+    "id": "welf-enrichment-exercise",
+    "boost": 5,
+    "title": "Enrichment and exercise needs",
+    "tags": ["enrichment", "exercise", "play", "foraging", "boredom", "stereotypy", "welfare"],
+    "text": "Species-appropriate enrichment — sniffing, foraging, play, social contact and choice of resting places — reduces stress and abnormal repetitive behaviour. Exercise must match age, breed and health; overweight, arthritic or brachycephalic animals need tailored plans."
+  },
+  {
+    "id": "welf-transport",
+    "boost": 6,
+    "title": "Safe animal transport",
+    "tags": ["transport", "travel", "crate", "vehicle", "heat", "strapping", "welfare", "loading"],
+    "text": "Use a secure, well-ventilated crate or vehicle restraint, avoid overheating and provide water for long journeys. Load calmly with low-stress handling; do not drag or hit animals. Sick, injured or heavily pregnant animals need veterinary advice before transport."
+  },
+  {
+    "id": "welf-shelter",
+    "boost": 6,
+    "title": "Shelter and rescue welfare",
+    "tags": ["shelter", "rescue", "stray", "quarantine", "intake", "vaccine", "enrichment", "1962"],
+    "text": "Shelter animals need intake assessment, isolation, vaccination, parasite control, clean water, suitable housing and enrichment. Reduce noise and disease spread with good ventilation and sanitation. Report dangerous, notifiable or severely injured animals to the vet or 1962."
+  },
+  {
+    "id": "welf-nutrition-lifestage",
+    "boost": 7,
+    "title": "Life-stage and species nutrition",
+    "tags": ["nutrition", "diet", "life stage", "puppy", "kitten", "adult", "senior", "species", "food"],
+    "text": "Diets must match species, life stage and medical condition: puppies and kittens need growth diets, ruminants need adequate fibre, horses need forage-first feeding, and rabbits need continuous hay. Sudden diet changes can cause diarrhoea or acidosis. Avoid cow milk for puppies/kittens and human supplements unless a vet advises."
+  },
+  {
+    "id": "welf-ruminant-feeding",
+    "boost": 6,
+    "title": "Ruminant feeding and rumen health",
+    "tags": ["ruminant", "rumen", "fibre", "grain", "bloat", "acidosis", "silage", "cattle", "goat"],
+    "text": "Ruminants need adequate long fibre and gradual feed changes. Sudden access to lush legumes or grain can cause bloat or acidosis; mouldy or spoiled silage can cause disease. Provide clean water, minerals and a consistent feeding schedule, and call a vet for a distended or off-feed animal."
+  },
+  {
+    "id": "welf-obesity",
+    "boost": 5,
+    "title": "Obesity and body condition",
+    "tags": ["obesity", "weight", "body condition", "diabetes", "arthritis", "diet", "exercise"],
+    "text": "Obesity worsens diabetes, arthritis, heart and respiratory disease and surgical risk. Use a species-appropriate body-condition score, measure portions and increase activity gradually. Do not crash-diet animals — rapid weight loss can cause serious metabolic problems."
+  },
+  {
+    "id": "welf-toxic-foods",
+    "boost": 7,
+    "title": "Common toxic foods and plants",
+    "tags": ["xylitol", "chocolate", "onion", "garlic", "lily", "grape", "raisin", "antifreeze", "ethylene glycol", "poison"],
+    "text": "Xylitol causes rapid hypoglycaemia and liver injury in dogs; chocolate/theobromine, onion/garlic, grapes/raisins and lilies are dangerous; ethylene glycol/antifreeze causes kidney failure. Remove the source and get urgent veterinary help. Do not induce vomiting unless a vet instructs you."
+  },
+  {
+    "id": "welf-water-housing",
+    "boost": 5,
+    "title": "Water, shelter and sanitation",
+    "tags": ["water", "shelter", "housing", "clean", "bedding", "ventilation", "temperature", "welfare"],
+    "text": "All animals need clean water, dry bedding, protection from heat, cold and rain, and adequate space. Poor ventilation and wet housing increase respiratory and hoof disease. Clean water points and remove manure regularly; sick animals need a separate, comfortable area."
+  },
+  {
+    "id": "welf-senior-care",
+    "boost": 5,
+    "title": "Senior companion animal care",
+    "tags": ["senior", "geriatric", "old dog", "old cat", "screening", "dental", "arthritis", "cognitive"],
+    "text": "Senior pets need regular health checks, bloodwork, dental and weight monitoring, and pain assessment. Cognitive changes, house-soiling or irritability may be treatable medical issues. Keep routines stable and discuss quality of life openly with a vet."
+  },
+  {
+    "id": "welf-end-of-life",
+    "boost": 4,
+    "title": "Humane end-of-life decisions",
+    "tags": ["euthanasia", "end of life", "quality of life", "hospice", "humane", "veterinary"],
+    "text": "When disease can no longer be controlled, a vet can assess quality of life and discuss humane euthanasia or palliative care. This is a sensitive decision — do not attempt home methods or delay until the animal suffers severely. Family members should be supported through the process."
+  },
+  {
+    "id": "welf-working-animals",
+    "boost": 4,
+    "title": "Working and draught animal welfare",
+    "tags": ["working animal", "draught", "bullock", "horse", "load", "rest", "water", "hoof"],
+    "text": "Working animals need rest, water, shade, appropriate loads, good footing and regular hoof/skin checks. Overwork in heat causes exhaustion and injury. Provide veterinary care for wounds, lameness and respiratory disease rather than continuing work."
+  }
+]
