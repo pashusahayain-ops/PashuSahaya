@@ -1,10 +1,12 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "pashusahaya",
+  "main": "src/index.js",
   "compatibility_date": "2025-05-01",
   "workers_dev": true,
   "assets": {
     "directory": "./Frontent/dist",
+    "binding": "ASSETS",
     "not_found_handling": "single-page-application"
   }
 }
