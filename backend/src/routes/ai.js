@@ -1142,8 +1142,13 @@ router.post("/chat", async (req, res) => {
     if ((!reply && groq.enabled) && (!triedLocal || modelFetchFailed)) {
       try {
         const groqPayload = {
-          ...payload,
           model: groq.model,
+          messages: payload.messages,
+          temperature: payload.temperature,
+          top_p: payload.top_p,
+          presence_penalty: payload.presence_penalty,
+          frequency_penalty: payload.frequency_penalty,
+          max_tokens: payload.max_tokens,
         };
         const gr = await fetch(`${groq.baseUrl}/chat/completions`, {
           method: "POST",
