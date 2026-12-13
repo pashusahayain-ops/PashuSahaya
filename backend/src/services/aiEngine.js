@@ -65,8 +65,8 @@ function getGeminiConfig() {
     enabled: Boolean(apiKey),
     apiKey,
     baseUrl: (process.env.GEMINI_BASE_URL || "https://generativelanguage.googleapis.com/v1beta/openai").replace(/\/+$/, ""),
-    model: process.env.GEMINI_MODEL || "gemini-2.5-flash",
-    visionModel: process.env.GEMINI_VISION_MODEL || "gemini-2.5-flash",
+    model: process.env.GEMINI_MODEL || "gemini-3.5-flash-lite",
+    visionModel: process.env.GEMINI_VISION_MODEL || "gemini-3.5-flash-lite",
   };
 }
 
