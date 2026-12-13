@@ -13,7 +13,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { spawn } = require("child_process");
-const { stopLlamaServer, registerPreemptHook, checkLlamaServerStatus, getLlamaServerUrl, isRemoteLlamaUrl, getGroqConfig } = require("./aiEngine");
+const { stopLlamaServer, registerPreemptHook, checkLlamaServerStatus, getLlamaServerUrl, isRemoteLlamaUrl, getGroqConfig, getGeminiConfig } = require("./aiEngine");
 const { ROOT_DIR, MODEL_ALIAS, MODEL_PATH: SHARED_MODEL_PATH, MMPROJ_PATH: SHARED_MMPROJ_PATH } = require("./modelPaths");
 
 const BIN_DIR = path.join(ROOT_DIR, "AI", "bin");
@@ -76,7 +76,7 @@ function readableFile(file) {
 }
 
 function installed() {
-  if (isRemoteLlamaUrl() || getGroqConfig().enabled) return true;
+  if (isRemoteLlamaUrl() || getGeminiConfig().enabled || getGroqConfig().enabled) return true;
   return readableFile(SERVER_EXE) && readableFile(MODEL_PATH) && readableFile(MMPROJ_PATH);
 }
 
@@ -330,9 +330,27 @@ async function runAnalysis({ buffer, mime = "image/jpeg", question = "", persona
     }
 
     const groq = getGroqConfig();
+    const gemini = getGeminiConfig();
     if (isRemoteLlamaUrl()) {
-      if (!groq.enabled) {
+      if (!groq.enabled && !gemini.enabled) {
         return { available: false, reason: `Remote Colab GPU server (${getLlamaServerUrl()}) did not respond` };
+      }
+    }
+
+    if (gemini.enabled) {
+      const gemRes = await fetch(`${gemini.baseUrl}/chat/completions`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Authorization": `Bearer ${gemini.apiKey}`,
+        },
+        body: JSON.stringify(buildPayload(gemini.visionModel)),
+        signal: AbortSignal.timeout(Number(process.env.VLM_TIMEOUT_MS || 60000)),
+      });
+      if (gemRes.ok) return resultOf(await gemRes.json(), gemini.visionModel);
+      const errBody = await gemRes.text().catch(() => "");
+      if (!groq.enabled) {
+        return { available: false, reason: `Gemini vision failed (${gemRes.status})`, detail: errBody.slice(0, 300) };
       }
     }
 

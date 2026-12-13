@@ -59,6 +59,17 @@ function getGroqConfig() {
   };
 }
 
+function getGeminiConfig() {
+  const apiKey = String(process.env.GEMINI_API_KEY || "").trim();
+  return {
+    enabled: Boolean(apiKey),
+    apiKey,
+    baseUrl: (process.env.GEMINI_BASE_URL || "https://generativelanguage.googleapis.com/v1beta/openai").replace(/\/+$/, ""),
+    model: process.env.GEMINI_MODEL || "gemini-2.5-flash",
+    visionModel: process.env.GEMINI_VISION_MODEL || "gemini-2.5-flash",
+  };
+}
+
 const LLAMA_SERVER_URL = currentLlamaServerUrl;
 const TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS || 45000);
 
@@ -859,6 +870,7 @@ module.exports = {
   setLlamaServerUrl,
   isRemoteLlamaUrl,
   getGroqConfig,
+  getGeminiConfig,
   MODEL_CONFIGS,
   SYSTEM_PROMPT_ARJUN,
   SYSTEM_PROMPT_ANAYA,

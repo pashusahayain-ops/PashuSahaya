@@ -18,6 +18,7 @@ const {
   setLlamaServerUrl,
   isRemoteLlamaUrl,
   getGroqConfig,
+  getGeminiConfig,
   cleanModelOutput,
   analyzePhotoSymptoms
 } = require("../services/aiEngine");
@@ -1114,8 +1115,9 @@ router.post("/chat", async (req, res) => {
     source = "domain-expert-engine";
   } else {
     const groq = getGroqConfig();
+    const gemini = getGeminiConfig();
     let triedLocal = false;
-    if (isRemoteLlamaUrl() || !groq.enabled) {
+    if (isRemoteLlamaUrl() || (!groq.enabled && !gemini.enabled)) {
       triedLocal = true;
       try {
         const r = await fetch(`${getBaseUrl()}/chat/completions`, {
@@ -1136,6 +1138,43 @@ router.post("/chat", async (req, res) => {
       } catch (llamaErr) {
         modelFetchFailed = true;
         console.warn('[ai/chat] local/colab model unavailable:', llamaErr.message);
+      }
+    }
+
+    if ((!reply && gemini.enabled) && (!triedLocal || modelFetchFailed)) {
+      try {
+        const geminiPayload = {
+          model: gemini.model,
+          messages: payload.messages,
+          temperature: payload.temperature,
+          top_p: payload.top_p,
+          max_tokens: payload.max_tokens,
+        };
+        const gemRes = await fetch(`${gemini.baseUrl}/chat/completions`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${gemini.apiKey}`,
+          },
+          body: JSON.stringify(geminiPayload),
+          signal: AbortSignal.timeout(TIMEOUT_MS),
+        });
+        if (gemRes.ok) {
+          const gemData = await gemRes.json();
+          const rawReply = gemData?.choices?.[0]?.message?.content?.trim();
+          reply = cleanModelOutput(rawReply);
+          if (reply) {
+            source = "gemini-cloud-ai";
+            modelFetchFailed = false;
+          }
+        } else {
+          const errTxt = await gemRes.text().catch(() => "");
+          console.warn(`[ai/chat] Gemini HTTP ${gemRes.status}: ${errTxt.slice(0, 200)}`);
+          modelFetchFailed = true;
+        }
+      } catch (gemErr) {
+        modelFetchFailed = true;
+        console.warn("[ai/chat] Gemini request failed:", gemErr.message);
       }
     }
 
@@ -1541,12 +1580,14 @@ router.get("/history/:sessionId", (req, res) => {
 router.get("/remote-url", async (_req, res) => {
   const status = await checkLlamaServerStatus();
   const groq = getGroqConfig();
+  const gemini = getGeminiConfig();
   res.json({
     url: getLlamaServerUrl(),
     remote: isRemoteLlamaUrl(),
-    online: status.online || groq.enabled,
-    status: status.online ? status.status : (groq.enabled ? "groq-cloud" : status.status),
-    activeModel: status.online ? status.activeModel : (groq.enabled ? groq.model : status.activeModel),
+    online: status.online || gemini.enabled || groq.enabled,
+    status: status.online ? status.status : (gemini.enabled ? "gemini-cloud" : (groq.enabled ? "groq-cloud" : status.status)),
+    activeModel: status.online ? status.activeModel : (gemini.enabled ? gemini.model : (groq.enabled ? groq.model : status.activeModel)),
+    gemini: { enabled: gemini.enabled, model: gemini.model, visionModel: gemini.visionModel },
     groq: { enabled: groq.enabled, model: groq.model, visionModel: groq.visionModel },
   });
 });

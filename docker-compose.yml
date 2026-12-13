@@ -18,6 +18,8 @@ services:
       LLAMA_PORT: "8081"
       LLAMA_SERVER_URL: http://127.0.0.1:8081/v1
       LLAMA_REMOTE_SECRET: ${LLAMA_REMOTE_SECRET:-pashusahay-colab-secret@3243}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
       LLAMA_SERVER_BIN: /usr/local/bin/llama-server
       VOICE_PORT: "5055"
       CORS_ORIGIN: "*"
