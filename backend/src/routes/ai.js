@@ -1108,7 +1108,8 @@ router.post("/chat", async (req, res) => {
   const nonEnglishQuery = detectedLang.code !== 'en' || detectedLang.isRomanized || hasIndicScript;
   const deterministicCandidate = generateDomainReply(userQueryText, persona);
   const deterministicIsSpecific = !!deterministicCandidate && !/Clinical Diagnostic Grid|How can I assist with your clinical case|I assist with animal rescue triage|Tell me about the animal you are assisting/i.test(deterministicCandidate);
-  const preferDeterministic = nonEnglishQuery && deterministicIsSpecific;
+  const hasCloudOrRemoteLlm = getGeminiConfig().enabled || getGroqConfig().enabled || isRemoteLlamaUrl();
+  const preferDeterministic = !hasCloudOrRemoteLlm && nonEnglishQuery && deterministicIsSpecific;
 
   if (preferDeterministic) {
     reply = deterministicCandidate;
