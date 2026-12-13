@@ -1143,38 +1143,56 @@ router.post("/chat", async (req, res) => {
 
     if ((!reply && gemini.enabled) && (!triedLocal || modelFetchFailed)) {
       try {
-        const geminiPayload = {
-          model: gemini.model,
-          messages: payload.messages,
-          temperature: payload.temperature,
-          top_p: payload.top_p,
-          max_tokens: payload.max_tokens,
-        };
-        const gemRes = await fetch(`${gemini.baseUrl}/chat/completions`, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "Authorization": `Bearer ${gemini.apiKey}`,
+        const systemParts = [];
+        const contents = [];
+        for (const m of payload.messages || []) {
+          const txt = typeof m.content === "string" ? m.content : JSON.stringify(m.content);
+          if (m.role === "system") {
+            systemParts.push({ text: txt });
+          } else {
+            contents.push({
+              role: m.role === "assistant" ? "model" : "user",
+              parts: [{ text: txt }],
+            });
+          }
+        }
+        const nativeBody = {
+          ...(systemParts.length ? { systemInstruction: { parts: systemParts } } : {}),
+          contents,
+          generationConfig: {
+            temperature: payload.temperature ?? 0.4,
+            topP: payload.top_p ?? 0.9,
+            maxOutputTokens: Math.max(512, Number(payload.max_tokens) || 512),
           },
-          body: JSON.stringify(geminiPayload),
+        };
+        const nativeUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(gemini.model)}:generateContent?key=${encodeURIComponent(gemini.apiKey)}`;
+        const gemRes = await fetch(nativeUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(nativeBody),
           signal: AbortSignal.timeout(TIMEOUT_MS),
         });
         if (gemRes.ok) {
           const gemData = await gemRes.json();
-          const rawReply = gemData?.choices?.[0]?.message?.content?.trim();
+          const rawReply = gemData?.candidates?.[0]?.content?.parts?.map((p) => p?.text || "").join("")?.trim();
           reply = cleanModelOutput(rawReply);
           if (reply) {
             source = "gemini-cloud-ai";
             modelFetchFailed = false;
+          } else {
+            modelFetchFailed = true;
+            serverWarmup = "Gemini returned empty candidates";
           }
         } else {
           const errTxt = await gemRes.text().catch(() => "");
-          console.warn(`[ai/chat] Gemini HTTP ${gemRes.status}: ${errTxt.slice(0, 200)}`);
+          serverWarmup = `Gemini HTTP ${gemRes.status}: ${errTxt.slice(0, 180)}`;
+          console.warn(`[ai/chat] ${serverWarmup}`);
           modelFetchFailed = true;
         }
       } catch (gemErr) {
         modelFetchFailed = true;
-        console.warn("[ai/chat] Gemini request failed:", gemErr.message);
+        serverWarmup = `Gemini error: ${gemErr.message}`;
+        console.warn("[ai/chat]", serverWarmup);
       }
     }
 
@@ -1295,6 +1313,7 @@ router.post("/chat", async (req, res) => {
   if (!reply && modelFetchFailed && !(fileAnalysis?.success && fileAnalysis.vlmUsed)) {
     return res.status(503).json({
       error: "Local AI is unavailable or timed out. No answer was generated - please retry.",
+      detail: typeof serverWarmup === "string" ? serverWarmup : undefined,
       retryable: true,
       source: "local-ai-unavailable",
       persona,
