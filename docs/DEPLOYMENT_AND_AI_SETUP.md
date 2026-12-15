@@ -2,6 +2,9 @@
 
 ![PashuSahay System Architecture & Workflow](./PashuSahay_System_Architecture.jpg)
 
+### Live Workflow Animation
+![PashuSahay Live Workflow Animation](./PashuSahay_Workflow_Animation.gif)
+
 ## 1. Single-Command Local / Cloud Run (`npm`)
 - **Build**: `npm run build` (builds `Frontent/dist` and installs `backend/` dependencies)
 - **Start**: `npm start` (runs `node backend/src/server.js`, serving both the React UI and `/api/*` on `PORT`, default `8080`)
