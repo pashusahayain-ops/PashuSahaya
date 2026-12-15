@@ -1153,7 +1153,7 @@ const LANDING_BRIDGE_SCRIPT = `
     pslLoadToneProfiles();
     // Speak a short sample immediately so the difference between voices is
     // audible without sending a chat message first.
-    pslPreviewTone();
+    // Auto-speak disabled: only speak when the user clicks the speaker button.
     if (window.pslToast) window.pslToast('Voice changed. Playing a sample…', 'ok');
   }
 
